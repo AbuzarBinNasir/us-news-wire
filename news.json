@@ -1,6 +1,933 @@
 {
-  "last_updated": "2026-12-03T13:10:35.084757+00:00",
+  "last_updated": "2026-12-04T19:38:50.266330+00:00",
   "articles": [
+    {
+      "id": "ec21cff90fde7372",
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+      "source": "NPR",
+      "published": "2026-12-04T19:33:51+00:00",
+      "image": null
+    },
+    {
+      "id": "d24b09eb1e9df437",
+      "title": "Supreme Court denies Nidal Hasan's bid to stay execution",
+      "link": "https://www.foxnews.com/us/supreme-court-denies-nidal-hasans-bid-stay-execution",
+      "summary": "The U.S. Supreme Court on Friday rejected Fort Hood shooter Nidal Hasan&apos;s emergency bid to pause his execution, leaving the convicted mass killer set to face a military firing squad on Saturday.",
+      "source": "Fox News",
+      "published": "2026-12-04T19:31:54+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/524/nidal-hasan-fort-hood-split.png?ve=1&tl=1"
+    },
+    {
+      "id": "ea3d434cc9d90f8a",
+      "title": "Supreme Court declines to stop execution of Fort Hood shooter",
+      "link": "https://www.cbsnews.com/news/supreme-court-nidal-hasan-fort-hood-execution/",
+      "summary": "Nidal Hasan, the former U.S. Army soldier who killed 13 people at Fort Hood, Texas, is set to be executed by firing squad Saturday.",
+      "source": "CBS News",
+      "published": "2026-12-04T19:27:20+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/30/f7b15c8a-e7fa-428f-a01e-17b98d62d4d7/thumbnail/1200x630/7089f6bd76f6306a30767b4dc4b84f23/ap26328678871562.jpg"
+    },
+    {
+      "id": "88e0540083bf5eeb",
+      "title": "Princeton student released from ICE custody after judge's order",
+      "link": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
+      "summary": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month after attending a neuroscience conference.",
+      "source": "CBS News",
+      "published": "2026-12-04T19:26:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/11/01/8633df94-3ed8-4862-ad78-2b60e5d070d6/thumbnail/1200x630/57a412392ff31967d75591c991217217/princeton-university-b-1920.jpg"
+    },
+    {
+      "id": "9231eb294f41c244",
+      "title": "Chinese neuroscience researcher at Princeton released from ICE detention",
+      "link": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention",
+      "summary": "U.S. District Judge Anthony Trenga on Thursday ordered Eva Yi Xie to be freed and barred immigration officials from taking her into custody again while her asylum case is pending. Xie was released around midnight that night.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T19:20:17+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-23T234209Z_1674730813_RC2YTOAGOJ45_RTRMADP_3_USA-IMMIGRATION-PRINCETON-1024x683.jpg"
+    },
+    {
+      "id": "16fd8e3554d1fa54",
+      "title": "Former Trump adviser John Bolton gets 6 months in prison in classified information case",
+      "link": "https://www.upi.com/Top_News/US/2026/12/04/john-bolton-sentenced-classified-documents/7051796402347/",
+      "summary": "Former national security adviser John Bolton was sentenced to six months Friday for one charge of retaining classified information for a book.",
+      "source": "UPI",
+      "published": "2026-12-04T19:10:12+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7051796402347/2026/upi/1e03f7cdccbee738e3d03bb1fcb85857/v1.2/John-Bolton-gets-6-months-in-prison-in-classified-information-case.jpg"
+    },
+    {
+      "id": "515017e34cc9498f",
+      "title": "Judge allows Kennedy Center to close for 2 years for repairs",
+      "link": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
+      "summary": "The Kennedy Center's Board of Trustees had voted again in September to close the performing arts institution's main building for two years for repairs.",
+      "source": "CBS News",
+      "published": "2026-12-04T18:54:55+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/02/ade304f5-ea78-4085-9d3a-81029fc53b77/thumbnail/1200x630/8a90d35f481f587f39a2501c29abe561/ap26268729552775.jpg"
+    },
+    {
+      "id": "bac59a2690d70285",
+      "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+      "link": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+      "summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T18:52:56+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T141444Z_2094278882_RC2D0PA4HQMO_RTRMADP_3_USA-COURT-1024x683.jpg"
+    },
+    {
+      "id": "f9768aca32e1adbb",
+      "title": "Rep. Jamie Raskin, Sen. Richard Blumenthal warn President Donald Trump about witness intimidation",
+      "link": "https://www.upi.com/Top_News/US/2026/12/04/raskin-blumenthal-witness-intimidation/4591796408747/",
+      "summary": "Rep. Jamie Raskin, D-Md., and Sen. Richard Blumenthal, D-Conn., sent a letter to President Donald Trump warning him not to intimidate witnesses.",
+      "source": "UPI",
+      "published": "2026-12-04T18:51:24+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/4591796408747/2026/upi/4d8638dd0c7a5432e7a6192c367977de/v1.2/Democratic-lawmakers-warn-Trump-about-witness-intimidation.jpg"
+    },
+    {
+      "id": "5d44d3ee02e39849",
+      "title": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+      "link": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+      "summary": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
+      "source": "CBS News",
+      "published": "2026-12-04T18:47:54+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/78929d33-feca-46bd-9c9a-1e8eb28837b5/thumbnail/1200x630/cf4053020d4b6e7711b661dafade51b2/gettyimages-2303396522.jpg"
+    },
+    {
+      "id": "c0d8993b7188c84a",
+      "title": "A Houston-area shooting has injured 4 deputies and a child and left a suspect dead",
+      "link": "https://abcnews.com/US/wireStory/houston-area-shooting-injured-4-deputies-child-left-138670448",
+      "summary": "Authorities say four sheriff&rsquo;s deputies have been shot and a suspect has died in a standoff in a home north of Houston",
+      "source": "ABC News",
+      "published": "2026-12-04T18:27:25+00:00",
+      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
+    },
+    {
+      "id": "3feee0d07b1eccdf",
+      "title": "Chinese neuroscience researcher from Princeton University released from ICE detention",
+      "link": "https://abcnews.com/US/wireStory/chinese-neuroscience-researcher-princeton-university-released-ice-detention-138670736",
+      "summary": "A Chinese neuroscience researcher at Princeton University has been released from an immigrant detention facility in Virginia following her arrest two weeks ago at a Washington-area airport",
+      "source": "ABC News",
+      "published": "2026-12-04T18:26:17+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_f755e934e3ec10801efc88655ec4e1b9_4x3_384.jpg"
+    },
+    {
+      "id": "86744deec34b3c89",
+      "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+      "link": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+      "summary": "The decision comes days before the Kennedy Center Honors ceremony on Monday, Dec. 7. The ceremony has already been scheduled to take place at the Capital One Arena in Washington D.C.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T18:25:38+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T175740Z_854840806_RC2WSLAB4734_RTRMADP_3_USA-TRUMP-KENNEDY-CENTER-1024x683.jpg"
+    },
+    {
+      "id": "a0d9b01388096d69",
+      "title": "Federal judge in D.C. again blocks Trump's planned arch",
+      "link": "https://www.upi.com/Top_News/US/2026/12/04/trump-arch-judge/1521796400822/",
+      "summary": "A second federal judge has issued a preliminary injunction against President Donald Trump's planned construction of a triumphal arch.",
+      "source": "UPI",
+      "published": "2026-12-04T18:08:05+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/1521796400822/2026/upi/eefbe076269608b2ffffb7a57cbed3f4/v1.2/Federal-judge-in-DC-again-blocks-Trumps-planned-arch.jpg"
+    },
+    {
+      "id": "11d42ce166f4f191",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "link": "https://www.pbs.org/newshour/world/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks",
+      "summary": "Interest in renewable energy is booming, even as recent U.N. climate talks yielded some progress on electrification but failed to produce an agreement on reducing fossil fuel use. Experts said cheap solar power and growing concerns over imported fuels are driving investment.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T17:59:19+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T104602Z_1477257010_RC2HC9A81QV8_RTRMADP_3_GERMANY-ENERGY-WINDPOWER-1024x767.jpg"
+    },
+    {
+      "id": "3b74d0c5e769b149",
+      "title": "MICHAEL RUIZ: Video of Thanksgiving Eve attack fuels calls for hate crime probe as chef lies in coma",
+      "link": "https://www.foxnews.com/us/michael-ruiz-video-thanksgiving-eve-attack-fuels-calls-hate-crime-probe-chef-lies-coma",
+      "summary": "Cellphone video of the Brooklyn D train beating that left chef Jie Cai &quot;Jacky&quot; Liang on life support is fueling calls for a hate crime investigation.",
+      "source": "Fox News",
+      "published": "2026-12-04T17:52:47+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jacky-liang-cover-split.png?ve=1&tl=1"
+    },
+    {
+      "id": "b5403c22ce1a2098",
+      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+      "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+      "source": "NPR",
+      "published": "2026-12-04T17:45:22+00:00",
+      "image": null
+    },
+    {
+      "id": "d196ce677b103bd3",
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "source": "NPR",
+      "published": "2026-12-04T17:42:40+00:00",
+      "image": null
+    },
+    {
+      "id": "7ae675ead34d76bd",
+      "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+      "link": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+      "summary": "A second federal judge late Thursday blocked President Donald Trump's proposed memorial arch, putting up an additional legal barrier against one of the administration's most contentious projects meant to reshape the nation's capital.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T17:31:26+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-07-09T182304Z_879870492_RC2HAMA4QXCP_RTRMADP_3_USA-TRUMP-ARCH-1024x683.jpg"
+    },
+    {
+      "id": "2bfc252112eae0f0",
+      "title": "This week on \"Sunday Morning\" (Dec. 6)",
+      "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
+      "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+      "source": "CBS News",
+      "published": "2026-12-04T17:24:10+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/5384dc7c-2b12-41a2-b6ce-f10582511844/thumbnail/1200x630/91315f6bc766d55b48474922cf3dc760/smith-pascal-sun.jpg"
+    },
+    {
+      "id": "79f2110b06d239fd",
+      "title": "16 U.S. states will raise their minimum wage in 2027 — see where",
+      "link": "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
+      "summary": "While the federal minimum wage remains stuck at 2009 levels, some U.S. states, counties and cities are raising their baseline hourly pay in 2027.",
+      "source": "CBS News",
+      "published": "2026-12-04T17:20:03+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/4d8ec809-b845-42ca-b775-a503292012ab/thumbnail/1200x630/4160f9323de8fa9e4bb81d957ada2281/gettyimages-1439715214.jpg"
+    },
+    {
+      "id": "8a3bffdb82a4fcdf",
+      "title": "Nvidia \"core strategic partner\" has links to Chinese military",
+      "link": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
+      "summary": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
+      "source": "CBS News",
+      "published": "2026-12-04T17:07:49+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg"
+    },
+    {
+      "id": "dac524e9ef6c560a",
+      "title": "Four officers injured in Texas shooting in suburbs north of Houston",
+      "link": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
+      "summary": "Four law enforcement officers were injured during a Friday shooting in the Artavia community of Conroe, Texas, just north of Houston.",
+      "source": "Fox News",
+      "published": "2026-12-04T17:05:30+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/montgomery-county-texas-shooting.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "2a500c3f1bec8b45",
+      "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
+      "link": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
+      "summary": "Democrat Jake Johnson was elected to the U.S. House from Minnesota, narrowly defeating Republican Rep. Brad Finstad following a recount requested by Finstad.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T16:59:10+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-08-11T150728Z_1973061469_RC2CWMA5FYP8_RTRMADP_3_USA-ELECTIONS-1024x683.jpg"
+    },
+    {
+      "id": "e8a948556c1fd2bd",
+      "title": "Buying or selling secondhand items? Here's how to get more bang for your buck.",
+      "link": "https://www.cbsnews.com/video/buying-or-selling-secondhand-items-heres-how-to-get-more-bang-for-your-buck/",
+      "summary": "Are you looking to buy or sell used items this holiday season? Shopping expert Trae Bodge has tips.",
+      "source": "CBS News",
+      "published": "2026-12-04T16:48:38+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/9015c2b8-d972-4702-968c-0729917e51c7/thumbnail/1200x630/182c10524d3f93ed4fdd24dcb9744387/cbsn-fusion-buying-or-selling-secondhand-items-heres-how-to-get-more-bang-for-your-buck-thumbnail.jpg"
+    },
+    {
+      "id": "b6c269d8a1d31794",
+      "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+      "summary": "The moment gives President Donald Trump an opportunity to begin defining his legacy on foreign policy as he sees it, even as the Iran war remains unresolved and his attempts to broker peace in Ukraine and Gaza have been unsuccessful.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T16:36:33+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T141458Z_514538811_RC221PAR7MWY_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+    },
+    {
+      "id": "670d001f354e7243",
+      "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+      "summary": "President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company's ambitious U.S. expansion plans as he stakes his economic policy on growing the artificial intelligence sector.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T16:35:06+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T141224Z_1451362569_RC211PAR1CT5_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+    },
+    {
+      "id": "1d38e806805d61b9",
+      "title": "Wife seeks details after husband went overboard on cruise",
+      "link": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+      "summary": "Leo Conlon, 40, was a firefighter on an anniversary trip with his wife, their two children and extended family when he went overboard.",
+      "source": "CBS News",
+      "published": "2026-12-04T16:30:39+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/0644e0c8-2932-4d88-9df2-5d4a798d2b41/thumbnail/1200x630/c7829405b9bffbb1d91eba946526eed9/cbsn-fusion-family-demands-answers-after-firefighter-dad-disappears-during-cruise-thumbnail.jpg"
+    },
+    {
+      "id": "bd840e6a8d181717",
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+      "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+      "source": "NPR",
+      "published": "2026-12-04T16:21:45+00:00",
+      "image": null
+    },
+    {
+      "id": "739e0bed33f4e4af",
+      "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+      "link": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+      "summary": "President Donald Trump on Thursday signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, the White House said.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T16:19:39+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T141821Z_227471535_RC221PAHXT7U_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+    },
+    {
+      "id": "4300ab1149a7f66d",
+      "title": "Small town clashes over ordinance lowering American flags to honor families killed by illegal immigrants",
+      "link": "https://www.foxnews.com/us/small-town-clashes-ordinance-lowering-american-flags-honor-families-killed-illegal-immigrants",
+      "summary": "Peapack and Gladstone, New Jersey, approved a 3-2 vote to lower American flags to half-staff for Angel Families before the mayor moved to veto it.",
+      "source": "Fox News",
+      "published": "2026-12-04T16:12:31+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/small-town-clashes-over-flag-ordinance-for-families-of-victims-killed-by-illegal-immigrants-2.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "4b2d8dd289388f98",
+      "title": "Massive storm moves east after causing flash floods",
+      "link": "https://www.cbsnews.com/video/massive-storm-moves-east-after-causing-flash-floods/",
+      "summary": "Two massive storm systems are pummeling the South and Southwest. Jason Allen and Rob Marciano have more.",
+      "source": "CBS News",
+      "published": "2026-12-04T16:03:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/9ee9fb35-2266-4bdd-8371-5c5f414a272a/thumbnail/1200x630/1e7181179b5beb068ad78b5df459de6e/cbsm-cr470c-monday-friday-clean-7-09-33-am-2026-12-04-sstlogwh.jpg"
+    },
+    {
+      "id": "6f673313af48be87",
+      "title": "5 major takeaways from Jensen Huang's Senate testimony",
+      "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
+      "summary": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
+      "source": "CBS News",
+      "published": "2026-12-04T15:46:29+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/65755325-1466-4a75-a351-d6272998932b/thumbnail/1200x630/5551620b92e4c070549890212ed43d10/cbsn-fusion-breaking-down-jensen-huangs-testimony-about-national-security-thumbnail.jpg"
+    },
+    {
+      "id": "1323f23f79639c46",
+      "title": "GameStop auction of $14,000 gaming vault hits $100M",
+      "link": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+      "summary": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
+      "source": "CBS News",
+      "published": "2026-12-04T15:46:19+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/5d798d3f-412c-4588-8db4-62f456ad14b6/thumbnail/1200x630/1116d6e3929ff1b988a53c793a0cdc38/gettyimages-2274484444.jpg"
+    },
+    {
+      "id": "107718df5c7d631a",
+      "title": "Family demands answers after firefighter dad disappears during cruise",
+      "link": "https://www.cbsnews.com/video/family-demands-answers-after-firefighter-dad-disappears-during-cruise/",
+      "summary": "A family is demanding to see security footage after they were told Leo Conlon, 40, had fallen off the cruise ship he and his family were vacationing on.",
+      "source": "CBS News",
+      "published": "2026-12-04T15:39:52+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/0644e0c8-2932-4d88-9df2-5d4a798d2b41/thumbnail/1200x630/c7829405b9bffbb1d91eba946526eed9/cbsn-fusion-family-demands-answers-after-firefighter-dad-disappears-during-cruise-thumbnail.jpg"
+    },
+    {
+      "id": "f62c079ed0c20ddb",
+      "title": "WATCH: Out-of-control semi-truck barrels into oncoming traffic, sparking police gunfire in cartel-linked chase",
+      "link": "https://www.foxnews.com/us/out-of-control-semi-truck-barrels-oncoming-traffic-sparking-police-gunfire-cartel-linked-chase",
+      "summary": "Dashcam footage captures the Oklahoma Highway Patrol firing at an out-of-control semi truck during a wild Oklahoma City police chase that ended in a crash.",
+      "source": "Fox News",
+      "published": "2026-12-04T15:38:15+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Oklahoma-Truck-Crash-002.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "80411a3f5a69ddf2",
+      "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified information",
+      "link": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+      "summary": "Bolton was seeking probation instead of prison when U.S. District Judge Theodore Chuang sentenced him in a Maryland courtroom for illegally retaining national defense information, but the judge said that probation would be \"insufficient\" and that \"some term of imprisonment\"...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T15:36:45+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T135337Z_513720463_RC201PAWX199_RTRMADP_3_USA-TRUMP-BOLTON-1024x683.jpg"
+    },
+    {
+      "id": "2b0f66cff55a3ecf",
+      "title": "Remembering Oscar-winning actor Michael Caine",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+      "summary": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+      "source": "NPR",
+      "published": "2026-12-04T15:33:28+00:00",
+      "image": null
+    },
+    {
+      "id": "116e369eae63d3f0",
+      "title": "Woman detained by ICE with dad at Seattle airport: \"I was terrified\"",
+      "link": "https://www.cbsnews.com/news/woman-detained-ice-seattle-airport-caught-on-video-i-was-terrified/",
+      "summary": "The woman said her family had noticed that two men in regular clothes appeared to be tailing them through the terminal but had no idea who they were.",
+      "source": "CBS News",
+      "published": "2026-12-04T15:32:08+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg"
+    },
+    {
+      "id": "ccce4c1963dd711a",
+      "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
+      "link": "https://www.foxnews.com/us/brazen-florida-home-invasion-caught-camera-armed-men-make-thousands",
+      "summary": "Surveillance video captured two armed suspects forcing a Cooper City, Florida, couple to open their home at gunpoint before stealing $2,000 in cash.",
+      "source": "Fox News",
+      "published": "2026-12-04T15:16:52+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Broward_Robbery_suspect_split.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "5d3fa3e7b57487f3",
+      "title": "U.S. jobs fell by 6,000 in November; October, September revised lower",
+      "link": "https://www.upi.com/Top_News/US/2026/12/04/november-2026-jobs-report-labor-statistics/5441796395740/",
+      "summary": "The job market in the United States contracted in November with nonfarm payrolls falling by 6,000, the U.S. Bureau of Labor Statistics reported.",
+      "source": "UPI",
+      "published": "2026-12-04T15:03:23+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5441796395740/2026/upi/ca03c42ca45af254899c2c999350db01/v1.2/US-jobs-fell-by-6000-in-November-October-September-revised-lower.jpg"
+    },
+    {
+      "id": "c123e1b340f455b8",
+      "title": "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
+      "link": "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak",
+      "summary": "U.S. hiring unexpectedly stalled last month as employers cut 6,000 jobs. Economists had expected to see a solid 90,000 new jobs in November. The Labor Department also reported Friday that revisions had shaved 78,000 jobs from September and October payrolls.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T15:03:03+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2021-09-03T195040Z_225214200_RC2JIP9FZ2KQ_RTRMADP_3_USA-ECONOMY-RECOVERY-UNEMPLOYMENT-1024x683.jpg"
+    },
+    {
+      "id": "5de4180d8806f384",
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+      "source": "NPR",
+      "published": "2026-12-04T14:25:02+00:00",
+      "image": null
+    },
+    {
+      "id": "6cb047b76d6607bc",
+      "title": "California AG Rob Bonta says state death penalty is unconstitutional",
+      "link": "https://www.upi.com/Top_News/US/2026/12/04/california-attorney-general-rob-bonta-death-penalty/3151796392151/",
+      "summary": "California Attorney General Rob Bonta said the death penalty in the state is unconstitutional and will not challenge a lawsuit brought against him.",
+      "source": "UPI",
+      "published": "2026-12-04T14:17:38+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/3151796392151/2026/upi/1338e5091d58349667a40726f0b0e080/v1.2/California-AG-Rob-Bonta-says-state-death-penalty-is-unconstitutional.jpg"
+    },
+    {
+      "id": "c3279636521bd848",
+      "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine",
+      "link": "https://www.foxnews.com/us/coast-guard-fires-colombian-drug-smugglers-boat-seizes-7-million-lethal-doses-cocaine",
+      "summary": "The U.S. Coast Guard seized more than 19,000 pounds of cocaine worth $144.5 million in the Eastern Pacific, detaining six Colombian nationals.",
+      "source": "Fox News",
+      "published": "2026-12-04T13:00:26+00:00",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Coast-Guard-drug-interdiction.gif"
+    },
+    {
+      "id": "bf8facb286c7a3c3",
+      "title": "U.S. military sets new off-base rules in Japan after woman's murder",
+      "link": "https://www.cbsnews.com/news/us-military-new-off-base-rules-japan-marine-accused-murder/",
+      "summary": "The new \"liberty\" policy governing off-base activities of U.S. military personnel will come into force on Monday, officials said.",
+      "source": "CBS News",
+      "published": "2026-12-04T12:40:42+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/06/e0e972aa-bbb8-411e-8f5d-6e21d08c1c18/thumbnail/1200x630g2/ee9354b2abec986c8a42a57e2d57434f/2026-10-05t075544z-1816935464-rc2vwna7glrk-rtrmadp-3-japan-crime-usa.jpg"
+    },
+    {
+      "id": "a101fe8e0b028f41",
+      "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines",
+      "link": "https://www.foxnews.com/us/amazon-warns-mamdanis-delivery-push-could-send-businesses-packing-more-top-headlines",
+      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "source": "Fox News",
+      "published": "2026-12-04T12:33:21+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/524/mamdani.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "4ec8874d7704f153",
+      "title": "Federal judge orders Princeton Ph.D. student released from ICE custody",
+      "link": "https://www.upi.com/Top_News/US/2026/12/04/federal-court-orders-Chinese-student-release-from-ICE-custody/6501796382062/",
+      "summary": "A U.S. court in Virginia ordered ICE immediately free Chinese graduate student two weeks after she was detained at Ronald Reagon National Airport.",
+      "source": "UPI",
+      "published": "2026-12-04T12:32:12+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/6501796382062/2026/upi/5c1be4fbabde65ee4d0b70fdc7635c27/v1.2/Federal-judge-orders-Princeton-PhD-student-released-from-ICE-custody.jpg"
+    },
+    {
+      "id": "e204d8086dfb813c",
+      "title": "Killing in AOC’s ‘red-light' district: Furious locals accuse Dem leaders of turning blind eye to crime",
+      "link": "https://www.foxnews.com/us/killing-aoc-red-light-district-furious-locals-accuse-dem-leaders-turning-blind-eye-crime",
+      "summary": "Furious residents demand answers from Rep. Alexandria Ocasio-Cortez and Mayor Zohran Mamdani after a deadly Roosevelt Avenue shooting left one man dead.",
+      "source": "Fox News",
+      "published": "2026-12-04T12:00:34+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/AOC-and-Restore-Roosevelt-Avenue-coalition-crime-rally.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "c1ac7cc332758940",
+      "title": "How confidence hurts you (in sports betting)",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+      "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+      "source": "NPR",
+      "published": "2026-12-04T12:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "b3da1b591b289970",
+      "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+      "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+      "source": "NPR",
+      "published": "2026-12-04T11:42:37+00:00",
+      "image": null
+    },
+    {
+      "id": "87be3c35af338e4c",
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "source": "NPR",
+      "published": "2026-12-04T11:40:42+00:00",
+      "image": null
+    },
+    {
+      "id": "1a23e572a981c4f8",
+      "title": "NC father, sons accused of luring black bears with marshmallows and chocolate syrup, filming torture: DOJ",
+      "link": "https://www.foxnews.com/us/nc-father-sons-accused-luring-black-bears-marshmallows-chocolate-syrup-filming-torture-doj",
+      "summary": "Prosecutors allege Danny Lee Holland and his sons ran a poaching ring that killed roughly 35 black bears, including 14 from Nantahala National Forest.",
+      "source": "Fox News",
+      "published": "2026-12-04T11:00:26+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nc-black-bear-snared-tree-evidence-2-1.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "318b382e8e0be4f9",
+      "title": "North Carolina homeowner fights back against HOA's efforts to rein in massive 100,000-light Christmas display",
+      "link": "https://www.foxnews.com/us/north-carolina-homeowner-fights-back-against-hoas-efforts-rein-massive-100000-light-christmas-display",
+      "summary": "Neil Heuer is suing his North Carolina homeowners association over his 100,000-light &quot;High Flying Lights&quot; Christmas display and threats of daily fines.",
+      "source": "Fox News",
+      "published": "2026-12-04T11:00:12+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/North-Carolina-HOA-fight-over-Christmas-lights.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "5c84eb2b528877b1",
+      "title": "Would filling space with orbital data centers ruin the night sky?",
+      "link": "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
+      "summary": "\"Data centers in space would be visible from everybody's backyard,\" one expert said of plans to vastly increase the number of low-orbit satellites.",
+      "source": "CBS News",
+      "published": "2026-12-04T11:00:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/7eaa526f-c2a6-4114-9fe5-5453b8f95454/thumbnail/1200x630/ab7c1db46e0b1343a2b83709db63065f/gettyimages-2234142769.jpg"
+    },
+    {
+      "id": "c84f788f677e2e54",
+      "title": "You're Not Setting Boundaries, You're Just a Bad Friend | Straight Up with Vlad and Kelly",
+      "link": "https://www.cbsnews.com/video/youre-not-setting-boundaries-youre-just-bad-friend-straight-up-with-vlad-and-kelly/",
+      "summary": "A host goes viral after almost nobody shows up to his Friendsgiving: the table is set, the food is out and all but one seat is empty. Vlad and Kelly ask whether this is the latest example of people using therapy speak to get out of the holiday-season pile-up of parties and...",
+      "source": "CBS News",
+      "published": "2026-12-04T11:00:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/4ecd1991-92f4-4130-a4e2-1ae6e0255c0e/thumbnail/1200x630/d036adf83e8dc7aefb7b7f6f4341e2fb/1920x1080-split-3.jpg"
+    },
+    {
+      "id": "84102c33310a555b",
+      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+      "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+      "source": "NPR",
+      "published": "2026-12-04T10:58:32+00:00",
+      "image": null
+    },
+    {
+      "id": "6de0643c4e5294d8",
+      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+      "link": "https://abcnews.com/US/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655459",
+      "summary": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+      "source": "ABC News",
+      "published": "2026-12-04T08:00:47+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_efa433552c87548983963c2251ce3cd2_4x3_384.jpg"
+    },
+    {
+      "id": "802a776d1fac6b62",
+      "title": "Second federal judge blocks Trump's proposed arch",
+      "link": "https://abcnews.com/US/wireStory/federal-judge-blocks-trumps-proposed-arch-adding-barrier-138657549",
+      "summary": "A federal judge has continued blocking the Trump administration from starting construction on a memorial arch in Washington",
+      "source": "ABC News",
+      "published": "2026-12-04T07:53:55+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_b73eed213761e2a0d1eebf7b19f70d4c_4x3_384.jpg"
+    },
+    {
+      "id": "9645fdd7cc7066bc",
+      "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+      "link": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+      "summary": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
+      "source": "CBS News",
+      "published": "2026-12-04T07:38:32+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/05/c696b995-2ef3-4585-86f6-b4f0b38663a1/thumbnail/1200x630g2/8d84ab5b83c9da43c226190fefb974b1/screenshot-2026-11-05-at-1-22-21-pm.png"
+    },
+    {
+      "id": "bb7146116ba7fa89",
+      "title": "'Trump promenade' may be on agenda for Dec. 31 meeting, official says",
+      "link": "https://abcnews.com/US/wireStory/trump-promenade-agenda-dec-31-meeting-official-138649708",
+      "summary": "President Donald Trump's plan for a promenade connecting the Lincoln Memorial and the Potomac River may be reviewed at a special D.C. planning commission meeting on December 31",
+      "source": "ABC News",
+      "published": "2026-12-04T07:25:31+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_da1200560076231cd59aa082cb32809c_4x3_384.jpg"
+    },
+    {
+      "id": "2a845b7a85217d6d",
+      "title": "Trump administration is investigating 28 US colleges over 'affinity' housing based on race",
+      "link": "https://abcnews.com/US/wireStory/trump-administration-investigating-28-us-colleges-affinity-housing-138651283",
+      "summary": "The nation&rsquo;s housing agency has announced that it is investigating 28 colleges and universities over campus housing that allows students to choose to live together based on shared identities like race",
+      "source": "ABC News",
+      "published": "2026-12-04T07:24:59+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_184f34b7e634ee4b45406cb5afe14b76_4x3_384.jpg"
+    },
+    {
+      "id": "68adaa5939384357",
+      "title": "US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike",
+      "link": "https://abcnews.com/US/wireStory/us-soldiers-accounts-contradict-armys-finding-made-effort-138651613",
+      "summary": "Accounts from survivors of the deadliest attack on U.S. troops in the Iran war were often sharply at odds with the findings of an Army review that determined &ldquo;every effort&rdquo; was made to protect them",
+      "source": "ABC News",
+      "published": "2026-12-04T07:24:51+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_b59ffacc52283d5c7b6425c2db312230_4x3_384.jpg"
+    },
+    {
+      "id": "676e6dc80c2ec2d4",
+      "title": "Moscow demands journalist's release from ICE custody. DHS says he shouldn't have been admitted to US",
+      "link": "https://abcnews.com/US/wireStory/moscow-demands-journalists-release-ice-custody-dhs-admitted-138652116",
+      "summary": "The Russian Ministry of Foreign Affairs has demanded the release of a Russian journalist arrested by U.S. Homeland Security",
+      "source": "ABC News",
+      "published": "2026-12-04T07:23:24+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_32309328217c0760dc05334b8365473d_4x3_384.jpg"
+    },
+    {
+      "id": "7fcb8cc39a693a92",
+      "title": "Edmundo González, widely recognized as the winner of Venezuela’s last presidential election, returns after 2-year exile",
+      "link": "https://abcnews.com/US/wireStory/edmundo-gonzlez-widely-recognized-winner-venezuelas-presidential-election-138653759",
+      "summary": "Edmundo Gonz&aacute;lez, widely recognized as the winner of Venezuela&rsquo;s last presidential election, returns after 2-year exile",
+      "source": "ABC News",
+      "published": "2026-12-04T07:22:37+00:00",
+      "image": "https://s.abcnews.com/images/International/wirestory_37d39d9db59fbf1b3a1e598006a8eaf6_4x3_384.jpg"
+    },
+    {
+      "id": "4e684c19e551f78e",
+      "title": "Woman detained along with her father by ICE at Seattle airport details the confrontation",
+      "link": "https://abcnews.com/US/wireStory/woman-detained-father-ice-seattle-airport-details-confrontation-138653942",
+      "summary": "A woman detained with her father by immigration agents in a chaotic scene on a jet bridge at Seattle's airport says in a court declaration that her family had noticed that two men in regular clothes appeared to be tailing them through the terminal",
+      "source": "ABC News",
+      "published": "2026-12-04T07:22:07+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_92c042f87a5ee1b367d30fd858dd78da_4x3_384.jpg"
+    },
+    {
+      "id": "ea5df3a4f440ebe5",
+      "title": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
+      "link": "https://abcnews.com/US/wireStory/agreed-secretary-general-dec-31-deadline-nears-138656632",
+      "summary": "December has arrived, and the U.N. Security Council still cannot agree on a successor to Secretary-General Ant&oacute;nio Guterres",
+      "source": "ABC News",
+      "published": "2026-12-04T07:17:27+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_b842a4f55059c60a5853507c109ad259_4x3_384.jpg"
+    },
+    {
+      "id": "1e09fac4b889251b",
+      "title": "A growing ad hoc bike movement is giving out bikes and reshaping America's bike culture",
+      "link": "https://abcnews.com/US/wireStory/growing-ad-hoc-bike-movement-giving-bikes-reshaping-138655997",
+      "summary": "A Denver-based social enterprise provides bicycles and bike repair lessons to people in need",
+      "source": "ABC News",
+      "published": "2026-12-04T06:57:50+00:00",
+      "image": "https://s.abcnews.com/images/Weird/wirestory_d148fabaa38d6c1826a454822217f91b_4x3_384.jpg"
+    },
+    {
+      "id": "62f090d9e022d9a9",
+      "title": "Trump's East Potomac Park golf course plan approved despite overwhelming public opposition",
+      "link": "https://abcnews.com/US/wireStory/trumps-east-potomac-park-golf-plan-approved-despite-138654918",
+      "summary": "The National Capital Planning Commission has approved President Donald Trump's preliminary plans to convert a historic park into a championship golf course",
+      "source": "ABC News",
+      "published": "2026-12-04T04:18:21+00:00",
+      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
+    },
+    {
+      "id": "627e4658a6491fe6",
+      "title": "ICE arrests Canadian streamer who went viral for rafting through LA floodwaters",
+      "link": "https://www.foxnews.com/us/ice-arrests-canadian-streamer-went-viral-rafting-la-floodwaters",
+      "summary": "SolJakey, the livestreamer who rafted the flooded Los Angeles River, was arrested by ICE after overstaying his visit as a Canadian national, DHS says.",
+      "source": "Fox News",
+      "published": "2026-12-04T02:05:45+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/LA-river-rafter-1.png?ve=1&tl=1"
+    },
+    {
+      "id": "0f19418963a4d2bd",
+      "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
+      "link": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+      "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
+      "source": "CBS News",
+      "published": "2026-12-04T02:02:28+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/05/13/ed61ec87-d876-4d39-9212-3e99479bf9c2/thumbnail/1200x630/4c2451775dd9f62818914e8f718e21dd/gettyimages-2270837306.jpg"
+    },
+    {
+      "id": "77b8b7db64c5612f",
+      "title": "Tesla Chair Denholm says no merger deal reached with SpaceX yet",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/tesla-spacex-merger-elon-musk/7071796348639/",
+      "summary": "Tesla Chair Robin Denholm said the EV maker hasn't reached a merger pact with SpaceX, and she is leading the company's special committee in the talks.",
+      "source": "UPI",
+      "published": "2026-12-04T01:57:46+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7071796348639/2026/i/17963491699269/v1.2/Tesla-Chair-Denholm-says-no-merger-deal-reached-with-SpaceX-yet.jpg"
+    },
+    {
+      "id": "344755e75dbb0710",
+      "title": "Former NASA contractor admits to stealing lunar rover wheel and listing it on Facebook Marketplace",
+      "link": "https://abcnews.com/US/wireStory/former-nasa-contractor-admits-stealing-lunar-rover-wheel-138645331",
+      "summary": "Authorities said Thursday that a former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace",
+      "source": "ABC News",
+      "published": "2026-12-04T01:40:08+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_23d97425cb1dd6206d0bafa38522c84e_4x3_384.jpg"
+    },
+    {
+      "id": "27d6e794e43d4f7f",
+      "title": "Trump Media receives $450M in loans from crypto firms to pay down debt",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/trump-trump-media-truth-social/7451796345506/",
+      "summary": "U.S. President Donald Trump's media company received $450 million in loans from two cryptocurrency firms, according to a securities filing.",
+      "source": "UPI",
+      "published": "2026-12-04T01:10:25+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7451796345506/2026/i/17963462355414/v1.2/Trump-Media-receives-450M-in-loans-from-crypto-firms-to-pay-down-debt.jpg"
+    },
+    {
+      "id": "9bcfe20b445995f7",
+      "title": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
+      "link": "https://www.foxnews.com/us/florida-charter-boat-captain-faces-coast-guard-license-fallout-viral-boat-confrontation-felony-verdict",
+      "summary": "Charter captain Brock Horner&apos;s Peace River conviction could cost him his Coast Guard credential, Florida Guides Association President Dylan Hubbard says.",
+      "source": "Fox News",
+      "published": "2026-12-04T00:59:42+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brock-horner-guilty-verdict.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "2ff455591422cd2e",
+      "title": "250 years later, dedicated reenactors from all corners are the face of the American Revolution",
+      "link": "https://abcnews.com/US/wireStory/250-years-dedicated-reenactors-corners-face-american-revolution-138632025",
+      "summary": "War reenactors are bringing the American Revolution to life as the country marks its 250th anniversary",
+      "source": "ABC News",
+      "published": "2026-12-04T00:50:14+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_9b301ec53a5256474dc93f5797022ba8_4x3_384.jpg"
+    },
+    {
+      "id": "f0faa99757757458",
+      "title": "When a kid lost his glasses during a basketball game, the opposing team gave him another chance",
+      "link": "https://www.cbsnews.com/video/when-kid-lost-glasses-during-basketball-game-opposing-team-gave-another-chance/",
+      "summary": "During an eight-year-old rec basketball league game, a kid lost his glasses and then the ball. Another kid on the opposing team picked up the ball and gave his opponent another chance. Tony Dokoupil has the story.",
+      "source": "CBS News",
+      "published": "2026-12-04T00:44:28+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/3186fcdc-0812-466f-9367-fd9c3ba6f487/thumbnail/1200x630/21b53c50f05a620fdf6494a61730085a/cbsn-fusion-when-kid-lost-glasses-during-basketball-game-opposing-team-gave-another-chance-thumbnail.jpg"
+    },
+    {
+      "id": "5764313494baed94",
+      "title": "Washington judge halts new ban on transgender girls from girls school sports",
+      "link": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+      "summary": "Initiative 638 passed in November with 56% of the vote, as Washington joined Arizona, Colorado and Nebraska as the first states with voter-approved measures barring transgender girls and women from some school sports competitions.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-04T00:27:56+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26337622497296-1024x683.jpg"
+    },
+    {
+      "id": "7c0fe2573d8ef450",
+      "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren’t even American'",
+      "link": "https://www.foxnews.com/us/ilhan-omar-riley-gaines-feud-citizenship-viral-clash-arent-even-american",
+      "summary": "Riley Gaines doubled down on questioning Rep. Ilhan Omar&apos;s citizenship on &quot;Fox &amp; Friends,&quot; citing reported probes into Omar&apos;s immigration records.",
+      "source": "Fox News",
+      "published": "2026-12-04T00:23:20+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/gains-omar.png?ve=1&tl=1"
+    },
+    {
+      "id": "981dc702d518cdcf",
+      "title": "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/trump-federal-reserve-kevin-warsh/2151796341693/",
+      "summary": "U.S. President Donald Trump said he received a call from Federal Reserve chief Kevin Warsh praising the economy ahead of the Fed's meeting next week.",
+      "source": "UPI",
+      "published": "2026-12-04T00:02:21+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/2151796341693/2026/i/17963424563069/v1.2/Trump-says-Fed-chief-Kevin-Warsh-called-to-praise-US-economy.jpg"
+    },
+    {
+      "id": "56107b23b189759f",
+      "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+      "link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+      "summary": "In a combative hearing on Capitol Hill, lawmakers doggedly questioned Nvidia CEO Jensen Huang, accusing him of lying about his knowledge of chip smuggling to China and his affair with an alleged spy. The first public congressional appearance for Huang left Democrats and...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:55:55+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat-1024x683.jpg"
+    },
+    {
+      "id": "03278ae5ad5771b4",
+      "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+      "link": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+      "summary": "One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim Banks. The senator has long advocated tighter restrictions on the sale of advanced American technology to China, and Banks accused Huang of dismissing national security warnings. Sen....",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:50:33+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/jimbanks-1024x683.jpg"
+    },
+    {
+      "id": "acc102d54a9eef56",
+      "title": "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday",
+      "link": "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
+      "summary": "In our news wrap Thursday, the Army said the execution of Fort Hood shooter Nidal Hasan has been rescheduled to Saturday after a federal appeals court allowed it to proceed, President Trump signed 63 pardons and commutations, including for people convicted on drug charges and...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:45:49+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-1024x683.jpg"
+    },
+    {
+      "id": "3b1f2f1fffb14fca",
+      "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+      "link": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+      "summary": "Major technology firms issued a joint warning urging companies to move toward implementing new encryption standards to protect against powerful AI hacking capabilities. That came hours after the National Security Agency warned that AI's capabilities may be nearing the point...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:40:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/airisks-1024x683.jpg"
+    },
+    {
+      "id": "b29392f3e1489d63",
+      "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+      "link": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+      "summary": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia. It's the latest attack in Yemen's civil war, which has flared up again amid the U.S. and Israeli war with Iran. Nick Schifrin looks at how the Houthis have...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:35:17+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/yemen-1024x683.jpg"
+    },
+    {
+      "id": "a4fac496dcf4fb16",
+      "title": "Texas company melds art and medicine to create custom implants for reconstructive surgery",
+      "link": "https://www.pbs.org/newshour/show/texas-company-melds-art-and-medicine-to-create-custom-implants-for-reconstructive-surgery",
+      "summary": "Art and medicine can often complement each other. In some cases, it can produce a result greater than the sum of their parts. This synergy is on display at a company in Dallas which is mining the best practices of each discipline. Jeffrey Brown reports on this art of saving...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:30:44+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/savinglifes-1024x576.jpg"
+    },
+    {
+      "id": "4b8453cc793f65a7",
+      "title": "12/3: CBS Evening News",
+      "link": "https://www.cbsnews.com/video/120326-cbs-evening-news/",
+      "summary": "Jensen Huang faces dramatic grilling; Trump weighs in on Huang's hearing.",
+      "source": "CBS News",
+      "published": "2026-12-03T23:30:00+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/04/c2455fc7-f3f7-44ca-83d1-3e9224a3384e/thumbnail/1200x630/3acd7cd241d97acf0d85550191cd4ba5/en-thumb-123.jpg"
+    },
+    {
+      "id": "c67c4f5f13c489e4",
+      "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+      "link": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+      "summary": "Senators from both sides of the aisle grilled Nvidia CEO Jensen Huang Thursday about his knowledge of the possible diversion of his company's chips to China, the national security implications and his relationship with President Donald Trump.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:28:51+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T171257Z_29821469_RC2G0PAEX16T_RTRMADP_3_NVIDIA-CEO-CONGRESS-1024x683.jpg"
+    },
+    {
+      "id": "a21797657eeee815",
+      "title": "How bringing back sea stars could help restore the Pacific's kelp forests",
+      "link": "https://www.pbs.org/newshour/show/how-bringing-back-sea-stars-could-help-restore-the-pacifics-kelp-forests",
+      "summary": "Along the Pacific coast, kelp forests have rapidly disappeared. A landmark study is underway off the coast of California in an attempt to restore kelp that is vital for marine life, protecting coastlines and pulling massive amounts of planet-warming carbon out of our...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-03T23:25:56+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/kelp-1024x576.jpg"
+    },
+    {
+      "id": "dc11b5896865ba7e",
+      "title": "Nearly half of Americans make sacrifices to afford healthcare: Gallup",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/gallup-survey-health-care/7761796338661/",
+      "summary": "Nearly half of Americans have dipped into savings or delayed paying household bills to afford healthcare over the past year, a new Gallup survey said.",
+      "source": "UPI",
+      "published": "2026-12-03T23:07:00+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7761796338661/2026/upi/d4b1e83314f0f0cc42aab5b5f7a19167/v1.2/Nearly-half-of-Americans-make-sacrifices-to-afford-healthcare-Gallup.jpg"
+    },
+    {
+      "id": "ca5e294505311225",
+      "title": "NYC City Council approves ban on fastest e-bikes from city streets",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/new-york-city-ebike/3891796337644/",
+      "summary": "The New York City Council on Thursday approved a ban on the fastest e-bikes from the city's streets, despite opposition from delivery workers.",
+      "source": "UPI",
+      "published": "2026-12-03T22:58:35+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/3891796337644/2026/i/17963385908254/v1.2/NYC-City-Council-approves-ban-on-fastest-e-bikes-from-city-streets.jpg"
+    },
+    {
+      "id": "3d1ce0d0e4adbcb0",
+      "title": "1 in 3 Americans skip medical care because of costs, survey finds",
+      "link": "https://www.cbsnews.com/news/health-care-costs-gallup-west-health-survey/",
+      "summary": "Millions of Americans are forced into difficult trade-offs, such as cutting back on food or skipping bill payments, to afford health care, a recent poll suggests.",
+      "source": "CBS News",
+      "published": "2026-12-03T22:54:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/03/f7bb7533-d8d3-47bf-a402-d248e7047fee/thumbnail/1200x630/2087396e469d63c3e3c591fc52e49b98/gettyimages-1355018117.jpg"
+    },
+    {
+      "id": "38d56045f47413ef",
+      "title": "Trump signs permitting bill into law despite environmental concerns",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/trump-bipartisan-permitting-bill/5081796334827/",
+      "summary": "President Donald Trump signed into law a sweeping measure overhauling federal permitting regulations despite opposition from environmental groups.",
+      "source": "UPI",
+      "published": "2026-12-03T22:17:43+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5081796334827/2026/upi/750e5f0346c656bf7d5760fdff744892/v1.2/Trump-signs-permitting-bill-into-law-despite-environmental-concerns.jpg"
+    },
+    {
+      "id": "afbbc3238129febd",
+      "title": "12/3: The Takeout with Major Garrett",
+      "link": "https://www.cbsnews.com/video/120326-the-takeout-with-major-garrett/",
+      "summary": "Nvidia CEO Jensen Huang testifies before a Senate panel; Fort Hood shooter Nidal Hasan set to be executed Saturday.",
+      "source": "CBS News",
+      "published": "2026-12-03T22:00:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/03/f72775e1-1d28-4a4d-a163-a94cdcb486ad/thumbnail/1200x630/5ad043f5b3253eed75c836c1e7c0b953/takeoutfull120326.jpg"
+    },
+    {
+      "id": "024cf73bff661b4e",
+      "title": "WATCH: Ohio man hears barking behind neighbor’s door as fire spreads and makes a split-second call",
+      "link": "https://www.foxnews.com/us/watch-ohio-man-hears-barking-behind-neighbors-door-fire-spreads-makes-split-second-call",
+      "summary": "Security video shows Blade Hunker kick down a Green Springs, Ohio, door to rescue Kristiana Ross&apos;s dog trapped inside during an apartment fire.",
+      "source": "Fox News",
+      "published": "2026-12-03T21:40:10+00:00",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ohio-apartment-fire-blade-hunker-kicks-door-dog-rescue.gif"
+    },
+    {
+      "id": "6d760538bb013909",
+      "title": "Trump issues more than 60 pardons and commutations",
+      "link": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+      "summary": "Trump \"pardon czar\" Alice Johnson was preparing to make phone calls to families for those expected to receive acts of clemency from the president, sources said.",
+      "source": "CBS News",
+      "published": "2026-12-03T21:40:00+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/03/a85fa6a3-1e1e-486d-aeb5-e8ebefa1f82f/thumbnail/1200x630g2/0c523fdcf24084a16f1c2142c945f250/gettyimages-2307320393.jpg"
+    },
+    {
+      "id": "5e06a083affd44bc",
+      "title": "U.S. jobless claims fall unexpectedly, drop to lowest level since 1969",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/labor-numbers-unemployment/8071796330680/",
+      "summary": "The number of Americans filing for unemployment benefits fell unexpectedly last week to their lowest level in more than 57 years, officials said.",
+      "source": "UPI",
+      "published": "2026-12-03T21:13:48+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8071796330680/2026/upi/1a810de28ebad4ed1bbb26f065bbee78/v1.2/US-jobless-claims-fall-unexpectedly-drop-to-lowest-level-since-1969.jpg"
+    },
+    {
+      "id": "0d598aac1b127787",
+      "title": "Small plane that crashed into a home in Texas killed both people on board",
+      "link": "https://abcnews.com/US/wireStory/2-dead-after-small-plane-crashes-home-bursts-138629678",
+      "summary": "Federal authorities say two people were killed when their a small plane crashed into a home in rural Texas during a training flight",
+      "source": "ABC News",
+      "published": "2026-12-03T21:06:19+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_e72b0e3c0336e59bf6532faec3d20c87_4x3_384.jpg"
+    },
+    {
+      "id": "bdb384a6e50e6f0f",
+      "title": "NSA urges tech industry to prep for \"post-quantum\" security threats",
+      "link": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+      "summary": "America's adversaries are already harvesting encrypted data to decrypt it once quantum computing becomes available, National Security Agency warns.",
+      "source": "CBS News",
+      "published": "2026-12-03T20:34:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/07/16/d8b3b041-44da-4e7b-876a-3bfe30dc4b1e/thumbnail/1200x630/b113df2e4dfe2367c8d29bcfe88c5a59/gettyimages-1998660059.jpg"
+    },
+    {
+      "id": "0b812d37f41979c2",
+      "title": "Crypto prices drop after NSA, tech giants urge improved security",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/national-security-agency-cryptocurrenty-bitcoin-ether-solana/9711796328348/",
+      "summary": "Crypto prices fell Thursday after intelligence agencies and tech giants urged security infrastructure be upgraded, worrying digital assets investors.",
+      "source": "UPI",
+      "published": "2026-12-03T20:18:51+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/9711796328348/2026/i/17963289571075/v1.2/Crypto-prices-drop-after-NSA-tech-giants-urge-improved-security.jpg"
+    },
+    {
+      "id": "f37484e431c53ad8",
+      "title": "Senator says Nvidia CEO Huang 'sold out America' in panel hearing",
+      "link": "https://www.upi.com/Top_News/US/2026/12/03/nvidia-huang-senate-panel-testimony/5821796309226/",
+      "summary": "Nvidia CEO Jensen Huang was back on Capitol Hill on Thursday to testify before the Senate Banking Committee on national security and export controls.",
+      "source": "UPI",
+      "published": "2026-12-03T20:09:53+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5821796309226/2026/upi/eea70652d37e03645a5f3e9df4177e0e/v1.2/Senator-says-Nvidia-CEO-Huang-sold-out-America-in-panel-hearing.jpg"
+    },
+    {
+      "id": "29a85190b89baf3d",
+      "title": "Daughter says dad caught with human skeleton is 'not a serial killer'; police rule out link to missing student",
+      "link": "https://www.foxnews.com/us/daughter-says-dad-caught-human-skeleton-not-serial-killer-police-rule-out-link-missing-student",
+      "summary": "Sean Boutin&apos;s daughter says the skeleton found in his New Hampshire van came from a college dumpster, insisting he is &quot;not a serial killer.&quot;",
+      "source": "Fox News",
+      "published": "2026-12-03T20:04:33+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/NH-Bones-Discovered-001.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "7359376f73d5690b",
+      "title": "Florida gang member with 76 prior charges triggers deadly shooting at ‘Girls Gone Wild’ party: police",
+      "link": "https://www.foxnews.com/us/florida-gang-member-76-prior-charges-triggers-deadly-shooting-girls-gone-wild-party-police",
+      "summary": "A &quot;Girls Gone Wild&quot; pajama party at a Davenport, Florida Airbnb turned deadly when alleged gang member Oral Walker Jr. opened fire, leaving six hurt.",
+      "source": "Fox News",
+      "published": "2026-12-03T19:43:37+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mom-charged-one-dead-6-hurt-girls-gone-wild-party-5_001.jpg?ve=1&tl=1"
+    },
     {
       "id": "db2d6f7b3dd0c513",
       "title": "911 calls capture chaos as hundreds of teens take over street in wealthy suburb during house party: report",
@@ -3780,996 +4707,6 @@
       "source": "PBS NewsHour",
       "published": "2026-11-27T19:39:21+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-27T175632Z_1120193469_RC2BWOA2OFJI_RTRMADP_3_IRAN-CRISIS-USA-SHIP-1024x576.jpg"
-    },
-    {
-      "id": "f0e0cba0d7f4965e",
-      "title": "CIA waterboarded more detainees than previously acknowledged",
-      "link": "https://www.upi.com/Top_News/US/2026/11/27/CIA-waterboarding-torture/8991795807117/",
-      "summary": "Newly declassified documents suggest the Central Intelligence Agency subjected more terrorism suspects to waterboarding following 9/11.",
-      "source": "UPI",
-      "published": "2026-11-27T19:29:45+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/8991795807117/2026/upi/23a67a550d1e398e32c049764b18f2f6/v1.2/CIA-waterboarded-more-detainees-than-previously-acknowledged.jpg"
-    },
-    {
-      "id": "023cabd72b367ed6",
-      "title": "DHS accuses California of endangering ICE officers after bodycam shows police telling agents 'good luck'",
-      "link": "https://www.foxnews.com/us/dhs-accuses-california-endangering-ice-officers-bodycam-shows-police-telling-agents-good-luck",
-      "summary": "Viral bodycam footage shows a Long Beach officer telling ICE agents they are on their own as rioters blocked exits during an Oct. 17 arrest in California.",
-      "source": "Fox News",
-      "published": "2026-11-27T19:20:57+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Long-Beach-ICE-Thumb-002.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "c554404c024358ae",
-      "title": "Powerful Thanksgiving Day storm causes flooding, power outages",
-      "link": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/",
-      "summary": "The storm hammered sections of the East Coast with torrential rain, high winds and flooding, knocking out power to hundreds of thousands of customers.",
-      "source": "CBS News",
-      "published": "2026-11-27T19:15:37+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/f291856a-4405-4f83-96c1-fff628394fda/thumbnail/1200x630/c1f132e0ae3186a4e945b24ea640e0d4/maryland-tree.jpg"
-    },
-    {
-      "id": "71feba648a222c14",
-      "title": "Pregnant inmate escapes in prison SUV after stop at Whataburger",
-      "link": "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/",
-      "summary": "Rebecca Taylor, who was not restrained because of her pregnancy, slid into the front seat of the transport vehicle and drove away.",
-      "source": "CBS News",
-      "published": "2026-11-27T19:13:23+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/9422cf5e-e885-456e-93db-6628def3a5ed/thumbnail/1200x630/fb79911738f3ed52916f0754f5376a47/rebecca-taylor-escape.jpg"
-    },
-    {
-      "id": "f512791910cec079",
-      "title": "U.S. says it disabled ship attempting to run blockade on Iranian ports",
-      "link": "https://www.upi.com/Top_News/US/2026/11/27/iran-persian-gulf-blockade/8441795804899/",
-      "summary": "The U.S. military said Friday it disabled a Palau-flagged commercial ship that was attempting to bypass its blockade on Iran's port.",
-      "source": "UPI",
-      "published": "2026-11-27T19:00:54+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/8441795804899/2026/upi_com/12f08ac0e2330bfb9d4a879da382b6f9/v1.2/US-says-it-disabled-ship-attempting-to-run-blockade-on-Iranian-ports.jpg"
-    },
-    {
-      "id": "e9d44bdb846cc219",
-      "title": "Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas",
-      "link": "https://www.pbs.org/newshour/science/using-a-drone-and-a-poop-sniffing-dog-scientists-perform-health-checks-on-endangered-orcas",
-      "summary": "In their search for their dwindling food source, the whales are spending less time in the Salish Sea, the maze of inland waters between Washington State and British Columbia.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T18:43:47+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/AP26325006551150-1024x683.jpg"
-    },
-    {
-      "id": "d9614d471b906d99",
-      "title": "Hackers breach Air Force's flagship cloud computing platform, report says",
-      "link": "https://www.foxnews.com/us/hackers-breach-air-force-flagship-cloud-computing-platform-report-says",
-      "summary": "Hackers reportedly breached the U.S. Air Force&apos;s Cloud One platform, putting sensitive personnel and logistics data at risk, sources told Reuters.",
-      "source": "Fox News",
-      "published": "2026-11-27T18:29:03+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Air_Force.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "ce771adbf1523ad8",
-      "title": "A Ukraine loan is in limbo after EU budget talks stall. Leaders will try again",
-      "link": "https://www.pbs.org/newshour/world/a-ukraine-loan-is-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again",
-      "summary": "The spending package is small compared to national budgets — around 1% to 1.2% of gross national income — but it encapsulates the ambitions of the world's biggest trading bloc and how it sees itself on the international stage.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T18:19:36+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-26T235857Z_136047752_RC2ZVOAFBF85_RTRMADP_3_EU-SUMMIT-1024x684.jpg"
-    },
-    {
-      "id": "d34c398b1903c9c7",
-      "title": "Sen. Deb Fischer's husband died by suicide, her office says",
-      "link": "https://www.cbsnews.com/news/sen-deb-fischer-husband-bruce-suicide/",
-      "summary": "\"His kindness, integrity, and quiet strength left a lasting impression on all who knew him,\" Sen. Deb Fischer said of her late husband, Bruce.",
-      "source": "CBS News",
-      "published": "2026-11-27T17:29:38+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/2dab4e84-ebcd-4c7e-bea4-d7c616359e89/thumbnail/1200x630/7c26202695c04fb96bc634de1c3952f3/ap19003789510229.jpg"
-    },
-    {
-      "id": "8b354d01912251d7",
-      "title": "Pizza Hut cofounder Dan Carney dies, nearly seven decades after launching business",
-      "link": "https://abcnews.com/US/wireStory/pizza-hut-cofounder-dan-carney-dies-decades-after-138483035",
-      "summary": "Dan Carney, who co-founded Pizza Hut with his brother nearly seven decades ago, has died",
-      "source": "ABC News",
-      "published": "2026-11-27T17:22:27+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_d9598b11d78baaca37583cafca43bda2_4x3_384.jpg"
-    },
-    {
-      "id": "9065a7126e1b5e43",
-      "title": "Stocks rise in abbreviated Black Friday trading as AI concerns ease",
-      "link": "https://www.upi.com/Top_News/US/2026/11/27/stocks-AI-thanksgiving/3631795799509/",
-      "summary": "U.S. stocks climbed Friday as investors returned from the Thanksgiving holiday, with AI shares attempting to recover from profitability concerns.",
-      "source": "UPI",
-      "published": "2026-11-27T17:17:43+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/3631795799509/2026/upi/e61f11950c0e48b13060122ef15cf6a7/v1.2/Stocks-rise-in-abbreviated-Black-Friday-trading-as-AI-concerns-ease.jpg"
-    },
-    {
-      "id": "a29976dc6623ad60",
-      "title": "NFL's Thanksgiving tripleheader has impressive comebacks and fantastic finishes",
-      "link": "https://www.pbs.org/newshour/nation/nfls-thanksgiving-tripleheader-has-impressive-comebacks-and-fantastic-finishes",
-      "summary": "Caleb Williams put the Chicago Bears in first place. Joe Milton III put a dagger in his former team's season. Tyler Bass put the Buffalo Bills in position for a No. 1 seed.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T17:03:28+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-26T212003Z_837781611_MT1USATODAY30452841_RTRMADP_3_NFL-CHICAGO-BEARS-AT-DETROIT-LIONS-1024x682.jpg"
-    },
-    {
-      "id": "8ac15ca1c7faa992",
-      "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump",
-      "link": "https://www.pbs.org/newshour/politics/republicans-rethink-tariffs-giving-democrats-an-opening-to-challenge-trump",
-      "summary": "After devastating election losses that centered on rising costs, many Republicans said they're open to reconsidering some of the levies that have become a central plank of Trump's global trade agenda.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T16:51:50+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-11T141701Z_915037207_RC2PLOAJAKCL_RTRMADP_3_USA-CONGRESS-1024x683.jpg"
-    },
-    {
-      "id": "d310d35f6961e43c",
-      "title": "Convicted killer who tortured teen to death complains about prison conditions after botched execution",
-      "link": "https://www.foxnews.com/us/convicted-killer-tortured-teen-death-complains-prison-conditions-botched-execution",
-      "summary": "Christa Pike&apos;s lawyers claim Tennessee prison officials are restricting her access to mental health experts after her botched Sept. 30 execution.",
-      "source": "Fox News",
-      "published": "2026-11-27T16:38:45+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/christa-pike-colleen-slemmer-split.png?ve=1&tl=1"
-    },
-    {
-      "id": "5b9e1c0f78cb9384",
-      "title": "Murdered college student's parents fume over accused killer's request for 'special pillow' in jail",
-      "link": "https://www.foxnews.com/us/murdered-college-student-parents-fume-accused-killer-request-special-pillow-jail",
-      "summary": "Sheridan Gorman&apos;s parents blast the accused killer&apos;s jail request for a special pillow, as Venezuelan illegal immigrant faces murder charges in Chicago.",
-      "source": "Fox News",
-      "published": "2026-11-27T16:28:11+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Medina-Jail.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "c8ddd679d057deb9",
-      "title": "Sales for Biden memoir fall far short of books by Obama, Clinton",
-      "link": "https://abcnews.com/US/wireStory/sales-biden-memoir-fall-short-books-obama-clinton-138481837",
-      "summary": "Former President Joe Biden&rsquo;s memoir &ldquo;Promise Me, America&rdquo; has sold around 21,000 copies during its first week on sale, according to Circana, a firm which tracks the physical book sales market",
-      "source": "ABC News",
-      "published": "2026-11-27T16:26:28+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_be240fbad570702200e0963d8fd43059_4x3_384.jpg"
-    },
-    {
-      "id": "3cc9cfaa920b7352",
-      "title": "As Google threatens to cut schools' search access, Los Angeles blocks AI features",
-      "link": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
-      "summary": "The LA district, which enrolls half a million students, has made no formal announcement, and the move caught parents and students by surprise, said Bridie Lee, a leader of Schools Beyond Screens LA.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T16:20:17+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-12T102024Z_627600482_RC29KOA8O2X4_RTRMADP_3_EU-ALPHABET-ANTIRUST-1024x682.jpg"
-    },
-    {
-      "id": "389a9e893fb9262e",
-      "title": "Before sunrise at Macy’s, a familiar Black Friday ritual returns despite weeks of online deals",
-      "link": "https://abcnews.com/US/wireStory/sunrise-macys-familiar-black-friday-ritual-returns-despite-138476606",
-      "summary": "Shoppers have flocked from Thanksgiving meals to Black Friday deals, braving weather challenges across the U.S. Black Friday remains the busiest day for physical stores, despite the rise of e-commerce and early online discounts",
-      "source": "ABC News",
-      "published": "2026-11-27T16:17:56+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_21e10113de5d5941024b3220bec29433_4x3_384.jpg"
-    },
-    {
-      "id": "30f066bed3ab5568",
-      "title": "Thanksgiving luncheon sickens 18 in suspected mass food poisoning",
-      "link": "https://www.upi.com/Top_News/US/2026/11/27/florida-mass-food-poisoning-thanksgiving/5711795794090/",
-      "summary": "A Thanksgiving luncheon at a medical company's headquarters left 18 people ill and sent 15 to the hospital in a suspected case of mass food poisoning.",
-      "source": "UPI",
-      "published": "2026-11-27T16:09:34+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/5711795794090/2026/upi_com/67050751110b6f409511a977d3e1afc0/v1.2/Thanksgiving-luncheon-sickens-18-in-suspected-mass-food-poisoning.jpg"
-    },
-    {
-      "id": "793ac48bd0ff1c33",
-      "title": "Serbia's student movement proposes a chemistry professor for presidency ahead of Dec. 27 ballot",
-      "link": "https://www.pbs.org/newshour/world/serbias-student-movement-proposes-a-chemistry-professor-for-presidency-ahead-of-dec-27-ballot",
-      "summary": "The presidential vote comes after the student movement defeated former President Aleksandar Vucic's right-wing Serbian Progressive Party in an early parliamentary ballot on Oct. 25.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T15:51:35+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-27T125431Z_1080693986_RC2BWOAS6Y0B_RTRMADP_3_SERBIA-POLITICS-STUDENTS-2-1024x683.jpg"
-    },
-    {
-      "id": "db77a91f7967ada9",
-      "title": "Zelenskyy urges the U.S. to pressure Putin, calling Trump's 'my friend' remark strange",
-      "link": "https://www.pbs.org/newshour/world/zelenskyy-urges-the-u-s-to-pressure-putin-calling-trumps-my-friend-remark-strange",
-      "summary": "\"He can't be a friend,\" Zelenskyy told the BBC in Kyiv, likening it to someone calling Adolf Hitler a friend during World War II.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T15:31:42+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-26T095524Z_1409572489_RC2KVOA35PZ6_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg"
-    },
-    {
-      "id": "eda96fc4440c1412",
-      "title": "Parts of the U.S. clean up, power outages being restored after Thanksgiving storm soaks East Coast",
-      "link": "https://www.pbs.org/newshour/nation/heavy-rain-winds-down-as-power-remains-out-for-hundreds-of-thousands-on-the-east-coast",
-      "summary": "The storms snarled travel, downed trees and power lines and led to water rescues from New York to Virginia.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T15:15:26+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-27T135817Z_337389670_RC2DWOAM6K0A_RTRMADP_3_USA-WEATHER-1024x546.jpg"
-    },
-    {
-      "id": "d58181f03920ea36",
-      "title": "Allstate roiled by tech outage over Thanksgiving week",
-      "link": "https://www.cbsnews.com/news/allstate-roiled-tech-outage-thanksgiving-week/",
-      "summary": "The insurer's systems are out of commission during the busiest road travel period of the year, leaving customers unable to access roadside assistance.",
-      "source": "CBS News",
-      "published": "2026-11-27T15:06:52+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/f99d84ce-f00f-4e72-8a6d-cc0fdef3bfa6/thumbnail/1200x630/a44e8396eee5d63c3bd1013260c38522/gettyimages-2306519918.jpg"
-    },
-    {
-      "id": "6706ade2e375df5f",
-      "title": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns",
-      "link": "https://www.pbs.org/newshour/economy/before-sunrise-at-macys-a-familiar-black-friday-ritual-returns-despite-weeks-of-online-deals",
-      "summary": "Black Friday produces more foot traffic at physical stores than any other day despite growing competition from e-commerce and brands rolling out steep holiday discounts online weeks in advance, according to retail technology company Sensormatic Solutions.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-27T14:59:54+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-27T133701Z_868131490_RC27WOA9BNAF_RTRMADP_3_HOLIDAYSHOPPING-RETAIL-BLACK-FRIDAY-NEW-YORK-1024x683.jpg"
-    },
-    {
-      "id": "c2f1bcaa052536d2",
-      "title": "Thanksgiving storms leave nearly 700,000 without power, disrupt travel",
-      "link": "https://www.upi.com/Top_News/US/2026/11/27/thanksgiving-storms-travel-power-grid/7831795790431/",
-      "summary": "Nearly 700,000 homes remained without power Friday after powerful storms battered both U.S. coasts over Thanksgiving, disrupting travel nationwide.",
-      "source": "UPI",
-      "published": "2026-11-27T14:58:34+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/7831795790431/2026/upi/dda7f8630bbf3ae385f2abacd81ae15d/v1.2/Thanksgiving-storms-leave-nearly-700000-without-power-disrupt-travel.jpg"
-    },
-    {
-      "id": "e16d9da125b97fc6",
-      "title": "Psychologists in their 80s become influencers doling out comedic life lessons",
-      "link": "https://www.cbsnews.com/video/psychologists-in-their-80s-become-influencers-doling-out-comedic-life-lessons/",
-      "summary": "Dr. Susan Thau and Dr. Sondra Goldstein, a pair of psychologists-turned-influencers in their 80s, are acting out comedy sketches crammed with lessons on how to cope and grow. Jo Ling Kent has more.",
-      "source": "CBS News",
-      "published": "2026-11-27T14:48:57+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/53de1ff5-1a86-4b43-8fff-6a78fd763dc0/thumbnail/1200x630/f1a9bcf7393f323e764a434624fd420f/cbsn-fusion-psychologists-in-their-80s-become-influencers-doling-out-comedic-life-lessons-thumbnail.jpg"
-    },
-    {
-      "id": "9330495bee7d978e",
-      "title": "Heavy rain and huge wind gusts slam Americans during Thanksgiving",
-      "link": "https://www.cbsnews.com/video/heavy-rain-and-huge-wind-gusts-slam-americans-during-thanksgiving/",
-      "summary": "Severe weather lashed parts of the U.S. on Thanksgiving with treacherous conditions that caused widespread power outages. Lilia Luciano reports.",
-      "source": "CBS News",
-      "published": "2026-11-27T14:39:27+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/f890426c-a9c7-44e8-b82c-b800823eb731/thumbnail/1200x630/de9fcf75ddf92a2580be219f6d1e1b05/cbsm-cr470c-monday-friday-clean-7-04-42-am-2026-11-27-ssqfqqys.jpg"
-    },
-    {
-      "id": "33bef3c10922bdba",
-      "title": "AI shopping agents face huge threats on Black Friday. Here's what to know.",
-      "link": "https://www.cbsnews.com/video/ai-shopping-agents-face-huge-threats-on-black-friday-heres-what-to-know/",
-      "summary": "Visa is bracing for a battle online among AI shopping agents targeted by fraudulent bots. Ash-har Quraishi has more.",
-      "source": "CBS News",
-      "published": "2026-11-27T14:33:47+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/f6ab33c5-68d8-46d6-9380-789dcf541b55/thumbnail/1200x630/57eb0e445402089290e57f8650751eed/cbsn-fusion-ai-shopping-agents-face-huge-threats-on-black-friday-heres-what-to-know-thumbnail.jpg"
-    },
-    {
-      "id": "75d167be57f8d02e",
-      "title": "Trump slams foes and threatens future vetoes in Thanksgiving posts",
-      "link": "https://www.cbsnews.com/video/trump-slams-foes-and-threatens-future-vetoes-in-thanksgiving-posts/",
-      "summary": "President Trump took questions from reporters during the Thanksgiving holiday. He touched on Jensen Huang's return to Nvidia and lauded his latest meeting with Russia's Vladimir Putin and China's Xi Jinping. Weijia Jiang reports.",
-      "source": "CBS News",
-      "published": "2026-11-27T14:23:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/3b2a9537-e1a2-4663-a3c4-2d0f8b7cb6b0/thumbnail/1200x630/474ea39675a5e60f4cc634ff41c5659c/cbsn-fusion-trump-slams-foes-and-threatens-future-vetoes-in-thanksgiving-posts-thumbnail.jpg"
-    },
-    {
-      "id": "f3987a8c82c1d6c0",
-      "title": "Black Friday deals enticing Americans after Thanksgiving",
-      "link": "https://www.cbsnews.com/video/black-friday-deals-enticing-americans-after-thanksgiving/",
-      "summary": "Shoppers braved the cold weather after Thanksgiving dinner to be primed for Black Friday deals. Tom Hanson and Kelly O'Grady have the latest on the best sales and how to take advantage of them.",
-      "source": "CBS News",
-      "published": "2026-11-27T14:18:54+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/06c7c13c-a884-4f3b-abf9-4bd3df408ce2/thumbnail/1200x630/9e343d0444fa753d408a035cfd0fb8d5/cbsn-fusion-black-friday-deals-enticing-americans-after-thanksgiving-thumbnail.jpg"
-    },
-    {
-      "id": "d7364050c59efc1f",
-      "title": "Eye Opener: Massive Thanksgiving storm hits U.S.",
-      "link": "https://www.cbsnews.com/video/eye-opener-massive-thanksgiving-storm-hits-us/",
-      "summary": "Heavy rains and winds impacted Americans on Thanksgiving and brought power outages to thousands around dinner time. All that and all that matters in today's Eye Opener.",
-      "source": "CBS News",
-      "published": "2026-11-27T14:09:00+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/dd2b11b3-5d90-4cb2-b88e-59c3c5406513/thumbnail/1200x630/36b1c4e4e66ace51eeed12494afef23c/cbsn-fusion-eye-opener-massive-thanksgiving-storm-hits-us-thumbnail.jpg"
-    },
-    {
-      "id": "c8f3104dfff76946",
-      "title": "Mother dies after walking into plane propeller at Alaska airport",
-      "link": "https://www.cbsnews.com/news/alaska-airport-propeller-death-christina-blake/",
-      "summary": "Christina Blake, 38, drove a car onto the taxiway of Big Lake Airport, then got out of the vehicle and walked toward a stopped plane.",
-      "source": "CBS News",
-      "published": "2026-11-27T13:56:00+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/64b2c8b8-6f84-4431-a47c-e506a05a321e/thumbnail/1200x630/6819328de0730ea077bf2cb2278e396f/alaska-484987443-1073610624801956-1070862214835874037-n.jpg"
-    },
-    {
-      "id": "66e7c3f8fc2d4f5e",
-      "title": "Illegal immigrant allegedly confessed to killing elderly military veteran for $50K in home attack: docs",
-      "link": "https://www.foxnews.com/us/illegal-immigrant-allegedly-confessed-killing-elderly-military-veteran-50k-home-attack-docs",
-      "summary": "Axel Chavez allegedly confessed to murdering Utah veteran James Witten, saying in court documents he was paid $50,000 to carry out the killing.",
-      "source": "Fox News",
-      "published": "2026-11-27T12:00:22+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/Witten-5.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "18fe1169a454eda7",
-      "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-      "link": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-      "summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays",
-      "source": "NPR",
-      "published": "2026-11-27T11:59:02+00:00",
-      "image": null
-    },
-    {
-      "id": "695ff2a523789100",
-      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-      "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
-      "source": "NPR",
-      "published": "2026-11-27T11:49:50+00:00",
-      "image": null
-    },
-    {
-      "id": "1a745e3d56a050fe",
-      "title": "Fox News ‘Antisemitism Exposed’ Newsletter: 'Hulk' actor Ruffalo no like Schumer",
-      "link": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-hulk-actor-ruffalo-no-like-schumer",
-      "summary": "Fox News&apos; &quot;Antisemitism Exposed&quot; newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
-      "source": "Fox News",
-      "published": "2026-11-27T11:37:26+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/mark-ruffalo-chuck-schumer.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "dfa36aa36296dddf",
-      "title": "Trump draws line on Somali welfare in Thanksgiving message and more top headlines",
-      "link": "https://www.foxnews.com/us/trump-somali-welfare-thanksgiving-message-nov-27-newsletter-more-top-headlines",
-      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-      "source": "Fox News",
-      "published": "2026-11-27T11:28:04+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/trump.png?ve=1&tl=1"
-    },
-    {
-      "id": "2766e9f43b2acc94",
-      "title": "Campus assault survivor warns colleges, families must step up to protect students amid wave of attacks",
-      "link": "https://www.foxnews.com/us/campus-assault-survivor-warns-colleges-families-must-step-protect-students-amid-wave-attacks",
-      "summary": "Survivor Skyler Boschen says recent attacks at NYU, Northwestern, Barnard and Stevens will continue unless colleges support survivors and parents act.",
-      "source": "Fox News",
-      "published": "2026-11-27T11:00:59+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/four-women-assaulted-on-college-campuses-3.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "4a54c9210dd83634",
-      "title": "Here's how GLP-1 drugs are changing people's shopping habits",
-      "link": "https://www.cbsnews.com/news/glp-1-drugs-food-apparel-shopping-habits/",
-      "summary": "More than 60 million Americans could be using the drugs by 2030, double the number that currently use them, according to a new forecast.",
-      "source": "CBS News",
-      "published": "2026-11-27T11:00:18+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/26/431dcc97-0ce5-419c-839c-b4957deaf7ec/thumbnail/1200x630/611d2a9b53066d02ed44827f576d06bf/gettyimages-2206041094.jpg"
-    },
-    {
-      "id": "713a095852bccded",
-      "title": "Anchoring on DayQuil, hiding from JLO and losing Bruce Springsteen | Straight Up with Vlad and Kelly",
-      "link": "https://www.cbsnews.com/video/anchoring-on-dayquil-hiding-from-jlo-and-losing-bruce-springsteen-straight-up-with-vlad-and-kelly/",
-      "summary": "This week, Vlad and Kelly hand over the producer's chair to you. In a special mailbag episode, they answer listener questions about everything from their most chaotic moments in live television and what it's really like to report from a war zone, to the celebrities who leave...",
-      "source": "CBS News",
-      "published": "2026-11-27T11:00:12+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/26/78657cbd-6cc9-4352-934b-00a1990c8111/thumbnail/1200x630/a3b8f07410a38fbd6577220a478b70b7/straightup112726.jpg"
-    },
-    {
-      "id": "669f7c0e37c566d3",
-      "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-      "summary": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's Thanksgiving Day Parade.",
-      "source": "NPR",
-      "published": "2026-11-27T10:59:36+00:00",
-      "image": null
-    },
-    {
-      "id": "c751d041c016f227",
-      "title": "Pregnant inmate escapes in New Mexico prison transport SUV during Whataburger stop",
-      "link": "https://www.foxnews.com/us/pregnant-inmate-escapes-new-mexico-prison-transport-suv-whataburger-stop",
-      "summary": "Pregnant inmate Rebecca Taylor escaped a New Mexico corrections vehicle during a Whataburger stop in Albuquerque following a prenatal appointment.",
-      "source": "Fox News",
-      "published": "2026-11-27T10:55:03+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/new-mexico-inmate-escaped-transport.png?ve=1&tl=1"
-    },
-    {
-      "id": "7f168f90b34ec8dc",
-      "title": "Trump mourns Florida detective killed by suspected drunk driver on Thanksgiving",
-      "link": "https://www.foxnews.com/us/trump-mourns-florida-detective-killed-suspected-drunk-driver-thanksgiving",
-      "summary": "President Donald Trump paid tribute to Palm Beach County Detective Alan Smith, a bomb squad expert killed in a wrong-way crash on I-95 on Thanksgiving.",
-      "source": "Fox News",
-      "published": "2026-11-27T10:49:27+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/detective-alan-smith-palm-beach-county.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "c9d42a4110a51a3a",
-      "title": "Can luxury save Macy's?",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-      "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-      "source": "NPR",
-      "published": "2026-11-27T10:01:00+00:00",
-      "image": null
-    },
-    {
-      "id": "f348230bb96943b8",
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-      "summary": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
-      "source": "NPR",
-      "published": "2026-11-27T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "99f53c3de373c111",
-      "title": "Screen-free tweens try their hand at Dungeons & Dragons",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-      "summary": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
-      "source": "NPR",
-      "published": "2026-11-27T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "d26e245c66732b16",
-      "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
-      "summary": "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
-      "source": "NPR",
-      "published": "2026-11-27T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "79c56e33cb3d5bb8",
-      "title": "Morning news brief",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6047116/morning-news-brief",
-      "summary": "Thanksgiving storm pummels the East Coast, Americans expected to spend record amount on Black Friday, Israeli rival factions consider deals in race to form a new government.",
-      "source": "NPR",
-      "published": "2026-11-27T09:47:08+00:00",
-      "image": null
-    },
-    {
-      "id": "14ac023c317d704d",
-      "title": "New balloons will fly in the postponed 100th Macy's Thanksgiving Day Parade",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6043796/new-balloons-will-fly-in-the-postponed-100th-macys-thanksgiving-day-parade",
-      "summary": "Some new balloons are set to fly in the weather-delayed Macy's Thanksgiving Day Parade.",
-      "source": "NPR",
-      "published": "2026-11-27T09:45:12+00:00",
-      "image": null
-    },
-    {
-      "id": "e86d8dfb44b51595",
-      "title": "Eagles rally to stun Cowboys coming back from 21 points behind",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6055519/eagles-stun-cowboys",
-      "summary": "Eagles QB Joe Milton threw two long touchdowns against the quarterback's former team, the Dallas Cowboys, for the the start of quite a comeback, after being down 31-10 early in the third quarter.",
-      "source": "NPR",
-      "published": "2026-11-27T08:23:12+00:00",
-      "image": null
-    },
-    {
-      "id": "7f8932ecc0871f7d",
-      "title": "Apple AirTag leads firefighters to cat stuck in narrow gap between cement walls",
-      "link": "https://www.foxnews.com/us/apple-airtag-leads-firefighters-cat-stuck-narrow-gap-cement-walls",
-      "summary": "Firefighters drilled through concrete to free a missing cat tracked by an Apple AirTag in California, reuniting the feline with its owner.",
-      "source": "Fox News",
-      "published": "2026-11-27T07:45:26+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/cat-rescued-california-wall-concrete-airtag.png?ve=1&tl=1"
-    },
-    {
-      "id": "c2a27cb766ca993e",
-      "title": "Florida detective killed by wrong-way driver on Thanksgiving",
-      "link": "https://www.upi.com/Top_News/US/2026/11/27/Palm-Beach-officer-death/1381795759570/",
-      "summary": "a Florida sheriff's detective was killed Thanksgiving when he was struck by a wrong-way driver on Interstate 95.",
-      "source": "UPI",
-      "published": "2026-11-27T06:52:49+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/1381795759570/2026/i/17957617651497/v1.2/Florida-detective-killed-by-wrong-way-driver-on-Thanksgiving.jpg"
-    },
-    {
-      "id": "9cb5b5775aa71e32",
-      "title": "New Mexico authorities search for pregnant woman who escaped during prison transport",
-      "link": "https://abcnews.com/US/wireStory/new-mexico-authorities-search-pregnant-woman-escaped-prison-138473645",
-      "summary": "New Mexico authorities say a pregnant woman serving prison time for vehicle thefts escaped by stealing a corrections transport vehicle",
-      "source": "ABC News",
-      "published": "2026-11-27T05:06:13+00:00",
-      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
-    },
-    {
-      "id": "227d465d1a366676",
-      "title": "Test results from samples taken after Iowa lead detonation are expected soon, EPA says",
-      "link": "https://abcnews.com/US/wireStory/epa-expects-iowa-lead-detonation-results-138473400",
-      "summary": "The U.S. Environmental Protection Agency says test results from samples taken after Wednesday's controlled detonation of lead azide in Iowa could come in Friday",
-      "source": "ABC News",
-      "published": "2026-11-27T03:22:12+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_bc178961a973a39834cbe249fd19183b_4x3_384.jpg"
-    },
-    {
-      "id": "896ef7312834fbae",
-      "title": "Authorities search for pregnant inmate who escaped custody",
-      "link": "https://www.upi.com/Top_News/US/2026/11/26/New-Mexico-pregnant-inmate-search/6661795745989/",
-      "summary": "A multiagency search has been launched after a pregnant inmate who escaped from correctional officers while being transported in New Mexico.",
-      "source": "UPI",
-      "published": "2026-11-27T03:09:40+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/6661795745989/2026/i/17957486595382/v1.2/Authorities-search-for-pregnant-inmate-who-escaped-custody.jpg"
-    },
-    {
-      "id": "e5e8c8d22b5d5dad",
-      "title": "China and other US trading partners hit back at Trump's new tariff plans",
-      "link": "https://abcnews.com/US/wireStory/china-us-trading-partners-hit-back-trumps-new-138464213",
-      "summary": "China, Japan, and other U.S. trading partners have protested planned tariff hikes by President Donald Trump's administration",
-      "source": "ABC News",
-      "published": "2026-11-27T02:51:56+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_b94a693004ad8f9b5e78f7aafb196a71_4x3_384.jpg"
-    },
-    {
-      "id": "b8e88feff15f589e",
-      "title": "Asian shares mostly rise ahead of Wall Street's reopening after the Thanksgiving holiday",
-      "link": "https://abcnews.com/US/wireStory/asian-shares-rise-ahead-wall-streets-reopening-after-138475582",
-      "summary": "Asian shares are mostly higher, following a market holiday on Wall Street for Thanksgiving",
-      "source": "ABC News",
-      "published": "2026-11-27T02:50:13+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_c7ef10c1dbc5fa09668bd4fe0729c613_4x3_384.jpg"
-    },
-    {
-      "id": "3610ec076ebc8cae",
-      "title": "Trump to visit maker of semiconductor chips, including Nvidia's",
-      "link": "https://www.cbsnews.com/news/trump-visit-tsmc-semiconductor-facility-phoenix-nvidia/",
-      "summary": "President Trump will visit the Phoenix TSMC facility, one of the largest manufacturers of advanced chips, including Nvidia's.",
-      "source": "CBS News",
-      "published": "2026-11-27T02:34:45+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/26/09f94c89-c243-4569-8f2d-14939887307f/thumbnail/1200x630/eefbaf4287709d9c9e2ee738e9f8ff63/ap26197250012177.jpg"
-    },
-    {
-      "id": "44acf15d3b23708b",
-      "title": "TPUSA mourns Florida high school chapter president killed with family in devastating plane crash",
-      "link": "https://www.foxnews.com/us/tpusa-mourns-florida-high-school-chapter-president-killed-family-devastating-plane-crash",
-      "summary": "Turning Point USA&apos;s student program is mourning Hunter Stokes, 16, who led its Fort Myers chapter, after the Cessna 210 he rode in crashed off Horn Island, Mississippi.",
-      "source": "Fox News",
-      "published": "2026-11-27T01:42:11+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/hunter-stokes.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "fb0d06a852fcc09a",
-      "title": "Iowa lead detonation results expected soon, EPA says",
-      "link": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/",
-      "summary": "The EPA conducted sampling at more than 130 structures in Iowa, including homes, schools, daycare centers and churches.",
-      "source": "CBS News",
-      "published": "2026-11-27T01:13:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/9c33dfc2-8f5a-4d22-93d7-8f4709477239/thumbnail/1200x630/e6fb08d5035b6126780688da658a21f2/ap26329781838480.jpg"
-    },
-    {
-      "id": "18f98e756030200b",
-      "title": "Georgia man accused of killing wife after dispute over children's Christmas presents",
-      "link": "https://www.foxnews.com/us/georgia-man-accused-killing-wife-dispute-childrens-christmas-presents",
-      "summary": "A Georgia man was charged with murder after police say he fatally shot his wife following an argument over Christmas presents for their four children.",
-      "source": "Fox News",
-      "published": "2026-11-27T00:56:49+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/ga-man-killed-wife-christmas-gifts.png?ve=1&tl=1"
-    },
-    {
-      "id": "e345b132e30ad810",
-      "title": "Texas town helps high school marching band stay in postponed Thanksgiving Day Parade",
-      "link": "https://www.cbsnews.com/video/texas-town-helps-high-school-marching-band-stay-postponed-thanksgiving-day-parade/",
-      "summary": "After the Thanksgiving Day Parade was postponed, a Texas high school saw an outpouring of support to make sure the marching band could still perform.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:44:32+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/06e2486b-ad74-4913-99c9-4d310da1d789/thumbnail/1200x630/e20398b4ce7bec22916e6cef769a7f33/cbsn-fusion-texas-town-helps-high-school-marching-band-stay-postponed-thanksgiving-day-parade-thumbnail.jpg"
-    },
-    {
-      "id": "505163819bcb91e7",
-      "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-      "link": "https://abcnews.com/US/wireStory/strobe-talbott-former-time-magazine-reporter-deputy-secretary-138472248",
-      "summary": "Strobe Talbott, a former Time magazine reporter and deputy secretary of state under President Bill Clinton, has died at 80",
-      "source": "ABC News",
-      "published": "2026-11-27T00:42:25+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_7bb2dad49c95c9925ae4fa1868c58655_4x3_384.jpg"
-    },
-    {
-      "id": "3a3fe1c3650ccc85",
-      "title": "How to protect your packages from porch pirates",
-      "link": "https://www.cbsnews.com/video/how-to-protect-packages-porch-pirates/",
-      "summary": "'Tis the season for online orders and holiday deliveries. But those packages stacking up outside the house are a lure for thieves, just waiting to steal your stuff. Jason Allen has more on protecting your items.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:37:17+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/4a2f925f-476b-4d95-b492-5e263edd68b1/thumbnail/1200x630/d7ee54a3e79e009f7d4b43ac73cf2733/cbsn-fusion-how-to-protect-packages-porch-pirates-thumbnail.jpg"
-    },
-    {
-      "id": "3017f7b50f2dd59a",
-      "title": "Inside Visa's effort to protect your money from AI holiday shopping scams",
-      "link": "https://www.cbsnews.com/video/inside-visas-effort-protect-your-money-ai-holiday-shopping-scams/",
-      "summary": "Friday is Black Friday, with Cyber Monday just around the corner, and a lot of shopping will be done by AI assistants. Scammers are using the same technology to rip off customers. Ash-har Quraishi has an exclusive look inside Visa's innovation center.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:34:31+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/46165ac6-47bf-4242-8d25-e288928ebc5c/thumbnail/1200x630/26dfa6d40ff62b05438b7f7c67f939d0/cbsn-fusion-inside-visas-effort-protect-your-money-ai-holiday-shopping-scams-thumbnail.jpg"
-    },
-    {
-      "id": "2702d3bd1df06a54",
-      "title": "Trump signs severe weather disaster declarations from Mar-a-Lago on Thanksgiving",
-      "link": "https://www.cbsnews.com/video/trump-signs-severe-weather-disaster-declarations-mar-a-lago-thanksgiving/",
-      "summary": "President Trump celebrated Thanksgiving at his resort in Palm Beach, Florida. He signed disaster declarations for Florida in the wake of severe weather. Weijia Jiang has more.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:32:27+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/ba8872cc-ce44-4fc8-9f49-ac0df65dd130/thumbnail/1200x630/b74107a844ef0da6d37c6ca1aae129be/cbsn-fusion-trump-signs-severe-weather-disaster-declarations-mar-a-lago-thanksgiving-thumbnail.jpg"
-    },
-    {
-      "id": "03f8e5943dc5df99",
-      "title": "Thanksgiving Day Parade performers vow to march on despite postponement",
-      "link": "https://www.cbsnews.com/video/thanksgiving-day-parade-performers-vow-march-despite-postponement/",
-      "summary": "The postponed Thanksgiving Day Parade has set up an unprecedented series of challenges for tens of thousands of people walking, working and watching along the parade route. Lilia Luciano reports.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:31:00+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/d574beeb-4ab2-4960-8a16-c74c5c436f67/thumbnail/1200x630/ba243ce9248e3701838273ca9553020c/cbsn-fusion-thanksgiving-day-parade-performers-vow-march-despite-postponement-thumbnail.jpg"
-    },
-    {
-      "id": "ab4c239eb2ad83a8",
-      "title": "Severe weather this Thanksgiving hits U.S. from California to New York",
-      "link": "https://www.cbsnews.com/video/severe-weather-thanksgiving-hits-us-california-new-york/",
-      "summary": "A Thanksgiving nor'easter brought powerful winds that knocked down a tree, crushing a home in Maryland. Major floods hit Virginia and New Jersey and the California coast were hit by king tides. Tom Hanson reports and Scott Padgett has the forecast.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:27:00+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/27/6df3082d-4e5f-45c7-bb33-df7ebc5e3c1e/thumbnail/1200x630/0ba99def5707f7e00c572470450b0638/cbsn-fusion-severe-weather-thanksgiving-hits-us-california-new-york-thumbnail.jpg"
-    },
-    {
-      "id": "afe647db471ca1b7",
-      "title": "Thanksgiving travel nightmare hits airports amid powerful nor'easter",
-      "link": "https://www.cbsnews.com/video/thanksgiving-travel-nightmare-hits-airports-amid-powerful-noreaster/",
-      "summary": "More than 2,000 flights have been delayed this Thanksgiving, and more than 400 were canceled as a powerful nor'easter, Cristian Benavides reports.",
-      "source": "CBS News",
-      "published": "2026-11-27T00:27:00+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/27/4dfd71a5-a1fc-44a5-bea5-19b65e28dd3f/thumbnail/1200x630/9560ed63cc5686801d98e1e5a6a421d8/cbsn-fusion-thanksgiving-travel-nightmare-hits-airports-amid-powerful-noreaster-thumbnail.jpg"
-    },
-    {
-      "id": "068a038ee80b867c",
-      "title": "Stormy Thanksgiving weather causes delays and damages for many Americans",
-      "link": "https://www.pbs.org/newshour/show/stormy-thanksgiving-weather-causes-delays-and-damages-for-many-americans",
-      "summary": "A stormy Thanksgiving day led to serious flooding, major power outages and disrupted travel plans. By Thursday evening, more than 900,000 customers were without power in at least eight states. The East Coast is grappling with a pair of storm systems affecting people from...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:55:26+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/storm-1024x683.jpg"
-    },
-    {
-      "id": "d2f82cd6bc566c68",
-      "title": "News Wrap: EPA reports 'zero' airborne lead in Iowa",
-      "link": "https://www.pbs.org/newshour/show/news-wrap-epa-reports-zero-airborne-lead-in-iowa",
-      "summary": "In our news wrap Thursday, the EPA is reporting \"zero\" airborne lead in Middletown, Iowa, a day after the Army detonated nearly five tons of toxic explosives, the Trump administration is planning for new, sharp tariffs on 14 countries, and President Trump says he told Russian...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:50:47+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/newswrap-9-1024x683.jpg"
-    },
-    {
-      "id": "55f539a0b3e3dac9",
-      "title": "Despite political divide, Americans often 'speak in one voice'",
-      "link": "https://www.pbs.org/newshour/show/despite-political-divide-americans-often-speak-in-one-voice",
-      "summary": "In this era of sharp American divide, politics has increasingly become a dish families work to keep off the Thanksgiving table. But in reality, data show Americans actually agree on many tough topics, spanning more than 100 policies. Lisa Desjardins spoke with two leading...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:45:13+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/politics-1-1024x683.jpg"
-    },
-    {
-      "id": "29137ef5f7a91a20",
-      "title": "How Democrats' election successes could lead to new climate change policies",
-      "link": "https://www.pbs.org/newshour/show/how-democrats-election-successes-could-lead-to-new-climate-change-policies",
-      "summary": "Even though it did not play a major role on the campaign trail, with Democrats' commanding wins nationwide as well as at the state level, some environmental groups are convinced that more substantive action is just around the corner. Caroline Spears, executive director of the...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:40:45+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/climate-1024x683.jpg"
-    },
-    {
-      "id": "264e8f73068ba7a0",
-      "title": "How women in Israel are playing larger roles in the military",
-      "link": "https://www.pbs.org/newshour/show/how-women-in-israel-are-playing-larger-roles-in-the-military",
-      "summary": "Israel has now been at war for the last three years, often alongside the United States. While women have long been at the forefront of the Israel Defense Forces, their roles are now expanding. Special correspondent Nurit Ben looks at their unique challenges.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:35:58+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/idf-1024x683.jpg"
-    },
-    {
-      "id": "6c2913dc063b6e25",
-      "title": "Journalist's experiences highlight challenges of being a family caregiver",
-      "link": "https://www.pbs.org/newshour/show/journalists-experiences-highlight-challenges-of-being-a-family-caregiver",
-      "summary": "More than 60 million Americans are caregivers for their family members, providing a wide range of needs. In November that work is recognized as National Family Caregivers Month. Richard Lui, a caregiver advocate who has directed two documentaries on the subject, joins Amna...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:30:16+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/caregiving-1024x576.jpg"
-    },
-    {
-      "id": "778267b9e84d0e8c",
-      "title": "11/26: CBS Evening News",
-      "link": "https://www.cbsnews.com/video/112626-cbs-evening-news/",
-      "summary": "Dangerous storms battering the East and West; coast-to-coast storms disrupt travel for millions.",
-      "source": "CBS News",
-      "published": "2026-11-26T23:30:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/27/21dcd3ab-cd0d-42cb-9c2b-fc5369007d4f/thumbnail/1200x630/a8ccb792fa4203c2424e923ad5a76040/enthumb1126.jpg"
-    },
-    {
-      "id": "a26c850f6b670944",
-      "title": "New book focuses on how to get through life's hardest days",
-      "link": "https://www.pbs.org/newshour/show/new-book-focuses-on-how-to-get-through-lifes-hardest-days",
-      "summary": "Today much of the country is focusing on life away from work, but most of us struggle daily with the demands of work, home and the constant pings of electronics. In this episode of our \"Settle In\" podcast, speaker and executive coach Jovian Zayne talks with Geoff Bennett...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:25:43+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/settlein-4-1024x576.jpg"
-    },
-    {
-      "id": "b70f30f35eb06bce",
-      "title": "The best strategies for holiday shopping in the age of AI",
-      "link": "https://www.pbs.org/newshour/show/the-best-strategies-for-holiday-shopping-in-the-age-of-ai",
-      "summary": "Americans are expected to spend more than $1 trillion on holiday shopping this year despite concerns about rising prices. PBS News digital video producer Cecilia Lallmann looks at the ways we could shop smarter this year, including with the help of artificial intelligence.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T23:20:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/christmas-1024x683.jpg"
-    },
-    {
-      "id": "95681d0ed1667bf6",
-      "title": "Rain, high winds batter East Coast, causing Thanksgiving travel woes",
-      "link": "https://www.upi.com/Top_News/US/2026/11/26/rain-high-winds-batter-East-Coast-causing-Thanksgiving-travel-woes/6271795730513/",
-      "summary": "Heavy rains and high winds left hundreds of thousands without power and caused travel delays along the U.S. East Coast on Thanksgiving Day.",
-      "source": "UPI",
-      "published": "2026-11-26T22:54:47+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/6271795730513/2026/i/17957327588288/v1.2/Rain-high-winds-batter-East-Coast-causing-Thanksgiving-travel-woes.jpg"
-    },
-    {
-      "id": "4b55ed5aa6a538c2",
-      "title": "Rocker the coonhound nabs Best in Show at 2026 National Dog Show",
-      "link": "https://www.cbsnews.com/news/2026-national-dog-show-winner-rocker-coonhound/",
-      "summary": "The black and tan coonhound defeated six other outstanding dogs to claim the 2026 National Dog Show's top honor.",
-      "source": "CBS News",
-      "published": "2026-11-26T22:53:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/8129a1b3-a54f-4821-8d96-21515d98f441/thumbnail/1200x630/85c084d0f53e607d85eefa66b3fdcfbb/az3y1761.jpg"
-    },
-    {
-      "id": "83a805525aa78695",
-      "title": "Judge declines to issue a long-term ban on taxpayer-funded, pro-Trump ads critics called propaganda",
-      "link": "https://www.pbs.org/newshour/politics/judge-declines-to-issue-a-long-term-ban-on-taxpayer-funded-pro-trump-ads-critics-called-propaganda",
-      "summary": "A federal judge on Wednesday sided against Democrats on the federal government's taxpayer-funded ads that promoted partisan messages and President Donald Trump ahead of the midterm elections, declining to extend a temporary ban.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T22:20:22+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-24T193133Z_1920881394_RC2JUOA900WS_RTRMADP_3_USA-TRUMP-1024x683.jpg"
-    },
-    {
-      "id": "ec1a697321ab37f7",
-      "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-      "link": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
-      "summary": "North Korean leader Kim Jong Un visited facilities that produce nuclear ingredients and called for building more nuclear weapons, days after ignoring U.S. President Donald Trump's offer to meet during his recent visit to Asia.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T21:48:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-25T233625Z_1320004856_RC2BVOA1E28I_RTRMADP_3_NORTHKOREA-NUCLEAR-1024x683.jpg"
-    },
-    {
-      "id": "0be77d554aa7d864",
-      "title": "Trump demands probe into revision to gross domestic product data",
-      "link": "https://www.upi.com/Top_News/US/2026/11/26/trump-GDP/7901795726829/",
-      "summary": "U.S. President Donald Trump called for a probe into third-quarter gross domestic product data that was released before the midterm elections.",
-      "source": "UPI",
-      "published": "2026-11-26T21:19:05+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/7901795726829/2026/upi/74e33d92e5a5497813ae57f10c3f20d6/v1.2/Trump-demands-probe-into-revision-to-gross-domestic-product-data.jpg"
-    },
-    {
-      "id": "f6f2c1e628c722ae",
-      "title": "No airborne lead detected after detonation in Iowa: EPA chief",
-      "link": "https://www.upi.com/Top_News/US/2026/11/26/iowa-army-lead-detonation/7841795722702/",
-      "summary": "No airborne lead has been detected after the U.S. Army's detonation of unstable explosives in Iowa, U.S. Environmental Proection Agency Lee Zeldin,",
-      "source": "UPI",
-      "published": "2026-11-26T20:05:42+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/7841795722702/2026/i/17957231733035/v1.2/No-airborne-lead-detected-after-detonation-in-Iowa-EPA-chief.jpg"
-    },
-    {
-      "id": "b25c2df67bc3ab80",
-      "title": "Nvidia CEO's comeback fuels debate over misogyny and impunity for the rich and powerful",
-      "link": "https://www.pbs.org/newshour/nation/nvidia-ceos-comeback-fuels-debate-over-misogyny-and-impunity-for-the-rich-and-powerful",
-      "summary": "Just over a year ago, the chief executive officer of an Ohio tech company was forced to resign when he was caught on video embracing an employee at a Coldplay concert. The CEO of McDonald's was among several pushed out over a consensual relationship at the height of the...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T19:33:22+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-25T164248Z_1477569435_RC2TZHAVKLNB_RTRMADP_3_NVIDIA-CEO-CONGRESS-1024x682.jpg"
-    },
-    {
-      "id": "fadfac9f0b142c9c",
-      "title": "EPA reports 'zero detection of airborne lead' day after Iowa lead azide detonation",
-      "link": "https://www.foxnews.com/us/epa-reports-zero-detection-airborne-lead-day-after-iowa-lead-azide-detonation",
-      "summary": "The EPA reports zero detection of airborne lead after the detonation of five tons of lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa.",
-      "source": "Fox News",
-      "published": "2026-11-26T19:20:16+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/lead-azide-detonation.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "a3f418e8f8ec6330",
-      "title": "Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65",
-      "link": "https://www.pbs.org/newshour/arts/andy-taylor-guitarist-of-new-wave-icons-duran-duran-dies-at-65",
-      "summary": "Andy Taylor, the original guitarist of the 1980s English new wave band Duran Duran, whose huge pop hits included \"Hungry Like the Wolf,\" \"The Reflex\" and \"Rio\" and were inextricably linked to the launch of MTV, has died. He was 65.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T19:01:29+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-25T231016Z_699008843_RC2BVOALVVF9_RTRMADP_3_PEOPLE-ANDYTAYLOR-1024x693.jpg"
-    },
-    {
-      "id": "cd91de9c3ff4eb33",
-      "title": "FedEx airplane overruns runway at Miami airport, temporarily closing all but 1 runway",
-      "link": "https://abcnews.com/US/wireStory/fedex-airplane-overruns-runway-miami-airport-temporarily-closing-138460484",
-      "summary": "Officials say a FedEx airplane has overrun a runway at the Miami International Airport",
-      "source": "ABC News",
-      "published": "2026-11-26T19:01:22+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_07567f757a4cef4356dfa4fc3bf5e561_4x3_384.jpg"
-    },
-    {
-      "id": "119911d9e7911847",
-      "title": "Fake online stores may fool AI shopping bots on Black Friday",
-      "link": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/",
-      "summary": "AI bots are accidentally steering shoppers toward websites and online shops created by scammers using AI.",
-      "source": "CBS News",
-      "published": "2026-11-26T19:00:44+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/75eddbdd-5004-4f6c-ac8d-8b5ccde28279/thumbnail/1200x630/0e9f0d65a724385d3d812da4c3f61329/gettyimages-2268685923.jpg"
-    },
-    {
-      "id": "ac592cd0cd4a684f",
-      "title": "Elon Musk doubles SpaceX share pledge for U.S. children",
-      "link": "https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/",
-      "summary": "Every child in the U.S. will receive one share of SpaceX from the company and one from Elon Musk.",
-      "source": "CBS News",
-      "published": "2026-11-26T18:22:34+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/276628c6-8945-4470-bc07-26fa5bafabb5/thumbnail/1200x630/b05a5f3c65c29e0b27e660f916348328/gettyimages-2306931777.jpg"
-    },
-    {
-      "id": "cbf2d98b57ba1028",
-      "title": "French cinema star G&eacute;rard Depardieu ordered to stand trial for rape and sexual assault",
-      "link": "https://www.pbs.org/newshour/world/french-cinema-star-gerard-depardieu-ordered-to-stand-trial-for-rape-and-sexual-assault",
-      "summary": "Gérard Depardieu, for decades one of France's most celebrated actors, has been ordered to stand trial on charges of raping and sexually assaulting a young actress, authorities said Thursday, less than two weeks after the cinema star abandoned his appeal of a sexual assault...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T18:16:37+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-26T140743Z_715081286_RC2XKDA942RC_RTRMADP_3_PEOPLE-DEPARDIEU-1024x683.jpg"
-    },
-    {
-      "id": "3d2c269fb8ba0190",
-      "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories",
-      "link": "https://www.pbs.org/newshour/politics/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories",
-      "summary": "President Donald Trump, who has staked his economic policy on growth in the artificial intelligence sector, will travel to Arizona on Dec. 4 to speak at the groundbreaking for a new Taiwan Semiconductor Manufacturing Co. computer chip foundry, according to both the White...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T17:52:23+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-25T104210Z_1395619294_RC2AQOALL05M_RTRMADP_3_USA-TRUMP-TARIFFS-1024x683.jpg"
-    },
-    {
-      "id": "e5a357ac1f4dc6af",
-      "title": "Texas band raises $350,000 to stay for Macy's Thanksgiving parade",
-      "link": "https://www.cbsnews.com/news/macys-thanksgiving-parade-marching-bands-delay-cost/",
-      "summary": "Other marching bands from around the U.S. are also raising funds to cover the cost of staying in New York City after the parade was rescheduled for Saturday.",
-      "source": "CBS News",
-      "published": "2026-11-26T17:42:30+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/26/7de482fa-f8b6-4a1d-bbb3-8d30f15aa167/thumbnail/1200x630/814e45e1b718f2712f5cef9f02f77725/gettyimages-2306681635.jpg"
-    },
-    {
-      "id": "b8d57941abc07c75",
-      "title": "Judge blocks Trump's latest attempt to restrict birthright citizenship",
-      "link": "https://www.upi.com/Top_News/US/2026/11/26/trump-citizenship/4511795714133/",
-      "summary": "A federal judge blocked U.S. President Donald Trump's latest attempt to restrict birthright citizenship for the children of international workers born in the country.",
-      "source": "UPI",
-      "published": "2026-11-26T17:38:56+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/4511795714133/2026/upi/0339e6fb81e2d1bcb5712aad4bfd5f25/v1.2/Judge-blocks-Trumps-latest-attempt-to-restrict-birthright-citizenship.jpg"
-    },
-    {
-      "id": "31f7af76eba9ec8b",
-      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine's power grid",
-      "link": "https://www.pbs.org/newshour/world/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid",
-      "summary": "Russia is preparing another major attack on Ukraine's energy infrastructure, logistics and critical services, Ukrainian President Volodymyr Zelenskyy said Thursday, as U.S. envoy Jared Kushner said Russian President Vladimir Putin has \"shown restraint\" in the war by agreeing...",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T17:24:27+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-26T073227Z_1346589342_RC21VOAU09RV_RTRMADP_3_UKRAINE-CRISIS-KRAMATORSK-1024x683.jpg"
-    },
-    {
-      "id": "d498fcbcd2c49b76",
-      "title": "Food banks see influx of families ahead of Thanksgiving",
-      "link": "https://www.cbsnews.com/news/thanksgiving-food-bank-demand-meal-costs/",
-      "summary": "Across the U.S., volunteers have noticed more families than usual seeking food assistance as people struggle with higher grocery costs.",
-      "source": "CBS News",
-      "published": "2026-11-26T17:19:34+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/26/fce003e2-8524-4632-84e2-9c5e1ae4288a/thumbnail/1200x630/a58c92c6082b8a65ec027d46b989b999/1795703844935.png"
-    },
-    {
-      "id": "a2c2aa4e67d30518",
-      "title": "ICE detains man in Mass. after he picks up lottery winnings",
-      "link": "https://www.cbsnews.com/news/ice-arrest-lottery-winnings-massachusetts/",
-      "summary": "The Massachusetts State Lottery posted on social media last week a photo of Ariel Velasquez-Morales, who won $1 million from a scratch-off ticket purchased in Boston.",
-      "source": "CBS News",
-      "published": "2026-11-26T16:45:56+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/26/7abe305b-9ccc-49fb-b65d-f851447d3db4/thumbnail/1200x630g2/fc6a1cc3d9af03a26389ba631de83c48/ice-lottery-detains.jpg"
-    },
-    {
-      "id": "a7a5a50b94ae9468",
-      "title": "Macy’s Thanksgiving Day Parade postponed: Has the holiday tradition ever been canceled?",
-      "link": "https://www.foxnews.com/us/macys-thanksgiving-day-parade-postponed-has-holiday-tradition-ever-been-canceled",
-      "summary": "Macy&apos;s Thanksgiving Day Parade was postponed by a powerful coastal storm, but the New York City tradition has been canceled only three times.",
-      "source": "Fox News",
-      "published": "2026-11-26T16:41:45+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/macys-thanksgiving-day-parade-1945-fox-news_.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "9a7631238b2bad61",
-      "title": "Trump calls GDP figures 'fake' and demands an investigation of Commerce Department",
-      "link": "https://www.pbs.org/newshour/politics/trump-calls-gdp-figures-fake-and-demands-an-investigation-of-commerce-department",
-      "summary": "President Donald Trump on Thursday accused his Commerce Department of purposely issuing incorrect economic growth figures before the midterm elections, and said he wants to launch an investigation.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T16:36:06+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-24T220218Z_1455087937_RC2KUOAYZ91P_RTRMADP_3_USA-TRUMP-1024x684.jpg"
-    },
-    {
-      "id": "513630d8fd137ed5",
-      "title": "Judge blocks FCC from early license review for ABC, which network says has had a chilling effect",
-      "link": "https://www.pbs.org/newshour/nation/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect",
-      "summary": "A federal judge on Wednesday blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses, agreeing with the network that the Trump administration was chilling the network's free speech rights.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T16:09:11+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-07-25T063519Z_1315409973_RC2RKMA9LGBP_RTRMADP_3_USA-TRUMP-DINNER-1024x682.jpg"
-    },
-    {
-      "id": "f3d6e18503e96ae2",
-      "title": "King tides and strong waves destroy part of Pacifica pier as officials warn of coastal flooding",
-      "link": "https://www.pbs.org/newshour/nation/king-tides-and-strong-waves-destroy-part-of-pacifica-pier-as-officials-warn-of-coastal-flooding",
-      "summary": "King tides combined with powerful waves destroyed part of a pier in Northern California on Wednesday, and officials warned more beachfront homes are at risk of flooding.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T15:41:49+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-25T214839Z_1371666650_RC26VOAARZ58_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
-    },
-    {
-      "id": "5c8f08009b134ad2",
-      "title": "Thanksgiving holiday plagued by heavy rain, wind and flooding across much of the U.S.",
-      "link": "https://www.pbs.org/newshour/nation/thanksgiving-holiday-plagued-by-heavy-rain-wind-and-flooding-across-much-of-the-u-s",
-      "summary": "Much of the U.S. is facing foul weather for Thanksgiving, with a storm in the East forcing the postponement of Macy's 100th Thanksgiving Day Parade and strong winds and king tides prompting flood warnings and knocking out part of a city pier in the West.",
-      "source": "PBS NewsHour",
-      "published": "2026-11-26T15:18:40+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-26T144359Z_1943412194_RC2PVOALWVBA_RTRMADP_3_USA-THANKSGIVING-PARADE-1024x683.jpg"
-    },
-    {
-      "id": "d4cbd2b365c2ca13",
-      "title": "Food banks overwhelmed as people struggle to afford Thanksgiving meals",
-      "link": "https://www.cbsnews.com/video/food-banks-overwhelmed-as-people-struggle-to-afford-thanksgiving-meals/",
-      "summary": "Food banks and resource centers are overwhelmed this season, with nearly 6.5 million fewer Americans receiving food assistance this year. Jason Allen reports.",
-      "source": "CBS News",
-      "published": "2026-11-26T14:39:36+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/52af378f-8b0e-4423-957a-d7aa1bebf70a/thumbnail/1200x630/4e2750878f6c04fe51513c8a46341da1/1795703844935.png"
-    },
-    {
-      "id": "89bc46f0acfc7d58",
-      "title": "FedEx plane slides off Miami runway while landing during stormy weather, causes ground stop",
-      "link": "https://www.cbsnews.com/video/fedex-plane-slides-off-miami-runway-while-landing-during-stormy-weather-causes-ground-stop/",
-      "summary": "A FedEx cargo plane slid off the runway at Miami International Airport on Wednesday. Kris Van Cleave reports.",
-      "source": "CBS News",
-      "published": "2026-11-26T14:00:21+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/651b4955-9462-4b07-aca6-32cb39c63831/thumbnail/1200x630/4996e9de3cde9f0632add73e0d01ae8c/cbsn-fusion-fedex-plane-slides-off-miami-runway-while-landing-during-stormy-weather-causes-ground-stop-thumbnail.jpg"
-    },
-    {
-      "id": "c1edb322f42efe9a",
-      "title": "Macy's parade postponed as inclement weather slams U.S.",
-      "link": "https://www.cbsnews.com/video/macys-parade-postponed-as-inclement-weather-slams-us/",
-      "summary": "The Macy's Thanksgiving Day Parade was postponed until Saturday due to severe weather conditions Thursday. Meanwhile, it's snowing in the Midwest and there are flood warnings on both coasts. Rob Marciano reports.",
-      "source": "CBS News",
-      "published": "2026-11-26T13:51:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/0f1d4218-ae72-47a2-9ff8-bfc18a8ffd78/thumbnail/1200x630/66f062e8752a6e11d01d3a328aaaca40/cbsn-fusion-macys-parade-postponed-as-inclement-weather-slams-us-thumbnail.jpg"
-    },
-    {
-      "id": "0b7b281c5663c7ed",
-      "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-      "link": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-      "summary": "As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.",
-      "source": "NPR",
-      "published": "2026-11-26T13:47:09+00:00",
-      "image": null
-    },
-    {
-      "id": "d0cc2ce12f9895ef",
-      "title": "The story behind this Eagles player's special Thanksgiving cleats",
-      "link": "https://www.cbsnews.com/news/philadelphia-eagles-player-special-cleats-for-thanksgiving-game/",
-      "summary": "For Philadelphia Eagles cornerback Jonathan Jones, the team's slogan has a personal meaning that extends beyond the football field.",
-      "source": "CBS News",
-      "published": "2026-11-26T13:47:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/24/a1ff575c-41dc-4956-ad3b-65235472e45b/thumbnail/1200x630/08b11a45fc3b170bc00a7f56497d185c/gettyimages-2301037950.jpg"
-    },
-    {
-      "id": "53235b40ca7b0044",
-      "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-      "link": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-      "summary": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
-      "source": "NPR",
-      "published": "2026-11-26T13:31:28+00:00",
-      "image": null
-    },
-    {
-      "id": "97a16b195490d17a",
-      "title": "No lead detected in Iowa air after Army's detonation, EPA says",
-      "link": "https://www.cbsnews.com/video/no-lead-detected-in-iowa-air-after-armys-detonation-epa-says/",
-      "summary": "No lead has been detected in the air near the Army's controlled blast site in Iowa, where they detonated nearly five tons of lead explosives on Wednesday, according to the Environmental Protection Agency. Some locals remain concerned. Ian Lee reports.",
-      "source": "CBS News",
-      "published": "2026-11-26T13:24:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/2fd03337-5073-462f-9d86-ecba0f87a803/thumbnail/1200x630/06a91ead81210d342fe6be0fce00f502/cbsn-fusion-no-lead-detected-in-iowa-air-after-armys-detonation-epa-says-thumbnail.jpg"
-    },
-    {
-      "id": "d8943c773580932a",
-      "title": "Eagles' Jonathan Jones on taking his love of flying to new heights",
-      "link": "https://www.cbsnews.com/video/eagles-jonathan-jones-on-taking-his-love-of-flying-to-new-heights/",
-      "summary": "The Philadelphia Eagles' Jonathan Jones initially went viral for flying himself to his contract signing. Now, he's talking with Kris Van Cleave about how he hopes to pass on his love of piloting and his charity that helps fly sick kids to medical appointments.",
-      "source": "CBS News",
-      "published": "2026-11-26T13:23:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/26/15b74640-f495-4165-8106-66bd4e5de028/thumbnail/1200x630/fef34a36c4d7c9efb460ed792d910db4/screenshot-2026-11-26-at-8-19-27-am.png"
     }
   ]
 }
