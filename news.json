@@ -1,6 +1,906 @@
 {
-  "last_updated": "2026-12-16T20:11:55.200896+00:00",
+  "last_updated": "2026-12-17T17:07:58.076019+00:00",
   "articles": [
+    {
+      "id": "f0c4d5e9197f80c1",
+      "title": "Slain woman identified over 50 years after her remains found",
+      "link": "https://www.cbsnews.com/news/slain-woman-identified-half-century-remains-found-oil-worker-dna/",
+      "summary": "Advanced DNA testing helped authorities identify a woman whose remains were discovered in a shallow grave in Oklahoma in 1974.",
+      "source": "CBS News",
+      "published": "2026-12-17T17:06:36+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/39c1cebe-02c0-4031-84b6-21f9d910de9d/thumbnail/1200x630/98f4221626f97f10dde372ee748c9571/dna-screenshot-2026-12-17-120505.png"
+    },
+    {
+      "id": "1d5383b8424811f7",
+      "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
+      "link": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+      "summary": "Commerce Secretary Howard Lutnick is defending himself under skeptical questioning from both Democrats and Republicans. Follow live updates.",
+      "source": "CBS News",
+      "published": "2026-12-17T17:05:01+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/ef6a5822-255b-4c0d-8d83-f123f1fe9cf7/thumbnail/1200x630/7cee2a30c76b626728fc512d759676c6/gettyimages-2310357925.jpg"
+    },
+    {
+      "id": "788d469b14af9189",
+      "title": "NTSB: Crashed Learjet was falling 50,000 feet per minute",
+      "link": "https://www.upi.com/Top_News/US/2026/12/17/ntsb-prliminary-report-learjet-crash-greenacres-florida/2411797525171/",
+      "summary": "The National Transportation Safety Board said the Learjet 60 that crashed Nov. 1 in Florida was falling at a rate of more than 50,000 feet per minute.",
+      "source": "UPI",
+      "published": "2026-12-17T16:47:23+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/2411797525171/2026/i/17975254035456/v1.2/NTSB-Crashed-Learjet-was-falling-50000-feet-per-minute.jpg"
+    },
+    {
+      "id": "00877124b5387ec4",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+      "source": "NPR",
+      "published": "2026-12-17T16:34:58+00:00",
+      "image": null
+    },
+    {
+      "id": "b658b0110390fc3d",
+      "title": "SpaceX begins to test booster ahead of Starship launch from Florida",
+      "link": "https://www.upi.com/Top_News/US/2026/12/17/spacex-booster-starship-tests/7271797522361/",
+      "summary": "SpaceX began testing on Super Heavy Booster 24 ahead of the launch of the Starship Flight 17 mission from NASA's Kennedy Space Center in Florida.",
+      "source": "UPI",
+      "published": "2026-12-17T16:34:10+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7271797522361/2026/upi/aea563db9626841e9682226bdf6555cc/v1.2/SpaceX-begins-to-test-booster-ahead-of-Starship-launch-from-Florida.jpg"
+    },
+    {
+      "id": "4a9615a926744a00",
+      "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
+      "link": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next",
+      "summary": "The override came with remarkable speed as Democrats and Republicans united against Trump less than 12 hours after his veto message was received.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-17T16:13:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131603Z_713074858_RC2O9PAL1R2E_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x638.jpg"
+    },
+    {
+      "id": "42423f09c3196908",
+      "title": "Pilot of missing NH plane believed to have left country",
+      "link": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+      "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+      "source": "CBS News",
+      "published": "2026-12-17T16:09:49+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/af8c70d8-86ad-475a-8e24-190befe6072f/thumbnail/1200x630/ae4508ee531019d729689ecb353c989c/mahn.jpg"
+    },
+    {
+      "id": "d2c275d5b022c8a9",
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+      "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+      "source": "NPR",
+      "published": "2026-12-17T16:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "9de13872cf2ed4bc",
+      "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
+      "link": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill",
+      "summary": "President Donald Trump vetoed a bill late Wednesday that would require his administration to release more files related to the late convicted sex offender, Jeffrey Epstein.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-17T15:59:59+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T220141Z_882382095_RC2L8PAUKYXY_RTRMADP_3_G20-SUMMIT-1024x684.jpg"
+    },
+    {
+      "id": "10356bf76015ebc0",
+      "title": "House overrides Trump's veto of Epstein Files Transparency Act II",
+      "link": "https://www.upi.com/Top_News/US/2026/12/17/Trump-vetos-Jeffrey-Epstein-bill/3151797485893/",
+      "summary": "President Donald Trump has vetoed a bill aimed at forcing his administration to release more files related to the investigation of Jeffrey Epstein",
+      "source": "UPI",
+      "published": "2026-12-17T15:56:59+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/3151797485893/2026/upi/e99672e996bab65b2d22f250dc840b0f/v1.2/House-overrides-Trumps-veto-of-Epstein-Transparency-Act-II.jpg"
+    },
+    {
+      "id": "f02ed9b8b6d32868",
+      "title": "House overrides Trump's veto of bill to release more Epstein files",
+      "link": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+      "summary": "House Republicans rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
+      "source": "CBS News",
+      "published": "2026-12-17T15:53:19+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/360db6c3-665d-4119-8663-aab56dd9c165/thumbnail/1200x630/fdb721d22cca4085595d22c268eb4291/gettyimages-2260273039.jpg"
+    },
+    {
+      "id": "7a4c5eef50bd6bcb",
+      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "link": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+      "summary": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-17T15:28:56+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg"
+    },
+    {
+      "id": "661e8f9883ca294e",
+      "title": "How to prevent a Christmas tree fire in your home",
+      "link": "https://www.cbsnews.com/video/how-to-prevent-a-christmas-tree-fire-in-your-home/",
+      "summary": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
+      "source": "CBS News",
+      "published": "2026-12-17T15:07:29+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/47fbc2f7-ca3d-48ba-be77-b4027f6d6705/thumbnail/1200x630/ad7a70a40578035758536226ebcf9907/cbsn-fusion-how-to-prevent-a-christmas-tree-fire-in-your-home-thumbnail.jpg"
+    },
+    {
+      "id": "1f8bed7794a3577b",
+      "title": "Report lays out final minutes before plane's fatal nosedive",
+      "link": "https://www.cbsnews.com/video/report-lays-out-final-minutes-before-planes-fatal-nosedive/",
+      "summary": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
+      "source": "CBS News",
+      "published": "2026-12-17T14:53:57+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/3569310b-7a16-4e27-8e28-0b75b3de0305/thumbnail/1200x630/89edddb8bd8b96bc59db7f0372c4fc9a/cbsn-fusion-report-lays-out-final-minutes-before-planes-fatal-nosedive-thumbnail.jpg"
+    },
+    {
+      "id": "7ce64bf81741fbc5",
+      "title": "Howard Lutnick said he expects Alice Huang to be indicted 'very soon'",
+      "link": "https://www.upi.com/Top_News/US/2026/12/17/lutnick-testify-senate-nvidia-chips/1891797514738/",
+      "summary": "Commerce Secretary Howard Lutnick said he believes Megaspeed executive Alice Huang will be indicted \"very soon.\" he did not elaborate on the statement.",
+      "source": "UPI",
+      "published": "2026-12-17T14:47:04+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/1891797514738/2026/upi/e72e1b911b92a52707ef13e64f9e6c05/v1.2/Howard-Lutnick-said-he-expects-Alice-Huang-to-be-indicted-very-soon.jpg"
+    },
+    {
+      "id": "d7e616fb8377228c",
+      "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
+      "link": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon",
+      "summary": "Commerce Secretary Howard Lutnick told lawmakers he expects Alice Huang, who had an affair with Nvidia CEO Jensen Huang, and her husband Kang Wei to be indicted \"very, very soon\" during his opening remarks in a Senate Banking hearing Thursday.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-17T14:46:08+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T143546Z_1711821366_RC2P9PAMVSHE_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x684.jpg"
+    },
+    {
+      "id": "a45cfe75bb59a4f8",
+      "title": "Trump vetoes 2nd Epstein files bill, daring Congress to override him",
+      "link": "https://www.pbs.org/newshour/politics/trump-vetoes-2nd-epstein-files-bill-daring-congress-to-override-him",
+      "summary": "President Donald Trump's veto is unlikely to stand for long. The House will immediately turn to an override of Trump's veto Thursday morning when members come into session.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-17T14:40:25+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131542Z_305228924_RC2O9PA8GLDH_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x683.jpg"
+    },
+    {
+      "id": "30d86c606fd442ce",
+      "title": "US applications for jobless benefits fall to 181,000, matching a 2026 low",
+      "link": "https://abcnews.com/US/wireStory/us-applications-jobless-benefits-fall-181000-matching-2026-139002252",
+      "summary": "The number of Americans filing for unemployment benefits tumbled to a 2026 low last week as layoffs remain rare",
+      "source": "ABC News",
+      "published": "2026-12-17T14:34:35+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_5580b6db038c91dcd77b3406cb38111a_4x3_384.jpg"
+    },
+    {
+      "id": "d71f30851e42d25c",
+      "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+      "link": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+      "summary": "Commerce Secretary Howard Lutnick is set to testify Thursday before the Senate Banking Committee as senators dig into how Nvidia's high-powered artificial intelligence chips made their way to China, in a widening national security probe touching President Donald Trump's...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-17T14:12:52+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T131521Z_383632662_RC2P9PA8W000_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x683.jpg"
+    },
+    {
+      "id": "76cb431cba4ce9d1",
+      "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+      "source": "CBS News",
+      "published": "2026-12-17T13:35:41+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/11/cb465192-a11d-41f8-8371-5087e79ef41b/thumbnail/1200x630/453aff8b782f67a2592e8633949d3165/jeffrey-epstein-promo.jpg"
+    },
+    {
+      "id": "2afeba2dd7e9daa2",
+      "title": "The supplies countries are telling residents to stock up on amid concerns over digital outages",
+      "link": "https://www.foxnews.com/us/supplies-countries-telling-residents-stock-up-amid-concerns-digital-outages",
+      "summary": "Canada urges citizens to build a 72-hour emergency kit with food, water and cash as officials warn tech outages could cripple power and 911 services.",
+      "source": "Fox News",
+      "published": "2026-12-17T13:11:22+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/931/523/emergency-preparedness-first-aid-supplies.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "76f8efca60309c08",
+      "title": "Key hearing set for man who was on brink of execution 3 times",
+      "link": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
+      "summary": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
+      "source": "CBS News",
+      "published": "2026-12-17T13:10:36+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/12/cc4a1a5f-c2a0-493b-badc-2109a63a961b/thumbnail/1200x630g1/e8ec806cc4cc108b8299866f84d9804c/ap26316738466359.jpg"
+    },
+    {
+      "id": "cca2a72f295b5b39",
+      "title": "Churches turn into Christmas assembly lines to pack meals for children in need",
+      "link": "https://abcnews.com/US/wireStory/churches-turn-christmas-assembly-lines-pack-meals-children-139000079",
+      "summary": "Thousands of volunteers recently gathered with the goal of packing a million meals for children facing chronic malnutrition around the world",
+      "source": "ABC News",
+      "published": "2026-12-17T12:50:18+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_e7d28bba110676cf9c2e835acab2efb4_4x3_384.jpg"
+    },
+    {
+      "id": "16097aeec1805903",
+      "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
+      "link": "https://www.foxnews.com/us/amazon-warns-move-delivery-operations-mamdani-backed-bill-becomes-law-more-top-headlines",
+      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "source": "Fox News",
+      "published": "2026-12-17T12:29:49+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/amazon-deliveries-mamdani-split3.png?ve=1&tl=1"
+    },
+    {
+      "id": "330c5c3481c37c7b",
+      "title": "UK will abolish Parliament’s unelected 700-year-old House of Lords as part of reforms",
+      "link": "https://abcnews.com/US/wireStory/uk-abolish-parliaments-unelected-700-year-house-lords-139000097",
+      "summary": "The UK will abolish Parliament&rsquo;s unelected 700-year-old House of Lords as part of Andy Burnham&rsquo;s political reforms",
+      "source": "ABC News",
+      "published": "2026-12-17T12:14:24+00:00",
+      "image": "https://s.abcnews.com/images/International/wirestory_9ff71433bbf3421710e0b4bc1d016329_4x3_384.jpg"
+    },
+    {
+      "id": "cce5e86fb37bc7eb",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "source": "NPR",
+      "published": "2026-12-17T12:13:24+00:00",
+      "image": null
+    },
+    {
+      "id": "254ead566d005271",
+      "title": "Torn-open gifts, 30 stab wounds and missing gun offer key clues in Tennessee official’s homicide",
+      "link": "https://www.foxnews.com/us/torn-open-gifts-30-stab-wounds-missing-gun-key-clues-tennessee-officials-homicide",
+      "summary": "Liberty Alderwoman Connie Martin was found stabbed 30 times, and a former FBI profiler says the scene points to a personal attack staged as a robbery.",
+      "source": "Fox News",
+      "published": "2026-12-17T12:00:35+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Tennessee-Alderman-Killed-hp_002.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "69e9622e039f1eb5",
+      "title": "Forget the resolutions. 5 shifts to unlock joy",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+      "source": "NPR",
+      "published": "2026-12-17T12:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "914b9a1aaf5afc4f",
+      "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
+      "link": "https://abcnews.com/US/wireStory/oklahoma-man-meals-death-row-back-court-hopes-138996272",
+      "summary": "An Oklahoma man who reached the brink of execution three times over a 1997 motel killing is set to learn whether he&rsquo;ll return to prison or walk out of court a fully free man",
+      "source": "ABC News",
+      "published": "2026-12-17T11:14:22+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_82ab1c89f104514bb1d105c4303cadf2_4x3_384.jpg"
+    },
+    {
+      "id": "0dbfc00543c4d3bb",
+      "title": "Minnesota prosecutor who charged Border Patrol agent drew outrage over no-prison plea deals in murder cases",
+      "link": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases",
+      "summary": "Mary Moriarty&apos;s juvenile plea deals in the Zaria McKeever murder drew a rare intervention by Gov. Tim Walz, who stripped her office of the prosecution.",
+      "source": "Fox News",
+      "published": "2026-12-17T11:00:34+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/931/523/mary-moriarty.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "8b9b61dacaeeaaa9",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+      "source": "NPR",
+      "published": "2026-12-17T10:22:33+00:00",
+      "image": null
+    },
+    {
+      "id": "e28f05ca2381e0a4",
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+      "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+      "source": "NPR",
+      "published": "2026-12-17T10:06:00+00:00",
+      "image": null
+    },
+    {
+      "id": "74bae01171a64d9c",
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+      "source": "NPR",
+      "published": "2026-12-17T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "bec78c7b230cbf55",
+      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "source": "NPR",
+      "published": "2026-12-17T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "9ee0b1ac301fa193",
+      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+      "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+      "source": "NPR",
+      "published": "2026-12-17T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "e6831507695e51e0",
+      "title": "'Due process rights trampled': U.S. deported record number of unaccompanied kids in 2026",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+      "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+      "source": "NPR",
+      "published": "2026-12-17T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "d58eb5f69f5263d6",
+      "title": "Pennsylvania reports two more measles-related deaths",
+      "link": "https://www.upi.com/Top_News/US/2026/12/17/Pennsylvania-measles-deaths/8811797497654/",
+      "summary": "Pennsylvania health officials have reported two more measles-related deaths amid the United States' worst measles resurgence in 35 years.",
+      "source": "UPI",
+      "published": "2026-12-17T09:23:10+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8811797497654/2026/upi_com/6b9ea46975460b1ed7250d2452c58499/v1.2/Pennsylvania-reports-two-more-measles-related-deaths.jpg"
+    },
+    {
+      "id": "bd16e2a7ba548341",
+      "title": "Third grader killed by elementary school HVAC fan",
+      "link": "https://www.upi.com/Top_News/US/2026/12/17/girl-dies-St-Louis-elementary-school-HVAC/8991797493245/",
+      "summary": "Authorities said a 9-year-old girl was killed by the fan of a heating and cooling system at a St. Louis elementary school.",
+      "source": "UPI",
+      "published": "2026-12-17T08:20:44+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8991797493245/2026/i/17974953914756/v1.2/Third-grader-killed-by-St-Louis-elementary-school-HVAC-fan.jpg"
+    },
+    {
+      "id": "d2b0a63f71cc6de5",
+      "title": "Boulders and rocks smash into truck and close part of Interstate 64 in Virginia",
+      "link": "https://abcnews.com/US/wireStory/boulders-rocks-smash-passing-truck-close-part-interstate-138984160",
+      "summary": "Rocks and boulders have slammed into an 18-wheeler and two other vehicles on a Virginia interstate highway",
+      "source": "ABC News",
+      "published": "2026-12-17T08:18:14+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_1e20b8dcc0b176fbe55e0bfeb55bd4d5_4x3_384.jpg"
+    },
+    {
+      "id": "c09752b7231cc103",
+      "title": "Ex-Venezuelan President Maduro returns to court to press sovereign immunity claims",
+      "link": "https://abcnews.com/US/wireStory/venezuelan-president-nicols-maduro-returns-court-press-sovereign-138996649",
+      "summary": "Former Venezuelan President Nicol&aacute;s Maduro and his wife, Cilia Flores, are returning to Manhattan federal court to press their claims that sovereign immunity protects them from drug trafficking and torture charges",
+      "source": "ABC News",
+      "published": "2026-12-17T08:02:21+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_de65ef8c42e53c976af6bf9bd9488bf3_4x3_384.jpg"
+    },
+    {
+      "id": "c20788a444635ec0",
+      "title": "House approves short-term extension of divisive national security surveillance measure",
+      "link": "https://abcnews.com/US/wireStory/house-approves-short-term-extension-divisive-national-security-138994398",
+      "summary": "The Republican-controlled House has approved a short-term reauthorization of a divisive national security surveillance tool that the United States has relied on to prevent terrorism and catch spies",
+      "source": "ABC News",
+      "published": "2026-12-17T08:02:16+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_70b1586899796140280ffae0a35e3f73_4x3_384.jpg"
+    },
+    {
+      "id": "106c7d299ddb4ebf",
+      "title": "FBI targets violent repeat offenders in NYC subway system with new federal crackdown",
+      "link": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
+      "summary": "FBI Director Kash Patel says &quot;Operation Safe Passage&quot; will send federal prosecutors into the New York City subway system to crush violent crime.",
+      "source": "Fox News",
+      "published": "2026-12-17T07:53:33+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/931/523/acting-attorney-general-fbi-director-fox-news-001.jpeg?ve=1&tl=1"
+    },
+    {
+      "id": "74799f1f9f4056b7",
+      "title": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+      "link": "https://abcnews.com/US/wireStory/trump-administration-ending-temporary-deportation-protections-sudanese-nationals-138984826",
+      "summary": "President Donald Trump&rsquo;s administration is ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to legally work in the United States for nearly three decades",
+      "source": "ABC News",
+      "published": "2026-12-17T07:52:05+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_37826a39d888e54774360cdfb94176d3_4x3_384.jpg"
+    },
+    {
+      "id": "b17c7a3f2a785b38",
+      "title": "FBI says it's investigating officer who shocked a 70-year-old woman with a Taser",
+      "link": "https://abcnews.com/US/wireStory/fbi-investigating-officer-shocked-70-year-woman-taser-138985078",
+      "summary": "The FBI says it is investigating the actions of an Oklahoma police officer who pepper-sprayed a 70-year-old woman and shocked her with a Taser three times during a traffic stop earlier this month",
+      "source": "ABC News",
+      "published": "2026-12-17T07:51:59+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_431994c596f9cb18192c06e5716dd077_4x3_384.jpg"
+    },
+    {
+      "id": "231aa179d6f65cff",
+      "title": "Alleged MS-13 members sentenced to life in prison over killings nearly 10 years ago",
+      "link": "https://abcnews.com/US/wireStory/alleged-ms-13-members-sentenced-life-prison-killings-138985258",
+      "summary": "Three men who prosecutors say were members of the violent MS-13 gang were sentenced to life in prison this week after a jury convicted them in a series of murders",
+      "source": "ABC News",
+      "published": "2026-12-17T07:51:54+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_3dcedbf08c738a56c5bf8dd1444acfac_4x3_384.jpg"
+    },
+    {
+      "id": "38e652520dcbe000",
+      "title": "The House Republican majority comes to a close. Turmoil was its trademark",
+      "link": "https://abcnews.com/US/wireStory/house-republican-majority-close-turmoil-trademark-138985529",
+      "summary": "The Republican-led House is ending its run much the way it began, namely stalled by GOP infighting and obstruction",
+      "source": "ABC News",
+      "published": "2026-12-17T07:51:48+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_cc22a68f0d2e07ac54647a0343a27f81_4x3_384.jpg"
+    },
+    {
+      "id": "f78c547878e9913a",
+      "title": "US man accused of planting bomb at Florida air base pleads not guilty after China kicks him out",
+      "link": "https://abcnews.com/US/wireStory/us-man-accused-planting-bomb-florida-air-base-138986773",
+      "summary": "U.S. federal prosecutors say a man who fled to China after leaving an explosive device outside MacDill Air Force Base in Tampa in March has been arrested and returned to the United States to face charges along with his sister",
+      "source": "ABC News",
+      "published": "2026-12-17T07:46:29+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_bdca4d1b8be3b4d3ad1dfe10a957242f_4x3_384.jpg"
+    },
+    {
+      "id": "e6d74cc5ef9976ef",
+      "title": "Texas Tech will forfeit its playoff game against Miami if QB Thomas Castellanos plays while ineligible, AP source says",
+      "link": "https://abcnews.com/US/wireStory/texas-tech-forfeit-playoff-game-miami-qb-thomas-138989245",
+      "summary": "Texas Tech will forfeit its playoff game against Miami if QB Thomas Castellanos plays while ineligible, AP source says",
+      "source": "ABC News",
+      "published": "2026-12-17T07:44:36+00:00",
+      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
+    },
+    {
+      "id": "0dedacd54e3450de",
+      "title": "ICE San Francisco director testifies officers detained people before arrest orders were issued",
+      "link": "https://abcnews.com/US/wireStory/ice-san-francisco-director-testifies-officers-detained-people-138989526",
+      "summary": "The director for U.S. Immigration and Customs Enforcement in San Francisco has testified in federal court that he learned last month about officers arresting people in the Bay Area without arrest orders",
+      "source": "ABC News",
+      "published": "2026-12-17T07:43:46+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_8bf19c3bc244b75fe4bf946fab4f402e_4x3_384.jpg"
+    },
+    {
+      "id": "f053a8af1210b76e",
+      "title": "Owner of Massachusetts assisted-living company indicted over fire that killed 10",
+      "link": "https://abcnews.com/US/wireStory/owner-massachusetts-assisted-living-company-indicted-fire-killed-138995384",
+      "summary": "An assisted-living company and its owner have been indicted on manslaughter charges nearly a year and a half after a fire at a center in Massachusetts killed 10 residents and injured dozens of others",
+      "source": "ABC News",
+      "published": "2026-12-17T07:39:17+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_3af73754437288fa8f28f62689f8c1f6_4x3_384.jpg"
+    },
+    {
+      "id": "d2cdd26911f867e9",
+      "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+      "link": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings",
+      "summary": "The National Park Service will now allow lawfully carried firearms in visitor center lobbies and exhibit halls, although employee offices stay off limits.",
+      "source": "Fox News",
+      "published": "2026-12-17T05:55:35+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/nps-logo.jpeg?ve=1&tl=1"
+    },
+    {
+      "id": "f70f5f945de52943",
+      "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
+      "link": "https://www.foxnews.com/us/dhs-urges-georgia-officials-honor-ice-detainer-illegal-immigrant-accused-nursing-home-arson",
+      "summary": "The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.",
+      "source": "Fox News",
+      "published": "2026-12-17T05:11:34+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mario-garcia-escobedo-ice-detainer.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "f9b4f89fd5903ff9",
+      "title": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
+      "link": "https://www.foxnews.com/us/florida-learjet-plunged-50000-feet-per-minute-deadly-crash-ntsb",
+      "summary": "The NTSB says the Learjet 60 plunged over 50,000 feet per minute after pilots reported ice and severe weather before a Mayday call in South Florida.",
+      "source": "Fox News",
+      "published": "2026-12-17T05:03:04+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/learjet-crash-south-florida-fireball.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "c7fe3161c8752b3c",
+      "title": "DHS moves to end TPS for Sudan despite civil war, humanitarian crisis",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/termination-TPS-Sudan/5381797478037/",
+      "summary": "The Trump administration on Wednesday moved to terminate deportation protections for more than 2,000 Sudanese immigrants in the United States.",
+      "source": "UPI",
+      "published": "2026-12-17T04:58:18+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5381797478037/2026/upi/b2b85d98f47bd63ae2c356e009223092/v1.2/DHS-moves-to-end-TPS-for-Sudan-despite-civil-war-humanitarian-crisis.jpg"
+    },
+    {
+      "id": "81ee7731ae7d5e1b",
+      "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+      "link": "https://abcnews.com/US/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967849",
+      "summary": "President Donald Trump is kicking off his Christmas vacation at Mar-a-Lago, although the White House isn't calling it that",
+      "source": "ABC News",
+      "published": "2026-12-17T03:49:44+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_528df4f85e9a1775124f48e6120fe65c_4x3_384.jpg"
+    },
+    {
+      "id": "74a1444ec3be17b8",
+      "title": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+      "link": "https://abcnews.com/US/wireStory/aviation-safety-reform-bill-based-dc-midair-collision-138994558",
+      "summary": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
+      "source": "ABC News",
+      "published": "2026-12-17T03:49:13+00:00",
+      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
+    },
+    {
+      "id": "a9e1ae3b62a2f993",
+      "title": "House passes aviation safety bill nearly 2 years after midair crash",
+      "link": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
+      "summary": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
+      "source": "CBS News",
+      "published": "2026-12-17T03:47:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/16/942a2d84-92e6-4851-8491-5de58b6ea466/thumbnail/1200x630/849e541cb39de4ddec552e6a3282243d/gettyimages-2307048786.jpg"
+    },
+    {
+      "id": "e74f8d6abaea70b1",
+      "title": "DOJ sues Houston over policy limiting police cooperation with ICE",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/latam-us-DOJ-sues-Houston-sanctuary-policies/6281797472830/",
+      "summary": "The Trump administration sued Houston on Wednesday over newly imposed restrictions on police cooperation with federal immigration authorities.",
+      "source": "UPI",
+      "published": "2026-12-17T02:44:49+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/6281797472830/2026/upi/1296320c679555a95be5e4c75dcc066d/v1.2/DOJ-sues-Houston-over-policy-limiting-police-cooperation-with-ICE.jpg"
+    },
+    {
+      "id": "570366c6f0a5fd69",
+      "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
+      "link": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
+      "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
+      "source": "CBS News",
+      "published": "2026-12-17T02:24:00+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/05/24/35ee9947-d014-4592-b339-b0e9f6b3e404/thumbnail/1200x630g9/f0f9177d697086c836244b5d5cbebd47/2024-05-12t102611z-1599746730-rc2to7ardj1e-rtrmadp-3-australia-usa-pilot.jpg"
+    },
+    {
+      "id": "2dc035fe568974ff",
+      "title": "9-year-old girl dies after being found inside school HVAC system",
+      "link": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/",
+      "summary": "A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third grader accessed the HVAC system.",
+      "source": "CBS News",
+      "published": "2026-12-17T02:01:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/07/9858e504-2d77-4016-b69f-324b10494bf4/thumbnail/1200x630/3af5b1482c062a63a8c11f138c396de4/gettyimages-2243470331.jpg"
+    },
+    {
+      "id": "c92e3f2515e820c4",
+      "title": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
+      "link": "https://www.cbsnews.com/video/vikings-star-justin-jefferson-hosts-fashion-show-at-minneapolis-childrens-hospital/",
+      "summary": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony Dokoupil has the story.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:59:58+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/cd3f3d3d-8c95-4fc9-8d3c-6a49cba49c5a/thumbnail/1200x630/99c1bc2cbb893504ec495aaee90092b5/8f3de56b-e70a-4916-b65c-a6b63de8aa80.png"
+    },
+    {
+      "id": "53fdfc4187071a30",
+      "title": "Beloved California ER nurse, 28, killed by suspected drunken driver during Hawaii family visit: police",
+      "link": "https://www.foxnews.com/us/beloved-california-er-nurse-28-killed-suspected-drunken-driver-hawaii-family-visit-police",
+      "summary": "ER nurse Lillyan Upp, 28, was killed last week on Maui&apos;s Haleakala Highway, when a suspected drunken driver veered into oncoming traffic, police said.",
+      "source": "Fox News",
+      "published": "2026-12-17T00:35:10+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lillyan-upp-california-er-nurse-maui-fatal-crash.png?ve=1&tl=1"
+    },
+    {
+      "id": "cf84a71ee8dca1af",
+      "title": "North Carolina road rage incident caught on camera",
+      "link": "https://www.cbsnews.com/video/north-carolina-road-rage-incident-caught-on-camera/",
+      "summary": "The driver of an SUV in North Carolina has been accused of assault with a deadly weapon after he was caught on camera repeatedly ramming another vehicle on the highway. Skyler Henry reports.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:34:38+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/56174ac3-d104-454a-9eb7-549bde5896ad/thumbnail/1200x630/a96bae072467337a58ebe6296d86b3c0/cbsn-fusion-north-carolina-road-rage-incident-caught-on-camera-thumbnail.jpg"
+    },
+    {
+      "id": "dfcc4358e4d869cb",
+      "title": "Inside largest Ukraine-Russia prisoner swap since war began",
+      "link": "https://www.cbsnews.com/video/inside-largest-ukraine-russia-prisoner-swap-since-war-began/",
+      "summary": "Inside Ukraine, fathers, sons and brothers returned to their families in what is the largest prisoner-of-war exchange in the nearly five-year Russian invasion. Aidan Stretch is there.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:32:31+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/72ff3d7c-e9cd-4e4a-bc18-d713793a92a9/thumbnail/1200x630/75e9dcd42ea1dea805083c56d6c22b08/cbsn-fusion-inside-largest-ukraine-russia-prisoner-swap-since-war-began-thumbnail.jpg"
+    },
+    {
+      "id": "c91b41db1b96b162",
+      "title": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
+      "link": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+      "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:32:09+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg"
+    },
+    {
+      "id": "d247691370f93c35",
+      "title": "Details on the Pentagon's plans to send troops to Guantanamo Bay",
+      "link": "https://www.cbsnews.com/video/details-pentagons-plans-send-troops-guantanamo-bay/",
+      "summary": "President Trump has repeatedly suggested possible U.S. military action against Cuba, saying something could happen there soon. Now, sources say the Pentagon is planning to move hundreds of American troops to Guantanamo Bay. Charlie D'Agata has more.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:27:23+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/581bdb06-987c-4fac-a56d-c63056de7537/thumbnail/1200x630/f54947a1dde12adf55d0eabdc8660e5f/cbsn-fusion-details-pentagons-plans-send-troops-guantanamo-bay-thumbnail.jpg"
+    },
+    {
+      "id": "1f00093c030609f6",
+      "title": "5 flights declare emergencies due to severe turbulence",
+      "link": "https://www.cbsnews.com/video/5-flights-declare-emergencies-due-severe-turbulence/",
+      "summary": "High winds and dangerous turbulence delayed hundreds of takeoffs on Tuesday, with at least five aircraft declaring mid-flight emergencies due to the rough air. Kris Van Cleave has more.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:23:54+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/9a7d4e83-9a03-4495-81fa-793142bbad8e/thumbnail/1200x630/a2a43e412da8a6a978d0c9368a18a068/cbsn-fusion-5-flights-declare-emergencies-due-severe-turbulence-thumbnail.jpg"
+    },
+    {
+      "id": "c22b8c9bf2d664c4",
+      "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
+      "link": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
+      "summary": "A State Department cable from six months ago, exclusively reviewed by CBS News, revealed that U.S. officials in Taiwan blamed the Commerce Department for failing to police runaway smuggling of AI chip exports to China. Jo Ling Kent has more.",
+      "source": "CBS News",
+      "published": "2026-12-17T00:15:52+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/42230b9d-3aa8-48b7-9680-c5c281208dd4/thumbnail/1200x630/e324e763ca23a59786861e9404bc6170/cbsn-fusion-state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year-thumbnail.jpg"
+    },
+    {
+      "id": "32acc1b6d8e7488a",
+      "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+      "link": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
+      "summary": "Minnesota prosecutors are seeking the arrest of a Border Patrol agent who shot and killed Alex Pretti last winter. The agent, Jesus Ochoa, is charged with second-degree murder. He is not in custody and is believed to be in Texas. The Justice Department is opposed to his...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:55:52+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/alexpretti-1-1024x683.jpg"
+    },
+    {
+      "id": "39c6d22d23538c75",
+      "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+      "link": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+      "summary": "Wednesday on the News Hour, the Supreme Court will hear President Trump's appeal against an $83 million defamation judgment he owes writer E. Jean Carroll, four states are suing some of the world's biggest tech companies over what they call their 'high-risk' AI models and...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:50:12+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-4-1024x683.jpg"
+    },
+    {
+      "id": "719d060f1e6ecb7d",
+      "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+      "link": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
+      "summary": "Following his dinner with Chinese leader Xi Jinping, President Trump said he would \"love\" to sell more relatively low-level semiconductors to China. The president's willingness to collaborate and cooperate with America's chief rival comes ahead of a key congressional hearing...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:45:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/trumpxi-1024x683.jpg"
+    },
+    {
+      "id": "c5231c03d80a2b4d",
+      "title": "What's in the farm bill Congress is racing to pass before the year ends",
+      "link": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
+      "summary": "Congress is racing to get a bill across the finish line that would reinforce the federal safety net for farmers, while delaying changes to the Supplemental Nutrition Assistance Program that were part of last year's Republican tax bill. It would also expand sales of gasoline...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:40:35+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/farm-1024x683.jpg"
+    },
+    {
+      "id": "452c6c0972cb9df5",
+      "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
+      "link": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
+      "summary": "\"Naza\" is Hebrew shorthand for collateral damage. It's also the title of a documentary examining how the Israeli military has carried out its campaign in Gaza since the Hamas terrorist attack of Oct. 7, 2023. It has been shortlisted for an Oscar for Best Documentary Feature....",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:35:00+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/naza-1024x576.jpg"
+    },
+    {
+      "id": "256d1ed2217ea068",
+      "title": "Federal prosecutors use anti-terror law to combat transit violence",
+      "link": "https://abcnews.com/US/wireStory/after-subway-killing-federal-prosecutors-anti-terror-law-138989113",
+      "summary": "U.S. prosecutors have used an anti-terrorism law passed after the 9/11 attacks to bring charges this week against two people accused of violent acts on New York City&rsquo;s subway system",
+      "source": "ABC News",
+      "published": "2026-12-16T23:34:37+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_3b72b5873d111f5955f224f084c8b349_4x3_384.jpg"
+    },
+    {
+      "id": "29470125e3634b38",
+      "title": "The debate over America's role in a changing world",
+      "link": "https://www.pbs.org/newshour/show/the-debate-over-americas-role-in-a-changing-world",
+      "summary": "How involved should the U.S. be in the affairs of other nations? Americans have debated this question since the country's founding, and they're wrestling with it again today. At Washington's DACOR Bacon House, a gathering place for the diplomatic community, Judy Woodruff...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:30:11+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/crossraods-1024x576.jpg"
+    },
+    {
+      "id": "7701169e6304bf7c",
+      "title": "12/16: CBS Evening News",
+      "link": "https://www.cbsnews.com/video/121626-cbs-evening-news/",
+      "summary": "Commerce Secretary Howard Lutnick is set to testify over his oversight of Nvidia chip exports; high winds cause dangerous turbulence and flight delays.",
+      "source": "CBS News",
+      "published": "2026-12-16T23:30:00+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/c719c950-8f3a-4def-81b1-95a0d95fc01f/thumbnail/1200x630/4f0108d976c34faf11b9aa7e3b1f3d9b/enthumb1216.jpg"
+    },
+    {
+      "id": "d7674161a24ba9d7",
+      "title": "A Brief But Spectacular take on talking with people who disagree with you",
+      "link": "https://www.pbs.org/newshour/show/a-brief-but-spectacular-take-on-talking-with-people-who-disagree-with-you",
+      "summary": "At a time when political divisions can make conversation feel impossible, Manu Meel believes democracy depends on our willingness to keep talking. He is the founder and CEO of BridgeUSA, a student-led organization bringing young people together across political differences....",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T23:25:01+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/bbs-1024x576.jpg"
+    },
+    {
+      "id": "1461c013aad660d2",
+      "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
+      "link": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts",
+      "summary": "Pam Owens, 79, says she was fired from a Tennessee government job over Facebook posts about Charlie Kirk, then landed a $400,000 settlement with the state.",
+      "source": "Fox News",
+      "published": "2026-12-16T23:09:54+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/pam-owens-charlie-kirk.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "4a7c25f7a89fa37b",
+      "title": "The U.S. spent $3.9B on private immigrant detention centers. State oversight could suffer",
+      "link": "https://www.pbs.org/newshour/politics/the-u-s-spent-3-9b-on-private-immigrant-detention-centers-state-oversight-could-suffer",
+      "summary": "The question has loomed over the immigration crackdown since just after President Donald Trump returned to office: Where do you put the hundreds of thousands of people being swept up in arrests?",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T22:46:10+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-27T145748Z_1720711591_RC22OLAX4B5V_RTRMADP_3_USA-RIGHTS-UN-1024x683.jpg"
+    },
+    {
+      "id": "3a9d0a375f8bf1c1",
+      "title": "Air Force conscientious objector cites Iran school bombing as catalyst",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/Air-Force-conscientious-objector-cites-Iran-school-bombing-catalyst/6181797456480/",
+      "summary": "A former U.S. Air Force pilot who won an honorable discharge as a conscientious objector says the bombing of a girls' school in Iran motivated him.",
+      "source": "UPI",
+      "published": "2026-12-16T22:37:40+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/6181797456480/2026/i/17974598536215/v1.2/Air-Force-conscientious-objector-cites-Iran-school-bombing-as-catalyst.jpg"
+    },
+    {
+      "id": "2601d1de1b3e1572",
+      "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
+      "link": "https://www.foxnews.com/us/possible-vampire-frosty-bitten-video-barefoot-man-leaves-inflatable-christmas-snowman-deflated",
+      "summary": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
+      "source": "Fox News",
+      "published": "2026-12-16T22:27:35+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Wisconsin-snowman-deflate.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "0e1eed68f9af04c0",
+      "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
+      "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+      "summary": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T22:19:44+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T154115Z_1277247358_RC219PATFLSA_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE-1024x683.jpg"
+    },
+    {
+      "id": "a59726b37a5768ca",
+      "title": "Trump's Medicaid cuts stripped many legal immigrants of benefits. Here's how one family is navigating changes",
+      "link": "https://www.pbs.org/newshour/nation/trumps-medicaid-cuts-stripped-many-legal-immigrants-of-benefits-heres-how-one-family-is-navigating-changes",
+      "summary": "Approximately 1.4 million immigrants living legally in the U.S. will lose food assistance and health insurance coverage by 2034 under new restrictions rolled out Trump's tax and spending law.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T22:02:12+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/PXL_20261022_161454212-1024x578.jpg"
+    },
+    {
+      "id": "051ccc5df37b03b0",
+      "title": "Feds target violent NYC subway crime as police chief warns 'the status quo is intolerable'",
+      "link": "https://www.foxnews.com/us/feds-target-violent-nyc-subway-crime-police-chief-warns-status-quo-intolerable",
+      "summary": "Daniel Evans and Alvin Suber face federal charges after a Rockefeller Center hammer attack and Bronx subway shooting as &quot;Operation Safe Passage&quot; launches.",
+      "source": "Fox News",
+      "published": "2026-12-16T22:01:51+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/alvin-suber-daniel-evans.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "7bca417a861f3b0a",
+      "title": "National Parks to allow firearms in visitor centers, most facilities",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/national-park-service-allows-firearms-visitors-centers/7881797457842/",
+      "summary": "The National Park Service announced Wednesday that visitors will be allowed to carry a firearm if they are lawfully permitted to possess one.",
+      "source": "UPI",
+      "published": "2026-12-16T22:01:38+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7881797457842/2026/upi/0344e3aaa88d530d0067472617fa9920/v1.2/National-Parks-to-allow-firearms-in-visitor-centers-most-facilities.jpg"
+    },
+    {
+      "id": "361cf5b80273e176",
+      "title": "12/16: The Takeout with Major Garrett",
+      "link": "https://www.cbsnews.com/video/121626-the-takeout-with-major-garrett/",
+      "summary": "New New York Times report on Jensen Huang's affairs; last day for Trump to sign new Epstein files bill.",
+      "source": "CBS News",
+      "published": "2026-12-16T22:00:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/7b4fb852-bff2-4757-ab22-0feb09268ad2/thumbnail/1200x630/e2b7d40e5243ea230ed500be07f6a1e9/takeoutfull121626.jpg"
+    },
+    {
+      "id": "b388d15841050d31",
+      "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+      "link": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+      "summary": "Alaska authorities said Wednesday that they have closed a criminal investigation into the state's U.S. Senate election, finding no evidence that laws were broken when a candidate with the same name as the incumbent appeared on the ballot.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T21:52:28+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-01T142500Z_663978303_RC22ZOA75VUZ_RTRMADP_3_USA-CONGRESS-DEMOCRATS-1024x679.jpg"
+    },
+    {
+      "id": "e781758961f36b89",
+      "title": "Thousands of officers salute slain Jersey Shore police officer as widow shares emotional farewell",
+      "link": "https://www.foxnews.com/us/thousands-officers-salute-slain-jersey-shore-police-officer-widow-shares-emotional-farewell",
+      "summary": "Thousands of officers gathered at the Jersey Shore to honor Barnegat Township Police Officer Evan Sands, who was fatally shot during a traffic stop two weeks ago.",
+      "source": "Fox News",
+      "published": "2026-12-16T21:38:42+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Evan-Sands-funeral-thumb.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "3f596397b8889d67",
+      "title": "2 LaGuardia controllers were fired for leaving early on night jet struck truck, memo shows",
+      "link": "https://www.pbs.org/newshour/nation/2-laguardia-controllers-were-fired-for-leaving-early-on-night-jet-struck-truck-memo-shows",
+      "summary": "Two air traffic controllers have been fired for leaving the tower at New York's LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T21:37:09+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/03/2026-03-23T184913Z_1745606069_RC2GAKA4QYPX_RTRMADP_3_USA-CRASH-AIR-CANADA-1024x683.jpg"
+    },
+    {
+      "id": "112c5dfcb0855c5a",
+      "title": "Trump administration extends enrollment period for Affordable Care Act coverage",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/trump-administration-extends-obamacare-enrollment-deadline/9061797455096/",
+      "summary": "The Centers for Medicare and Medicaid Service announced that it is extending the deadline to enroll in healthcare marketplace coverage to Dec. 22.",
+      "source": "UPI",
+      "published": "2026-12-16T21:26:30+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/9061797455096/2026/upi/889f285fdace279fdc44046834082a44/v1.2/Trump-administration-extends-enrollment-period-for-Obamacare-coverage.jpg"
+    },
+    {
+      "id": "ef3c2a1e8510dabc",
+      "title": "New shrew species found in Colorado; first land mammal in 80 years",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/new-shrew-species-discovered-colorado/5361797454182/",
+      "summary": "Scientists at University of Colorado Boulder have discovered the first new land mammal in more than 80 years, the wee Sorex miipuvuchi.",
+      "source": "UPI",
+      "published": "2026-12-16T21:25:02+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5361797454182/2026/i/17974543822140/v1.2/New-shrew-species-found-in-Colorado-first-land-mammal-in-80-years.jpg"
+    },
+    {
+      "id": "97cc536719699274",
+      "title": "Cuba to pardon more than 700 people, unclear if people imprisoned for political reasons included",
+      "link": "https://www.pbs.org/newshour/world/cuba-to-pardon-more-than-700-people-unclear-if-people-imprisoned-for-political-reasons-included",
+      "summary": "The Cuban government announced on Tuesday night that it will grant pardons to 709 individuals currently in custody as part of the Christmas holiday celebrations — a decision that was also communicated to the Holy See.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T21:23:39+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T144335Z_2086294201_RC2D8PAR30HI_RTRMADP_3_COLOMBIA-CUBA-1024x682.jpg"
+    },
+    {
+      "id": "ef14b43ad73537f9",
+      "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+      "link": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
+      "summary": "The World Health Organization describes anthrax as a disease that primarily affects herbivorous animals, including cows, but said it can also spread from infected animals to humans.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-16T21:22:10+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26350237826790-1024x717.jpg"
+    },
+    {
+      "id": "075d34929b5c22a6",
+      "title": "Democrats introduce 'AI Bill of Rights' to guide next Congress",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/Democrats-introduce-AI-Bill-Rights-guide-next-Congress/4371797452672/",
+      "summary": "A Democratic House panel on Wednesday introduced an \"AI Bill of Rights\" laying out the direction of their efforts to regulate the technology.",
+      "source": "UPI",
+      "published": "2026-12-16T21:14:46+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/4371797452672/2026/upi/3442d12604a7d52a1c14605fe661ae3a/v1.2/Democrats-introduce-AI-Bill-of-Rights-to-guide-next-Congress.jpg"
+    },
+    {
+      "id": "17fd08b402daa6b9",
+      "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place activation",
+      "link": "https://www.foxnews.com/us/massive-fire-erupts-texas-chemical-plant-prompting-shelter-in-place-advisory",
+      "summary": "Flames and black smoke rose from the LyondellBasell Channelview facility near Houston Wednesday, triggering a Harris County shelter-in-place activation.",
+      "source": "Fox News",
+      "published": "2026-12-16T20:39:26+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/petrochemical-fire-texas.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "933b5105a333335a",
+      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
+      "link": "https://abcnews.com/US/wireStory/venezuelan-delivery-driver-shot-ice-officer-texas-pleads-138980797",
+      "summary": "A Venezuelan delivery driver who was shot in his car by a federal immigration officer in Texas has pleaded guilty to a charge alleging he assaulted an Immigration and Customs Enforcement officer while trying to evade arrest",
+      "source": "ABC News",
+      "published": "2026-12-16T20:30:00+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_44bc522b1bb4071b13427bf3f751827e_4x3_384.jpg"
+    },
+    {
+      "id": "cd5a973c93de0874",
+      "title": "Justice Department report alleges Trump 'debanked' for political reasons after Jan. 6",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/DOJ-report-alleges-Trump-debanked-political-reasons-Jan-6/4271797449271/",
+      "summary": "The Department of Justice on Wednesday issued a report agreeing with President Donald Trump that he was \"debanked\" for political reasons.",
+      "source": "UPI",
+      "published": "2026-12-16T20:23:20+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/4271797449271/2026/upi/9d41195ebfabb0e59fda8fadce5226a5/v1.2/DOJ-report-alleges-Trump-debanked-for-political-reasons-after-Jan-6.jpg"
+    },
+    {
+      "id": "7eee1d493e931e6e",
+      "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
+      "link": "https://www.foxnews.com/us/texas-teacher-arrested-allegedly-using-police-style-lights-stop-17-year-old-driver",
+      "summary": "Stephanie Norman allegedly used police lights on a Dodge Challenger to stop a teen in The Woodlands before the 17-year-old called 911, deputies say.",
+      "source": "Fox News",
+      "published": "2026-12-16T20:22:39+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Stephanie-Norman-Texas-arrest-display.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "99e833fbb486b3fc",
+      "title": "Apple, Micron expand partnership to build memory chips in Virginia",
+      "link": "https://www.upi.com/Top_News/US/2026/12/16/apple-micron-memory-chips-virginia/7531797451517/",
+      "summary": "Apple and Micron Technologies announced new agreements to expand their partnership, including developing new memory for Apple's 5G cellular modems.",
+      "source": "UPI",
+      "published": "2026-12-16T20:20:58+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7531797451517/2026/upi/929bd6c1ec5cf78c12b9b3c6c1bbe7ae/v1.2/Apple-Micron-expand-partnership-to-build-memory-chips-in-Virginia.jpg"
+    },
+    {
+      "id": "5813a9d10e48c2a7",
+      "title": "National Park Service will allow guns in public areas",
+      "link": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
+      "summary": "Gun owners can now legally carry their firearms into public facilities at national parks, as long as the parks are located in areas where state and local laws would allow it.",
+      "source": "CBS News",
+      "published": "2026-12-16T20:20:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/ff9b7fbd-172b-4bac-8b67-e672628067b4/thumbnail/1200x630/348e0aeee3541315188d9718c7b13276/gettyimages-1170977061.jpg"
+    },
     {
       "id": "f720c1c67dfab4a1",
       "title": "N.Y. AG Letitia James investigating Nvidia board over Jensen Huang, Megaspeed",
@@ -5058,753 +5958,6 @@
       "source": "NPR",
       "published": "2026-12-10T17:26:38+00:00",
       "image": null
-    },
-    {
-      "id": "c724fb6ec38fe99a",
-      "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
-      "link": "https://www.foxnews.com/us/east-carolina-fraternity-suspended-hazing-claim-12-aggravated-assault-allegations",
-      "summary": "East Carolina University suspended Kappa Alpha Order after one hazing and 12 aggravated assault allegations, as campus officials investigate the claims.",
-      "source": "Fox News",
-      "published": "2026-12-10T17:04:58+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/ECU-5.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "ac6d45c5f9bb9a75",
-      "title": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
-      "link": "https://www.foxnews.com/us/new-york-judge-denies-luigi-mangione-double-jeopardy-motion-clearing-way-state-murder-trial",
-      "summary": "Judge Gregory Carro rejected Luigi Mangione&apos;s double jeopardy claim, clearing New York prosecutors to seek 25 years to life on second-degree murder.",
-      "source": "Fox News",
-      "published": "2026-12-10T17:01:17+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/luigi-mangione-court-hearing-fox-news_232.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "b99c49494523e889",
-      "title": "U.S. inflation eased in November, new CPI data shows",
-      "link": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
-      "summary": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped.",
-      "source": "CBS News",
-      "published": "2026-12-10T17:01:00+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/8498ccfc-d109-4b00-b6b5-9ea1d2c62dbb/thumbnail/1200x630/bac11679fb20c0feb86389acef1bc626/gettyimages-2307784597.jpg"
-    },
-    {
-      "id": "ad279b70882fda87",
-      "title": "Trump named honorary FBI special agent",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/trump-FBI-special-agent/6391796921424/",
-      "summary": "President Donald Trump was named an honorary FBI special agent Thursday during a graduation ceremony at the FBI National Academy in Quantico, Va.",
-      "source": "UPI",
-      "published": "2026-12-10T16:59:42+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/6391796921424/2026/upi/217a91b6a57e322b71dfd3d1218740e6/v1.2/Trump-named-honorary-FBI-special-agent.jpg"
-    },
-    {
-      "id": "e7a67f43a4cfd9ee",
-      "title": "Rep. Raskin accuses FBI of ‘negligence,’ cover up in ShinyHunters hack",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/raskin-patel-fbi-shinyhunters-cover-up/8351796919467/",
-      "summary": "Rep. Jamie Raskin, D-Md., on accused FBI Director Kash Patel of covering up a cyberattack that exposed the data of at least 100,000 people.",
-      "source": "UPI",
-      "published": "2026-12-10T16:27:59+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/8351796919467/2026/upi/7beb3b7a71a6b62ba5c3ca531091f53a/v1.2/Rep-Raskin-accuses-FBI-of-negligence-cover-up-in-ShinyHunters-hack.jpg"
-    },
-    {
-      "id": "fa70a2d9a50358f1",
-      "title": "Trump administration strips ABA's authority to accredit law schools",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-      "summary": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
-      "source": "NPR",
-      "published": "2026-12-10T16:24:06+00:00",
-      "image": null
-    },
-    {
-      "id": "70b612159c9f6d9f",
-      "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
-      "link": "https://www.foxnews.com/us/former-pfizer-headquarters-evacuated-second-time-year-basement-fire",
-      "summary": "Three people were injured and construction workers evacuated after a basement fire broke out at the former Pfizer headquarters in Midtown Manhattan, marking its second emergency this year.",
-      "source": "Fox News",
-      "published": "2026-12-10T16:13:59+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/former-pfizer-hq-nyc.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "18a6b8aeed192221",
-      "title": "Judge denies Luigi Mangione double-jeopardy argument",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/luigi-mangione-state-murder-trial-double-jeopardy/8281796911678/",
-      "summary": "A judge ruled Thursday that the state murder trial of Luigi Mangione can proceed, rejecting the argument that double jeopardy applies.",
-      "source": "UPI",
-      "published": "2026-12-10T16:12:06+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/8281796911678/2026/upi/9e53cec8ef20ea82a508fa2d1fae6944/v1.2/Judge-denies-Luigi-Mangione-double-jeopardy-argument.jpg"
-    },
-    {
-      "id": "68db82a2f255a024",
-      "title": "Consumer prices remain high despite dip in November reading",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/consumer-price-index-November-2026/6941796914187/",
-      "summary": "The consumer price index fell by 0.1% in November, seasonally adjusted, but annual inflation remains elevated at a 3.7% rate and core inflation grew.",
-      "source": "UPI",
-      "published": "2026-12-10T15:11:07+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/6941796914187/2026/upi/d634f87c7a0dc57b5d743d0e5938c3b8/v1.2/Consumer-prices-remain-high-despite-dip-in-November-reading.jpg"
-    },
-    {
-      "id": "3d8aef592918824e",
-      "title": "Jensen Huang's pay reduced to $1 on top of forfeiting $189M in stock",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/Nvidia-Huang-pay-cut/1951796904216/",
-      "summary": "Jensen Huang's resignation from Nvidia cost him a multi-million dollar salary and shares worth $189 million, filings to the market regulator show.",
-      "source": "UPI",
-      "published": "2026-12-10T15:00:45+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/1951796904216/2026/upi/b3ec6c6082cf2887938b0fe7f3506a82/v1.2/Jensen-Huangs-pay-reduced-to-1-on-top-of-forfeiting-189M-in-stock.jpg"
-    },
-    {
-      "id": "868cf79e899059a9",
-      "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-      "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-      "summary": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
-      "source": "NPR",
-      "published": "2026-12-10T14:58:59+00:00",
-      "image": null
-    },
-    {
-      "id": "ba0461325f4d693e",
-      "title": "How Nvidia has tried to influence congressional regulation",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-      "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
-      "source": "NPR",
-      "published": "2026-12-10T14:13:46+00:00",
-      "image": null
-    },
-    {
-      "id": "a3d5a211e335ff40",
-      "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Jews fight for right to pray at home",
-      "link": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-jews-fight-right-pray-home",
-      "summary": "Fox News&apos; &quot;Antisemitism Exposed&quot; newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
-      "source": "Fox News",
-      "published": "2026-12-10T13:49:10+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/Supreme-Court-at-dusk.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "5a6ec9d6c3057010",
-      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
-      "source": "NPR",
-      "published": "2026-12-10T13:40:28+00:00",
-      "image": null
-    },
-    {
-      "id": "fbce61819f7b393f",
-      "title": "Man stabbed in NYC subway weeks after Jacky Liang's attack",
-      "link": "https://www.foxnews.com/us/man-stabbed-nyc-subway-weeks-after-jacky-liang-killing",
-      "summary": "A man was stabbed at a Bronx subway station while trying to break up a fight weeks after chef Jacky Liang was beaten in Brooklyn, reports said.",
-      "source": "Fox News",
-      "published": "2026-12-10T13:28:16+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/NYC-subway-attack.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "de33f3796ba625c4",
-      "title": "Former college wrestler convicted in fatal shooting of gymnast girlfriend",
-      "link": "https://www.foxnews.com/us/former-college-wrestler-takes-stand-claims-self-defense-fatal-shooting-gymnast-girlfriend",
-      "summary": "College wrestler Chad Richards told jurors he shot gymnast Kara Welsh after she lunged at him, testifying in his Wisconsin self-defense homicide trial.",
-      "source": "Fox News",
-      "published": "2026-12-10T13:00:18+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Richards-Split.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "6707c3dcaf09c4e3",
-      "title": "Vance warns about losing young Americans to socialism and more top headlines",
-      "link": "https://www.foxnews.com/us/vance-young-americans-socialism-more-top-headlines",
-      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-      "source": "Fox News",
-      "published": "2026-12-10T12:36:21+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/vance-hannity.png?ve=1&tl=1"
-    },
-    {
-      "id": "cca13a44acce07bc",
-      "title": "MICHAEL RUIZ: As Bryan Kohberger seeks judge's removal, another court releases photos from Pennsylvania arrest",
-      "link": "https://www.foxnews.com/us/michael-ruiz-bryan-kohberger-seeks-judges-removal-court-releases-photos-pennsylvania-arrest",
-      "summary": "Newly released arrest photos show Bryan Kohberger&apos;s hand injuries and evidence from his parents&apos; home, including books on Ted Bundy and the &quot;BTK&quot; killer.",
-      "source": "Fox News",
-      "published": "2026-12-10T12:00:36+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bryan-kohberger-split.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "3d8952990b4d14e9",
-      "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-      "link": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384",
-      "summary": "At least seven states have taken down their unemployment insurance web portals amid artificial intelligence attacks over the last six days",
-      "source": "ABC News",
-      "published": "2026-12-10T11:05:05+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_dcaa6e2515043c3442e8b0be5e305b6e_4x3_384.jpg"
-    },
-    {
-      "id": "0aa0670c48bffbe2",
-      "title": "MICHAEL RUIZ: Luigi Mangione lawyers explain his descent from patient to assassin, family pleads for mercy",
-      "link": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-lawyers-explain-descent-patient-assassin-family-pleads-mercy",
-      "summary": "Luigi Mangione says he will accept &quot;whatever sentence&quot; for the murder of UnitedHealthcare CEO Brian Thompson as his lawyers request just 25 years.",
-      "source": "Fox News",
-      "published": "2026-12-10T11:00:51+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/luigi-mangione-court-fox-news_005.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "315b2f4c770ef9fd",
-      "title": "Mamdani: NYPD classifies nail salon attack as hate crime",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/Mamdani-NYPD-Angel-Loiang-hate-crime/3221796889995/",
-      "summary": "The New York City Police Department has classified the weekend's violent attack of a nail salon owner as a hate crime, Mayor Zohran Mamdani said.",
-      "source": "UPI",
-      "published": "2026-12-10T08:59:34+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/3221796889995/2026/upi/d824d08f56c8f796368df6388114a42b/v1.2/Mamdani-NYPD-classifies-nail-salon-attack-as-hate-crime.jpg"
-    },
-    {
-      "id": "f215dd6fae9279c8",
-      "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
-      "link": "https://www.foxnews.com/us/california-parents-fight-hospital-toddler-brain-death-test",
-      "summary": "Justin and Ivy Carnegie say Rady Children&apos;s Hospital denied a religious exemption for brain death testing on their son Roone after he nearly drowned.",
-      "source": "Fox News",
-      "published": "2026-12-10T08:51:58+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Rady-Hospital-Mission-Viejo.png?ve=1&tl=1"
-    },
-    {
-      "id": "e5e20e1f0aa63b1d",
-      "title": "Florida's last execution in a record year is a man convicted of killing a 7-year-old",
-      "link": "https://abcnews.com/US/wireStory/floridas-scheduled-execution-record-year-man-convicted-killing-138809135",
-      "summary": "A man convicted of abducting and killing a young girl is set to die in Florida&rsquo;s 22nd and likely final execution of 2026",
-      "source": "ABC News",
-      "published": "2026-12-10T08:19:26+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_cb9d1d731c2ccc7735536b17ec65c192_4x3_384.jpg"
-    },
-    {
-      "id": "bcab914a5cdb74f5",
-      "title": "Two women accuse Cesar Chavez of sexually abusing them as children",
-      "link": "https://www.upi.com/Top_News/US/2026/12/10/women-accuse-Cesar-Chavez-sexual-abuse-children/1801796884343/",
-      "summary": "Two women who say they were sexually abused by Cesar Chavez when they were minors are suing the late labor rights leader's organizations.",
-      "source": "UPI",
-      "published": "2026-12-10T07:44:21+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/1801796884343/2026/upi/f220db47de7414e7a7154fa2c5ae6eaf/v1.2/Two-women-accuse-Cesar-Chavez-of-sexually-abusing-them-as-children.jpg"
-    },
-    {
-      "id": "0a771237640b9608",
-      "title": "Federal review targets California coastal program and says state agencies are hostile to oil and gas",
-      "link": "https://abcnews.com/US/wireStory/federal-review-targets-california-coastal-program-state-agencies-138802784",
-      "summary": "Federal officials have determined that California failed to follow a coastal law by pressing for environmental conservation at the expense of recreation, affordability and energy security",
-      "source": "ABC News",
-      "published": "2026-12-10T07:21:20+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_bed54495c39befceba6e9d55911d23e1_4x3_384.jpg"
-    },
-    {
-      "id": "1a361427134e00ba",
-      "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
-      "link": "https://abcnews.com/US/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806687",
-      "summary": "Asian stocks have climbed and U.S. futures are trading lower after the Federal Reserve raised its benchmark interest rate as expected, despite President Donald Trump&rsquo;s repeated calls for lower rates",
-      "source": "ABC News",
-      "published": "2026-12-10T07:19:01+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_2a6a615c765132b891b83eb692974919_4x3_384.jpg"
-    },
-    {
-      "id": "4087f5dd73fe646e",
-      "title": "Coast Guard recovers 2 bodies after boat capsizes off San Francisco and ends search for 1 missing",
-      "link": "https://abcnews.com/US/wireStory/coast-guard-recovers-2-bodies-after-boat-capsizes-138806926",
-      "summary": "U.S. Coast Guard crews have recovered the bodies of two people who were on a boat when it capsized in the Pacific Ocean near San Francisco and suspended their search for another",
-      "source": "ABC News",
-      "published": "2026-12-10T07:18:27+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_1a2d735684cf89cc4ba2b5b633bc0a81_4x3_384.jpg"
-    },
-    {
-      "id": "ea773d3cf107dafa",
-      "title": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges",
-      "link": "https://abcnews.com/US/wireStory/thomas-markle-arraigned-los-angeles-child-sex-abuse-138807654",
-      "summary": "The estranged father of Meghan, the Duchess of Sussex, is set for arraignment in Los Angeles on charges of possessing child sexual abuse material",
-      "source": "ABC News",
-      "published": "2026-12-10T07:18:23+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_693438875a2513204c476a93154136a1_4x3_384.jpg"
-    },
-    {
-      "id": "4c5edc98de06d529",
-      "title": "Judge set to decide future of Luigi Mangione’s state murder case amid double jeopardy fight",
-      "link": "https://abcnews.com/US/wireStory/judge-set-decide-future-luigi-mangiones-state-murder-138808288",
-      "summary": "A New York judge is set to decide if Luigi Mangione can still be tried on state murder charges in the killing of UnitedHealthcare CEO Brian Thompson after his guilty plea in a parallel federal case",
-      "source": "ABC News",
-      "published": "2026-12-10T07:15:56+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_d2bc68d9316c8b10a0ed28481a66628f_4x3_384.jpg"
-    },
-    {
-      "id": "1c3fc8fb043b7e77",
-      "title": "2 arrested in NY subway violence that led to death set to appear in family court",
-      "link": "https://abcnews.com/US/wireStory/2-arrested-ny-subway-violence-led-death-set-138807631",
-      "summary": "Two youths are expected in court in connection with the violence aboard a New York City subway train that led to the death of a Chinese immigrant",
-      "source": "ABC News",
-      "published": "2026-12-10T07:15:50+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_0957818169cbb579ef4f7de23dc515ed_4x3_384.jpg"
-    },
-    {
-      "id": "81fb6175f7203c60",
-      "title": "Nigerian accused of causing teen's death through sextortion scam is expected to plead guilty",
-      "link": "https://abcnews.com/US/wireStory/nigerian-accused-causing-teens-death-sextortion-scam-expected-138809136",
-      "summary": "A Nigerian man accused of causing the death of a South Carolina teenager is expected to plead guilty in federal court Thursday",
-      "source": "ABC News",
-      "published": "2026-12-10T07:14:08+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_9eab24de427e9d0893f65034c3183e7a_4x3_384.jpg"
-    },
-    {
-      "id": "09df96515dfff66e",
-      "title": "Neon signs are disappearing. One Denver craftsman is working to ensure they endure",
-      "link": "https://abcnews.com/US/wireStory/neon-signs-disappearing-denver-craftsman-working-ensure-endure-138808865",
-      "summary": "Todd Matuszewicz is working to preserve Denver's historic neon signs",
-      "source": "ABC News",
-      "published": "2026-12-10T07:14:00+00:00",
-      "image": "https://s.abcnews.com/images/Weird/wirestory_708df5c4f062c0b5e72872125c69a355_4x3_384.jpg"
-    },
-    {
-      "id": "71d15f3090260047",
-      "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
-      "link": "https://abcnews.com/US/wireStory/trumps-plan-fund-dc-projects-tiktok-settlement-shortchanges-138807652",
-      "summary": "President Donald Trump's plan to use $300 million from a TikTok legal settlement for construction projects in Washington has sparked outrage",
-      "source": "ABC News",
-      "published": "2026-12-10T07:13:33+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_dcfbf7e9719f609a09a4a4fe605bbe6c_4x3_384.jpg"
-    },
-    {
-      "id": "4d0b9debf19e6954",
-      "title": "Gretchen Whitmer shuts the door on presidential bid",
-      "link": "https://abcnews.com/US/wireStory/gretchen-whitmer-shuts-door-presidential-bid-explains-started-138808197",
-      "summary": "Michigan Gov. Gretchen Whitmer is preparing to step away from the spotlight after two terms often defined by her relationship with President Donald Trump",
-      "source": "ABC News",
-      "published": "2026-12-10T05:40:20+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_b9d0fbf16190784897455ade1e518211_4x3_384.jpg"
-    },
-    {
-      "id": "92e510bbb69ca675",
-      "title": "Suspects too young to drive accused of organizing car theft ring",
-      "link": "https://www.cbsnews.com/video/suspects-too-young-drive-accused-organizing-car-theft-ring/",
-      "summary": "A 12-year-old and three 14-year-olds were accused of organizing a New Mexico car theft ring, responsible for stealing multiple Kia vehicles. Tom Hanson has more details.",
-      "source": "CBS News",
-      "published": "2026-12-10T01:15:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/6b443c75-b0d3-455b-8758-5567e729ed64/thumbnail/1200x630/b156fd9166b0746367bacf5362c7a30e/cbsn-fusion-suspects-too-young-drive-accused-organizing-car-theft-ring-thumbnail.jpg"
-    },
-    {
-      "id": "45ab7aa0e36982c9",
-      "title": "Utah Supreme Court considering if Gabby Petito's parents can sue police",
-      "link": "https://www.cbsnews.com/video/utah-supreme-court-considering-gabby-petitos-parents-can-sue-police/",
-      "summary": "Gabby Petito's parents argue that the police officers that were called to a domestic dispute between her and her fiancé in 2021 should have realized that her life was in danger, about a month before she disappeared. Jericka Duncan has more.",
-      "source": "CBS News",
-      "published": "2026-12-10T01:11:42+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/10/75d463c1-99e5-4324-ae86-8c6b8310cd36/thumbnail/1200x630/c2d279f9070678d7a256f7db66a7490b/cbsn-fusion-utah-supreme-court-considering-gabby-petitos-parents-can-sue-police-thumbnail.jpg"
-    },
-    {
-      "id": "99f2fce21d47fe30",
-      "title": "Equipment failure likely caused tanker's collision into river boat on Mississippi, NTSB says",
-      "link": "https://www.cbsnews.com/video/equipment-failure-likely-caused-tankers-collision-river-boat-mississippi-ntsb-says/",
-      "summary": "A massive cargo ship slammed into a docked river boat last month on the Mississippi River in New Orleans, crushing the hull and capsizing it. The National Transportation Safety Board said in its preliminary report Wednesday that an electrical equipment issue, and not human...",
-      "source": "CBS News",
-      "published": "2026-12-10T01:09:28+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/66e69c3b-c5de-488f-b662-d77b527bd329/thumbnail/1200x630/fc347ad85a058c3c9f9e6a02c8f95931/cbsn-fusion-equipment-failure-likely-caused-tankers-collision-river-boat-mississippi-ntsb-says-thumbnail.jpg"
-    },
-    {
-      "id": "a1e9a0a7f1c3d26d",
-      "title": "Monster waves hit Oahu, Hawaii",
-      "link": "https://www.cbsnews.com/video/monster-waves-hit-oahu-hawaii/",
-      "summary": "Hawaii saw the biggest waves in years, some as tall as four-story buildings. A major surf competition was delayed amid dozens of rescues and reports of people pinned deep underwater. Carter Evans has more.",
-      "source": "CBS News",
-      "published": "2026-12-10T01:03:27+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/38e091b1-9cc5-49a6-adbf-318269520bc5/thumbnail/1200x630/574dc2eea613d41a8f84b4b6ee5fc230/cbsn-fusion-monster-waves-hit-oahu-hawaii-thumbnail.jpg"
-    },
-    {
-      "id": "b301116832f05de8",
-      "title": "Video shows assault suspect hurling firebomb at Texas deputies",
-      "link": "https://www.cbsnews.com/video/video-shows-assault-suspect-hurling-firebomb-texas-deputies/",
-      "summary": "A man in Texas last week threw a firebomb at sheriff's deputies and then fled out of a bedroom window as the house burned, triggering a manhunt that ended the next day. Jason Allen reports.",
-      "source": "CBS News",
-      "published": "2026-12-10T01:01:22+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/b517d872-5bcd-4fbe-8cdd-102d3a53a385/thumbnail/1200x630/2a48d506a161a7e2e036609316ea39eb/cbsn-fusion-video-shows-assault-suspect-hurling-firebomb-texas-deputies-thumbnail.jpg"
-    },
-    {
-      "id": "f02203211b11a6c5",
-      "title": "House passes short-term funding bill, Senate still at odds",
-      "link": "https://www.upi.com/Top_News/US/2026/12/09/house-approves-short-term-funding-bill/4191796863739/",
-      "summary": "The U.S. House of Representatives voted 344-74 on Wednesday to OK a short-term funding bill to avoid a government shutdown. It now goes to the Senate.",
-      "source": "UPI",
-      "published": "2026-12-10T00:59:46+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/4191796863739/2026/upi/e102a777796bab247d11259b9dcce7d3/v1.2/House-passes-short-term-funding-bill-Senate-still-at-odds.jpg"
-    },
-    {
-      "id": "5624fd61bc6c81ce",
-      "title": "Why the Fed increased interest rates despite Trump's protests",
-      "link": "https://www.cbsnews.com/video/why-fed-increased-interest-rates-despite-trumps-protests/",
-      "summary": "The economy is growing, according to the Federal Reserve, but inflation remains too high. Despite protests from President Trump, the nation's central bank on Wednesday raised its benchmark interest rate by 0.25 percentage points. Ed O'Keefe has more details.",
-      "source": "CBS News",
-      "published": "2026-12-10T00:59:44+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/e113fceb-d1e6-4feb-b4ad-d55295bb2481/thumbnail/1200x630/9cf3547431764166e88f4ddb7f9ed922/cbsn-fusion-why-fed-increased-interest-rates-despite-trumps-protests-thumbnail.jpg"
-    },
-    {
-      "id": "dac430019e01487a",
-      "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in alleged spree of 22 jewelry robberies",
-      "link": "https://www.foxnews.com/us/illegal-immigrant-dubbed-sticky-bandit-charged-22-jewelry-robbery-spree",
-      "summary": "DHS says Yosmar Galavis Altuve, an illegal immigrant, stole gold jewelry in Washington, D.C. and fled on a moped before ICE lodged a detainer.",
-      "source": "Fox News",
-      "published": "2026-12-10T00:36:24+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/news-image-fox-news_072.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "5a874c31c5a97468",
-      "title": "Two arrested after Popeyes drive-thru worker shot dead in dispute over dipping sauce, thrown food: police",
-      "link": "https://www.foxnews.com/us/two-arrested-popeyes-drive-thru-worker-shot-dead-dispute-dipping-sauce-thrown-food-police",
-      "summary": "Witnesses say a Popeyes drive-thru dispute over extra sauce turned deadly in DeKalb County, Georgia, after a suspect threw a drink and fired a single shot.",
-      "source": "Fox News",
-      "published": "2026-12-10T00:30:59+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/931/523/popeyes-restaurant-miami-fox-news-001.jpeg?ve=1&tl=1"
-    },
-    {
-      "id": "b17cdfd03f89d7b3",
-      "title": "Utah high court hears arguments on Petito family lawsuit",
-      "link": "https://www.upi.com/Top_News/US/2026/12/09/utah-high-court-hears-arguments-in-petito-lawsuit/9321796859631/",
-      "summary": "The Utah Supreme Court heard arguments Wednesday on whether the parents of Gabby Petito can proceed with a wrongful death lawsuit against police.",
-      "source": "UPI",
-      "published": "2026-12-09T23:59:34+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/9321796859631/2026/upi_com/192c72e2a15ac28276c8507fafe12877/v1.2/Utah-high-court-hears-arguments-on-Petito-family-lawsuit.jpg"
-    },
-    {
-      "id": "691d85175ea0155e",
-      "title": "Why the Fed raised interest rates despite White House pressure",
-      "link": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
-      "summary": "The Federal Reserve voted unanimously to raise its benchmark rate by a quarter of a point, the second interest rate hike this year. That puts the Fed's rate above 4% and comes despite intense pressure from the White House to lower rates. Fed Chair Kevin Warsh is forecasting...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:55:22+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/interest-1024x683.jpg"
-    },
-    {
-      "id": "97f5963afb22cd91",
-      "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
-      "link": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark",
-      "summary": "Iran-backed Houthi rebels struck a prominent skyscraper in Riyadh, injuring more than a dozen people in the Saudi capital. The attack comes as the Houthis expand their control in neighboring Yemen and the kingdom struggles to fend off an escalating wave of strikes. Nick...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:50:08+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/houthi-1024x768.jpg"
-    },
-    {
-      "id": "bfa4911907208525",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
-      "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-      "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
-      "source": "NPR",
-      "published": "2026-12-09T23:47:39+00:00",
-      "image": null
-    },
-    {
-      "id": "7040099694c904c3",
-      "title": "News Wrap: Russian strikes target Ukrainian facilities producing drones and missile fuel",
-      "link": "https://www.pbs.org/newshour/show/news-wrap-russian-strikes-target-ukrainian-facilities-producing-drones-and-missile-fuel",
-      "summary": "In our news wrap Wednesday, Ukrainian officials say Russian strikes targeted facilities that produce drones and missile fuel, outgoing Sen. Mitch McConnell spoke on the Senate floor for the first time since he was hospitalized this summer and the nation's leading pediatric...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:45:04+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-2-1024x747.jpg"
-    },
-    {
-      "id": "7a32cdc624a303d0",
-      "title": "Todd Blanche offers federal law enforcement surge for NYC subways as Mamdani rejects National Guard",
-      "link": "https://www.foxnews.com/us/todd-blanche-offers-federal-law-enforcement-surge-nyc-subways-mamdani-rejects-national-guard",
-      "summary": "Attorney General Todd Blanche offered a federal surge of FBI and DEA agents to secure the New York City subway, urging Zohran Mamdani to request help.",
-      "source": "Fox News",
-      "published": "2026-12-09T23:44:08+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/deputy-attorney-general-todd-blanche-justice-department.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "172dbc21ddee4473",
-      "title": "Ex-NBA player Malik Beasley pleads guilty in gambling scheme",
-      "link": "https://www.cbsnews.com/news/ex-nba-star-malik-beasley-pleads-guilty-gambling-scheme/",
-      "summary": "He is one of the latest big names caught up in a sweeping federal gambling investigation that has netted more than three dozen arrests.",
-      "source": "CBS News",
-      "published": "2026-12-09T23:42:24+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/24/29e29b26-79eb-495d-aa41-8f769b535464/thumbnail/1200x630g2/09ad124dd502ffab495d92f88df586ad/ap26297648850224.jpg"
-    },
-    {
-      "id": "7c096f6c614d9f2f",
-      "title": "GOP Sen. Capito on shutdown talks and benefits of permitting reform",
-      "link": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
-      "summary": "The House moved forward with a bare-bones plan to keep the government funded past Friday, but the Senate remains stalled. West Virginia Sen. Shelley Moore Capito has found herself at the center of the lame-duck session. The Republican joined Lisa Desjardins to discuss where...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:40:47+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/shutdown-1024x683.jpg"
-    },
-    {
-      "id": "e41cdf812c59555e",
-      "title": "Supreme Court weighs Trump's third-country deportations",
-      "link": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
-      "summary": "The Supreme Court heard arguments over one of the Trump administration's most controversial immigration policies. Nearly 30,000 migrants have been deported to third countries where they've never lived. The Supreme Court allowed the deportations to proceed on a temporary...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:35:11+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/immigration-1024x683.jpg"
-    },
-    {
-      "id": "898c4f6eb0dae119",
-      "title": "More sex abuse survivors abuse sue groups for allegedly covering for César Chavez",
-      "link": "https://abcnews.com/US/wireStory/sex-abuse-survivors-abuse-sue-groups-allegedly-covering-138802101",
-      "summary": "In the latest fallout from the shocking revelation that labor rights leader C&eacute;sar Chavez was also a sexual predator, two women are suing organizations they claim years ago disregarded their reports of sexual abuse",
-      "source": "ABC News",
-      "published": "2026-12-09T23:33:57+00:00",
-      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
-    },
-    {
-      "id": "f8e42cd17b1e2ec1",
-      "title": "House moves college sports bill to floor vote where key backer is 'hopeful, not optimistic'",
-      "link": "https://abcnews.com/US/wireStory/house-moves-college-sports-bill-floor-vote-key-138802364",
-      "summary": "The House of Representatives inched closer to a decisive up or down on a bill designed to regulate college sports when the rules committee passed the measure, which moves it to the floor for a vote",
-      "source": "ABC News",
-      "published": "2026-12-09T23:33:53+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_9dabc3b412f24f98a2120d3140e214a5_4x3_384.jpg"
-    },
-    {
-      "id": "6ed4a93b884b397d",
-      "title": "European countries consider sending rejected asylum seekers to Rwanda",
-      "link": "https://www.pbs.org/newshour/show/european-countries-consider-sending-rejected-asylum-seekers-to-rwanda",
-      "summary": "The United States is not the only country trying to deport migrants to third countries. European hostility towards illegal migration was key to the recent Spanish election victories for two right-wing parties. Five European Union nations plan to send rejected asylum seekers...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:30:44+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/deportation-1024x576.jpg"
-    },
-    {
-      "id": "5213221c2497e8ce",
-      "title": "A look Trump's relationship with Nvidia and his personal financial gains",
-      "link": "https://www.pbs.org/newshour/show/a-look-trumps-relationship-with-nvidia-and-his-personal-financial-gains",
-      "summary": "Nvidia CEO Jensen Huang will be back on Capitol Hill where he'll face more questions about Chinese espionage efforts. At the same time, President Trump's personal investments in Nvidia have earned him as much as $15 million since Huang's reinstatement. White House...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:25:38+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/president-1024x683.jpg"
-    },
-    {
-      "id": "610948e1e4b04934",
-      "title": "How Wyoming's women helped shape a fight for equality that continues today",
-      "link": "https://www.pbs.org/newshour/show/how-wyomings-women-helped-shape-a-fight-for-equality-that-continues-today",
-      "summary": "From the beginning, America has struggled to live up to its promise of equality. Women weren't included in the founding documents despite Abigail Adams' 1776 plea to her husband to \"remember the ladies.\" Women are still fighting 250 years later, a fight that's been marked by...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:20:56+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/crossroads-1024x576.jpg"
-    },
-    {
-      "id": "bd81f268bd88a0c3",
-      "title": "Miami's diplomatic star rises under Trump as city prepares to host G20",
-      "link": "https://www.pbs.org/newshour/politics/miamis-diplomatic-star-rises-under-trump-as-city-prepares-to-host-g20",
-      "summary": "Long a magnet for Latin America's money, migrants and political exiles, Miami now is becoming a gathering place for the world's power brokers under President Donald Trump, whose nearby golf resort will host leaders of the largest economies at next week's Group of 20 summit.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:02:58+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-09-05T213048Z_1514039499_RC2XLGAC4EHT_RTRMADP_3_USA-TRUMP-1024x683.jpg"
-    },
-    {
-      "id": "a8ecdb2a07fae528",
-      "title": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card",
-      "link": "https://www.pbs.org/newshour/science/record-greening-worsening-ocean-acidification-heres-whats-in-the-2026-arctic-report-card",
-      "summary": "The Arctic, along with its ice, snow and permafrost, is warming about three times the global average. And that has profound implications for people, wildlife and the planet.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:01:35+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-12T212920Z_100507302_RC2Z9KA2RO7I_RTRMADP_3_CANADA-ARCTIC-OFFSHORE-1024x683.jpg"
-    },
-    {
-      "id": "fbecd68a5b1b61f6",
-      "title": "WATCH: Trump hosts Hanukkah reception at the White House",
-      "link": "https://www.pbs.org/newshour/politics/watch-trump-hosts-hanukkah-reception-at-the-white-house",
-      "summary": "The president used the White House Hanukkah celebration to brag of the U.S. military: \"We just absolutely obliterated Iran's nuclear program.\"",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T23:00:45+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T220319Z_1843043496_RC2K4PANG79J_RTRMADP_3_USA-TRUMP-1024x678.jpg"
-    },
-    {
-      "id": "34ccbc3d58886c6e",
-      "title": "Ed Schuyler Jr., AP’s 'Fast Eddie' who covered Ali, Tyson and Secretariat, dies at 91",
-      "link": "https://abcnews.com/US/wireStory/ed-schuyler-jr-aps-fast-eddie-covered-ali-138799962",
-      "summary": "Longtime Associated Press sports writer Ed Schuyler Jr. has died at 91",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:22+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_e6b6ddca05adaeeb7680c63a65f95214_4x3_384.jpg"
-    },
-    {
-      "id": "fb75b638cfae0709",
-      "title": "Nancy Pelosi's exiting advice to House Democratic leaders: 'Just do the bills'",
-      "link": "https://abcnews.com/US/wireStory/nancy-pelosis-exiting-advice-house-democratic-leaders-bills-138800061",
-      "summary": "Speaker Emerita Nancy Pelosi has just one bit of advice to Democratic Leader Hakeem Jeffries and the generation preparing to take charge of the House in the new Congress: &ldquo;Just do the bills.&rdquo;",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:21+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_015d67639e161b1c22b1329affecc9b9_4x3_384.jpg"
-    },
-    {
-      "id": "c2247548e5ab1004",
-      "title": "Supreme Court revives a video privacy case against Paramount-owned website",
-      "link": "https://abcnews.com/US/wireStory/supreme-court-revives-video-privacy-case-paramount-owned-138800443",
-      "summary": "The Supreme Court has revived a case involving a man who claims a Paramount-owned website shared his video-watching history with Facebook without consent",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:18+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_ea5d1d0688a694ed6c1a78a12895ce75_4x3_384.jpg"
-    },
-    {
-      "id": "a2737d3afbe2429f",
-      "title": "New Orleans announces new event replacing Essence Music Festival of Culture after fallout",
-      "link": "https://abcnews.com/US/wireStory/new-orleans-announces-new-event-replacing-essence-music-138800784",
-      "summary": "New Orleans unveiled plans for a new festival celebrating Black American culture to replace the Essence Music Festival of Culture, which recently parted ways with the city after more than three decades as a fixture over the Fourth of July weekend",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:15+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_1fa604a9660cf449735ba761ae2ab947_4x3_384.jpg"
-    },
-    {
-      "id": "0d36c84696bfd820",
-      "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
-      "link": "https://abcnews.com/US/wireStory/missouri-lawsuit-claims-fertilizer-industry-cartel-driving-farm-138800973",
-      "summary": "Missouri's attorney general has sued major fertilizer producers, accusing them of acting as a cartel to fix prices and exploit farmers",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:12+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_121adbb780b6164590c91bd28e966209_4x3_384.jpg"
-    },
-    {
-      "id": "68bc4bfe92f7e77c",
-      "title": "Federal watchdog says 3 Trump cabinet members violated the Hatch Act with anti-Mamdani remarks",
-      "link": "https://abcnews.com/US/wireStory/federal-watchdog-3-trump-cabinet-members-violated-hatch-138801855",
-      "summary": "A federal watchdog says three of President Donald Trump's cabinet members violated a law against using government resources to influence elections",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:09+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_5a97a06b91dd80f59a469de8106d7cb6_4x3_384.jpg"
-    },
-    {
-      "id": "348d540bdcf5cab5",
-      "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
-      "link": "https://abcnews.com/US/wireStory/cousin-chinese-chef-killed-new-york-family-struggling-138801887",
-      "summary": "The cousin of the Chinese chef who died after being attacked in the New York subway system says his family is still in shock and says they were stunned that a man who came to the U.S. to find the &ldquo;American dream&rdquo; was fatally beaten",
-      "source": "ABC News",
-      "published": "2026-12-09T22:56:08+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_0a49da4e4cb8e9fbaf00aa63b7b6cd45_4x3_384.jpg"
-    },
-    {
-      "id": "3abb84e16a6d3b86",
-      "title": "U.S. Supreme Court revives lawsuit over 1988 video privacy law",
-      "link": "https://www.upi.com/Top_News/US/2026/12/09/supreme-court-revives-lawsuit-over-video-privacy-law/7321796854547/",
-      "summary": "The U.S. Supreme Court ruled Wednesday to revive a lawsuit that revolves around a 1988 video privacy protection law.",
-      "source": "UPI",
-      "published": "2026-12-09T22:28:03+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/7321796854547/2026/upi/ab4dd92ed8001ab4efd3d130ef7fd071/v1.2/US-Supreme-Court-revives-lawsuit-over-1988-video-privacy-law.jpg"
-    },
-    {
-      "id": "9132327950114e1b",
-      "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
-      "link": "https://www.pbs.org/newshour/politics/aoc-isnt-running-for-president-which-other-bernie-sanders-loyalists-are-stepping-into-the-void",
-      "summary": "New York Rep. Alexandria Ocasio-Cortez's decision to run for the Senate in 2028 leaves a gaping void in the Democratic Party's next presidential nomination contest, where she could have been the heir apparent to Vermont Sen. Bernie Sanders' progressive movement.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T22:16:43+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-02T170150Z_1892112593_RC2QZOAJ49CJ_RTRMADP_3_USA-CONGRESS-EPSTEIN-1024x683.jpg"
-    },
-    {
-      "id": "f432d55c88074385",
-      "title": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
-      "link": "https://www.pbs.org/newshour/politics/as-women-like-ocasio-cortez-pass-on-running-for-president-the-2028-field-may-be-overwhelmingly-male",
-      "summary": "New York Rep. Alexandria Ocasio-Cortez's decision to forgo a presidential campaign and instead run for Senate not only means the Democratic Party's nominating contest is left with a wide-open progressive lane.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T21:58:59+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T001200Z_1891474555_RC2Y3PAO6FZ7_RTRMADP_3_USA-CONGRESS-1024x683.jpg"
-    },
-    {
-      "id": "a41f13aa8eaa8d0d",
-      "title": "Fed raises rates despite Trump's push for cuts",
-      "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-      "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
-      "source": "CBS News",
-      "published": "2026-12-09T21:58:00+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/28/cece5b55-98b1-4d05-97fd-aef3fe508a23/thumbnail/1200x630/37cc6eb2dd8fe71ac372025531d9fc28/gettyimages-1223805382.jpg"
-    },
-    {
-      "id": "754c7e498069609a",
-      "title": "Here's how the Federal Reserve's latest rate hike could affect you",
-      "link": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
-      "summary": "Americans aren't getting a break from inflation – and they'll soon be paying higher interest rates on certain types of debt as well.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T21:53:33+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T201549Z_1720510127_RC2K4PA1VCEE_RTRMADP_3_USA-FED-1024x683.jpg"
-    },
-    {
-      "id": "c86f5066c3a5a287",
-      "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
-      "link": "https://www.pbs.org/newshour/politics/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case",
-      "summary": "The Justice Department has rescinded subpoenas that sought to force former FBI employees who participated in the criminal investigation of President Donald Trump's retention of classified documents to testify before a grand jury, according to a court filing Tuesday evening.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T21:45:59+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2023-01-24T194931Z_932991635_RC25XY99EY9S_RTRMADP_3_USA-JUSTICE-1024x681.jpg"
-    },
-    {
-      "id": "9071e15a47887fda",
-      "title": "New 401(k) rule opens door to investing in riskier assets",
-      "link": "https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/",
-      "summary": "A new federal rule gives 401(k) plans more room to offer riskier investment options. Here are the pros and cons for employees.",
-      "source": "CBS News",
-      "published": "2026-12-09T21:38:00+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/8957b94a-5922-4fc7-ac2e-8b0482ce8456/thumbnail/1200x630/c5dd11392a3492bfc1291a391368cfae/gettyimages-2235974007.jpg"
-    },
-    {
-      "id": "a38c15d53bf72851",
-      "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
-      "link": "https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway",
-      "summary": "As thousands of protesters angered by the brutal beating death of Liang Jie Cai marched in New York City last weekend demanding that Asian lives matter, Qin Liang was fighting off an attack in her Lower East Side nail salon.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T21:22:20+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-07T200558Z_1901972746_RC253PAZ9B1I_RTRMADP_3_USA-CRIME-NEW-YORK-1024x731.jpg"
-    },
-    {
-      "id": "9be776ceb3dc27f3",
-      "title": "Nurse killed by inmate at Tennessee prison, authorities say",
-      "link": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
-      "summary": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
-      "source": "CBS News",
-      "published": "2026-12-09T21:21:11+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/f3b5ff60-4d82-41d6-aaee-ec127cf4c937/thumbnail/1200x630/196974ff6a2ff919b31c0b4d1c341ba3/gettyimages-2247925108.jpg"
-    },
-    {
-      "id": "7f55a49a78667c31",
-      "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
-      "link": "https://abcnews.com/US/wireStory/nvidia-faces-new-filing-deadline-after-requesting-time-138797250",
-      "summary": "Nvidia faces a Wednesday deadline to file a quarterly report with securities regulators after seeking an extension last week, citing a need to review disclosures in light of an extramarital affair of CEO Jensen Huang and congressional hearings into a s...",
-      "source": "ABC News",
-      "published": "2026-12-09T21:12:49+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_4d11f1f603f376e65ce56a45adeed408_4x3_384.jpg"
-    },
-    {
-      "id": "277e4c2562191546",
-      "title": "Mississippi Republicans push new legislative maps as Democrats warn of Black vote dilution",
-      "link": "https://abcnews.com/US/wireStory/mississippi-republicans-push-new-legislative-maps-democrats-warn-138798413",
-      "summary": "Republican lawmakers in Mississippi are pushing to redraw state House and Senate districts to their advantage",
-      "source": "ABC News",
-      "published": "2026-12-09T21:12:40+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_fc5a155e9f5448a20c295e2905735b39_4x3_384.jpg"
-    },
-    {
-      "id": "8566d48a4b7b07bb",
-      "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
-      "link": "https://abcnews.com/US/wireStory/health-chief-urges-demand-truce-tackle-ebola-epidemic-138798437",
-      "summary": "The World Health Organization chief urged the U.N. Security Council to demand a truce of at least six months in conflict-wracked eastern Congo to tackle the worsening Ebola epidemic",
-      "source": "ABC News",
-      "published": "2026-12-09T21:12:38+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_acdcbabd36a5d450cea2a2efb2dbe17d_4x3_384.jpg"
-    },
-    {
-      "id": "dd1373d2c9cf71d4",
-      "title": "Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister",
-      "link": "https://www.pbs.org/newshour/world/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-become-prime-minister",
-      "summary": "Israeli opposition leader Gadi Eisenkot struck a deal with an ultra-Orthodox party that significantly increased the odds that his bid to become prime minister succeeds in Thursday's vote in parliament.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T20:59:41+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T081143Z_284258961_RC2ZBOAM44IL_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg"
-    },
-    {
-      "id": "aa19fb7de26b8f7c",
-      "title": "California fitness trainer, mother of 2 killed in murder-suicide at gated retirement community",
-      "link": "https://www.foxnews.com/us/california-fitness-trainer-mother-2-killed-murder-suicide-gated-retirement-community",
-      "summary": "A GoFundMe for slain Southern California trainer Katarzyna Wasikowski-Serrano topped $40,000 for her daughters after the Laguna Woods Village gym shooting.",
-      "source": "Fox News",
-      "published": "2026-12-09T20:24:46+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/California-Fitness-Instructure-006.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "64793fb0e6b95654",
-      "title": "As measles spreads, U.S. pediatricians advise vaccinating more babies early",
-      "link": "https://www.pbs.org/newshour/health/as-measles-spreads-u-s-pediatricians-advise-vaccinating-more-babies-early",
-      "summary": "As measles surges in the U.S., a leading group of pediatricians has recommended vaccinating more infants against the virus early.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T20:21:14+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T160755Z_2134067465_RC2ZHMA4JF6S_RTRMADP_3_HEALTH-USA-MEASLES-PEDIATRICIANS-1024x674.jpg"
-    },
-    {
-      "id": "48f14b9e6bceae88",
-      "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
-      "link": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
-      "summary": "The bill had bipartisan support and passed by a vote of 344-74.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-09T20:13:39+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T140835Z_917140260_RC2B4PAX1VRR_RTRMADP_3_USA-CONGRESS-SHUTDOWN-1024x683.jpg"
     }
   ]
 }
