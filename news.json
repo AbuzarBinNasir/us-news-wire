@@ -1,6 +1,654 @@
 {
-  "last_updated": "2026-12-30T23:02:21.766455+00:00",
+  "last_updated": "2026-12-31T18:31:10.398764+00:00",
   "articles": [
+    {
+      "id": "bc11f03e527d0b99",
+      "title": "Trump bans U.S. money transfers to Somalia with executive order",
+      "link": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/",
+      "summary": "President Trump on Wednesday issued an executive order banning money transfers from the United States to Somalia, a move he signaled​ earlier this week.",
+      "source": "CBS News",
+      "published": "2026-12-31T18:29:32+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/ee540bde-fd0d-4404-b5e2-f4caea68e1a2/thumbnail/1200x630/82c57abf5276bfb1cec427a8e384781b/gettyimages-2312014003.jpg"
+    },
+    {
+      "id": "e8a52cbfe5d9d520",
+      "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+      "link": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+      "summary": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T18:16:15+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
+    },
+    {
+      "id": "f45edcc964aaf1f5",
+      "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+      "link": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
+      "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one exception.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T17:55:31+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg"
+    },
+    {
+      "id": "840c841244365e92",
+      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+      "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+      "summary": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T17:46:35+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg"
+    },
+    {
+      "id": "3ab27ee755cbbe73",
+      "title": "'Drop the gun!': Police bodycam captures fatal Nashville stairwell shooting after woman shot in jaw",
+      "link": "https://www.foxnews.com/us/drop-gun-police-bodycam-captures-fatal-nashville-stairwell-shooting-woman-shot-jaw",
+      "summary": "Newly released 911 audio and bodycam footage capture a frantic neighbor&apos;s call after a domestic shooting at downtown Nashville&apos;s Strobel House Apartments.",
+      "source": "Fox News",
+      "published": "2026-12-31T17:38:42+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nashville-apt.png?ve=1&tl=1"
+    },
+    {
+      "id": "8758fe90118735f8",
+      "title": "D.C. planning commission has special New Year's Eve video meeting",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/dc-planning-commission-special-NYE-meeting/8631798736823/",
+      "summary": "A federal planning commission is having a special meeting Thursday morning to OK a list of Trump's D.C. projects before the new Congress is sworn in.",
+      "source": "UPI",
+      "published": "2026-12-31T17:31:06+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8631798736823/2026/upi/17cc54a9fcb4601d1e2ce044d1505ea8/v1.2/DC-planning-commission-has-special-New-Years-Eve-video-meeting.jpg"
+    },
+    {
+      "id": "fb8517f9e0bb2a9f",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "source": "NPR",
+      "published": "2026-12-31T17:31:03+00:00",
+      "image": null
+    },
+    {
+      "id": "3de1d6b1b159171e",
+      "title": "NSA warns AI advances threaten traditional encryption systems",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/NSA-AI-cryptographic-algorithms/8951798735227/",
+      "summary": "The National Security Agency on Wednesday said widely used cryptographic algorithms are vulnerable to recent advances in artificial intelligence.",
+      "source": "UPI",
+      "published": "2026-12-31T17:30:09+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8951798735227/2026/upi/d99768a1d50349a66045e67d3a981f1f/v1.2/NSA-warns-AI-advances-threaten-traditional-encryption-systems.jpg"
+    },
+    {
+      "id": "e12d279050f95c3f",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "source": "NPR",
+      "published": "2026-12-31T17:24:51+00:00",
+      "image": null
+    },
+    {
+      "id": "67d11f067a32c6cf",
+      "title": "Ocmulgee Mounds, ancestral land of Muscogee tribe, becomes Georgia's first national park",
+      "link": "https://abcnews.com/US/wireStory/ocmulgee-mounds-ancestral-land-muscogee-tribe-georgias-national-139283579",
+      "summary": "The ancestral land of the Muscogee tribe has been protected as a national park in Georgia",
+      "source": "ABC News",
+      "published": "2026-12-31T17:07:32+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_805cc51e74fa9d993373e87784768efc_4x3_384.jpg"
+    },
+    {
+      "id": "7110a51cb13fa9c0",
+      "title": "Trump places 15% tariff on refined copper",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/latam-us-trump-refined-copper-tariff/6031798731674/",
+      "summary": "The White House announced a 15% tariff on refined copper Thursday to boost American production, causing copper prices to jump. It begins Jan. 1.",
+      "source": "UPI",
+      "published": "2026-12-31T16:49:59+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/6031798731674/2026/upi/75b19de83089177ceca3194a418565ba/v1.2/Trump-places-15-tariff-on-refined-copper.jpg"
+    },
+    {
+      "id": "c3e5a4fc5f5f266e",
+      "title": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+      "link": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
+      "summary": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
+      "source": "CBS News",
+      "published": "2026-12-31T16:37:36+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/5e85133e-9fb5-47b8-8c70-c205c1092813/thumbnail/1200x630/9cce54e37d191005973e47dfb393810b/gettyimages-623232770.jpg"
+    },
+    {
+      "id": "94dccb395f5a004b",
+      "title": "Man found dead in canal after alligator attack caught on camera",
+      "link": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/",
+      "summary": "Derrick Randle was reported missing two days after footage showed him walking along a Louisiana canal.",
+      "source": "CBS News",
+      "published": "2026-12-31T16:28:56+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/06/29/6bea7401-ac0d-410c-8639-b7d769100e32/thumbnail/1200x630/78c4fa6c53060e5801419e7ba9ed1734/cbsmiami-florida-alligator-2.jpg"
+    },
+    {
+      "id": "c27dccfe5927c7da",
+      "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations",
+      "link": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations",
+      "summary": "Auckland in New Zealand and Sydney in Australia became the first major cities in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T15:54:38+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T111624Z_1691996161_RC2YIPAH5DV9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1024x683.jpg"
+    },
+    {
+      "id": "1ef31153fb30b987",
+      "title": "American Airlines resumes flights over most of Cuban airspace",
+      "link": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
+      "summary": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until Jan. 2, 2027.",
+      "source": "CBS News",
+      "published": "2026-12-31T15:31:41+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/28/09ae1e44-6fc7-4459-af11-421b50d2e248/thumbnail/1200x630/2ed1815a93c4c889d862eaa53a99449e/gettyimages-2302734212.jpg"
+    },
+    {
+      "id": "486d2d64e5044ba5",
+      "title": "NYPD steps up security for Times Square New Year's Eve ball drop",
+      "link": "https://www.cbsnews.com/video/nypd-steps-up-security-for-times-square-new-years-eve-ball-drop/",
+      "summary": "The NYPD has bolstered its security measures ahead of New Year's Eve celebrations in Times Square. Sam Vinograd reports.",
+      "source": "CBS News",
+      "published": "2026-12-31T15:15:17+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/10da8125-5906-4686-9227-2fdfa1353321/thumbnail/1200x630/8b8a5c28e3b1a2d4e3fc1f874374015f/cbsn-fusion-nypd-steps-up-security-for-times-square-new-years-eve-ball-drop-thumbnail.jpg"
+    },
+    {
+      "id": "cd02950145af14ca",
+      "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Windy City windbag hates on Israel",
+      "link": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-windy-city-windbag-hates-israel",
+      "summary": "Fox News&apos; &quot;Antisemitism Exposed&quot; newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
+      "source": "Fox News",
+      "published": "2026-12-31T15:11:49+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/chicago-mayor-brandon-johnson-2-25-25.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "f1a6b3d1c9da8f39",
+      "title": "What's in the chip bill that Trump says he won't sign?",
+      "link": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+      "summary": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
+      "source": "CBS News",
+      "published": "2026-12-31T14:59:55+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/08/09/9916b954-a6dc-4750-8690-4835901d1fd0/thumbnail/1200x630g2/32e9f25cd0f2ac3a9aed928b0997688c/nvidia-huang-reveal2024.jpg"
+    },
+    {
+      "id": "da2617d48ac7ea96",
+      "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
+      "summary": "A key federal panel is preparing to push through approval for several of President Donald Trump's projects in the nation's capital after a federal judge on Wednesday allowed Thursday's meeting to proceed.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T14:56:47+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-07-09T191015Z_1318488662_RC2IAMATHLFB_RTRMADP_3_USA-TRUMP-ARCH-1024x683.jpg"
+    },
+    {
+      "id": "ed05fa93b3cd107f",
+      "title": "Trump signs law banning Chinese cars in U.S. market",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/trump-signs-law-banning-chinese-cars/8581798726589/",
+      "summary": "President Donald Trump signed a bill that bans the import, sale and manufacturing of Chinese cars from the United States until at least 2042.",
+      "source": "UPI",
+      "published": "2026-12-31T14:29:28+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8581798726589/2026/upi/3898241a2d9c42710be52cc459ded905/v1.2/Trump-signs-law-banning-Chinese-cars-in-US-market.jpg"
+    },
+    {
+      "id": "ca79eeb985132103",
+      "title": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
+      "link": "https://www.cbsnews.com/video/judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial/",
+      "summary": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports.",
+      "source": "CBS News",
+      "published": "2026-12-31T14:25:14+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/763d92ee-3d43-4ff4-8405-fc6014979247/thumbnail/1200x630/833b78a06724352d5f1c21b57e459946/cbsn-fusion-judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial-thumbnail.jpg"
+    },
+    {
+      "id": "57b931f058b657f9",
+      "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
+      "link": "https://abcnews.com/US/wireStory/fabled-route-66-inspired-songs-road-trips-now-139269021",
+      "summary": "Route 66, which has inspired songs and road trips, now has notched another milepost: It has been designated a national historic trail",
+      "source": "ABC News",
+      "published": "2026-12-31T14:20:27+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_1e61412f28bfe99dd68e1993a5a52722_4x3_384.jpg"
+    },
+    {
+      "id": "d87bd7e5ef6afb33",
+      "title": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
+      "link": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/",
+      "summary": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's claim that they were a direct threat. Ed O'Keefe reports.",
+      "source": "CBS News",
+      "published": "2026-12-31T14:15:06+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/013a057e-64a6-44b4-a397-03931b44e66f/thumbnail/1200x630/3ae2051ae9fba7431dd09ed04b7bc19c/cbsn-fusion-cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news-thumbnail.jpg"
+    },
+    {
+      "id": "d12c13de8320ef36",
+      "title": "How NYPD is preparing for New Year's Eve celebrations in Times Square",
+      "link": "https://www.cbsnews.com/video/how-nypd-is-preparing-for-new-years-eve-celebrations-in-times-square/",
+      "summary": "At least 1 million people are expected to pack Times Square on Thursday to watch the ball drop. Anna Schecter reports on how NYPD officers are preparing for this year's celebrations and speaks with CBS News law enforcement contributor Rodney Harrison, who spent five years...",
+      "source": "CBS News",
+      "published": "2026-12-31T14:07:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/ac8d613e-3fff-4bf4-8ea2-d6d4fda1881f/thumbnail/1200x630/19c57d1155c7e2b424d894efc6a22131/1798730802719.png"
+    },
+    {
+      "id": "c37084f6afa29f7e",
+      "title": "Californians brace for severe flooding heading into the new year",
+      "link": "https://www.cbsnews.com/video/californians-brace-for-severe-flooding-heading-into-the-new-year/",
+      "summary": "Severe storms on the West Coast have triggered flash flood warnings across California and led to a postponement of the state's annual Rose Parade. Carter Evans reports.",
+      "source": "CBS News",
+      "published": "2026-12-31T13:43:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/e91e75d5-1c88-42e2-8a0c-c960135c142c/thumbnail/1200x630/e8fd0ea2292919a9b8861912aec37ab2/cbsn-fusion-californians-brace-for-severe-flooding-heading-into-the-new-year-thumbnail.jpg"
+    },
+    {
+      "id": "6952a342598470dd",
+      "title": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
+      "link": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
+      "summary": "Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.",
+      "source": "CBS News",
+      "published": "2026-12-31T13:32:57+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/30/728cd1f4-75d5-4e5c-aad0-0ee23039597a/thumbnail/1200x630/54e9a5df0bfa71264e0a22ed7ee679c6/xanadu-mansion-golf-course-laslovarga-4.jpg"
+    },
+    {
+      "id": "c6b94f4a51aab51e",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+      "link": "https://abcnews.com/US/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280256",
+      "summary": "President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years",
+      "source": "ABC News",
+      "published": "2026-12-31T13:25:47+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_c5a9fdb08871ad61013e6ed2a78d191d_4x3_384.jpg"
+    },
+    {
+      "id": "2f897fde96f245d2",
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "source": "NPR",
+      "published": "2026-12-31T12:23:21+00:00",
+      "image": null
+    },
+    {
+      "id": "60d00dd9398d0010",
+      "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
+      "link": "https://www.foxnews.com/us/bessent-says-us-grounded-flights-leave-irgc-linked-travelers-stranded-after-vacation-more-top-headlines",
+      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "source": "Fox News",
+      "published": "2026-12-31T12:04:02+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/bessent-phuket-airport-irgc-travelers-stranded.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "09d138e33ff7e88c",
+      "title": "Fifty-two years after mom vanished, college helps put name to serial killer's confession",
+      "link": "https://www.foxnews.com/us/fifty-two-years-after-mom-vanished-college-helps-put-name-serial-killers-confession",
+      "summary": "Clara Marrone&apos;s wedding rings were returned to her son after 52 years, as Ramapo College&apos;s genetic genealogy team cracked the 1974 Florida cold case.",
+      "source": "Fox News",
+      "published": "2026-12-31T12:00:45+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Clara-Marrone-and-Gerald-Stano.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "8047d01a5a546129",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "source": "NPR",
+      "published": "2026-12-31T11:13:35+00:00",
+      "image": null
+    },
+    {
+      "id": "ba68f1ed131c1f70",
+      "title": "New laws in 2027: Minimum wage hikes, child safety online",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/new-laws-2027/7311798713962/",
+      "summary": "New state laws taking effect on Friday include efforts to clamp down on child safety online, changes to gun laws, minimum wage increases and oversight for data centers.",
+      "source": "UPI",
+      "published": "2026-12-31T11:02:10+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/7311798713962/2026/upi/4ad81dec9305c9909f1b26cd142a82ae/v1.2/New-laws-in-2027-Minimum-wage-hikes-child-safety-online.jpg"
+    },
+    {
+      "id": "82fc361f4b20f99d",
+      "title": "Eleven Forbes 30 Under 30 honorees trade early stardom for criminal charges, convictions or prison time",
+      "link": "https://www.foxnews.com/us/eleven-forbes-30-under-30-honorees-trade-early-stardom-criminal-charges-convictions-prison-time",
+      "summary": "Caroline Ellison, Sam Bankman-Fried and Martin Shkreli all made Forbes&apos; 30 Under 30 lists before criminal convictions and prison sentences derailed them.",
+      "source": "Fox News",
+      "published": "2026-12-31T11:00:17+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/Bankman-Fried.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "8c18b115313332f1",
+      "title": "What's open and closed for New Year's Eve this year?",
+      "link": "https://www.cbsnews.com/news/whats-open-closed-new-years-eve-2026/",
+      "summary": "Many major retailers and grocery chains will be open on New Year's Eve, but some are closing early. Here's what to know before you shop.",
+      "source": "CBS News",
+      "published": "2026-12-31T10:00:05+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/04470ea5-a2bf-42e3-a8a3-d417b49c387d/thumbnail/1200x630/c31ffa9af7488cbd633a7ca7a00b598a/gettyimages-2182849904.jpg"
+    },
+    {
+      "id": "370513645f192068",
+      "title": "4 tiny tweaks to help you get back into an old hobby",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+      "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
+      "source": "NPR",
+      "published": "2026-12-31T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "5255f37535a95a4d",
+      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+      "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+      "source": "NPR",
+      "published": "2026-12-31T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "id": "656201c909004f1d",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "source": "NPR",
+      "published": "2026-12-31T09:56:52+00:00",
+      "image": null
+    },
+    {
+      "id": "96e938e9157c9609",
+      "title": "Morning news brief",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+      "summary": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
+      "source": "NPR",
+      "published": "2026-12-31T09:48:34+00:00",
+      "image": null
+    },
+    {
+      "id": "0bfa0dec8ba2ffb9",
+      "title": "Two killed, two wounded in Baltimore shooting",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/Baltimore-shooting/5661798704859/",
+      "summary": "Baltimore police said two people were killed and two others injured in what they believe was a targeted shooting.",
+      "source": "UPI",
+      "published": "2026-12-31T09:11:47+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5661798704859/2026/i/17987076342286/v1.2/Two-killed-two-wounded-in-Baltimore-shooting.jpg"
+    },
+    {
+      "id": "fb5ab1fa4b5d6bec",
+      "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+      "link": "https://abcnews.com/US/wireStory/judge-allows-planning-commission-meeting-move-forward-approve-139270803",
+      "summary": "A key federal panel is preparing to push through approval for several of President Donald Trump&rsquo;s projects in the nation&rsquo;s capital after a federal judge on Wednesday allowed Thursday&rsquo;s meeting to proceed",
+      "source": "ABC News",
+      "published": "2026-12-31T09:06:20+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_8f9d35965a289b3a2301c496a3626b12_4x3_384.jpg"
+    },
+    {
+      "id": "20079ccda0fe3fc8",
+      "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
+      "link": "https://abcnews.com/US/wireStory/girlfriend-rapper-future-files-lawsuit-accusing-rape-assault-139276079",
+      "summary": "An ex-girlfriend of rapper Future has filed a lawsuit accusing him of raping and assaulting her over several years, including when she was pregnant with his child",
+      "source": "ABC News",
+      "published": "2026-12-31T08:50:20+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_d06529fee7b48a54e94267328e81052a_4x3_384.jpg"
+    },
+    {
+      "id": "ccfb02b2fb8982c3",
+      "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+      "link": "https://abcnews.com/US/wireStory/staff-epsteins-new-mexico-ranch-young-women-red-139269726",
+      "summary": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein&rsquo;s sprawling Zorro Ranch",
+      "source": "ABC News",
+      "published": "2026-12-31T08:26:13+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_2ec432c0c75928470fed242f572f5844_4x3_384.jpg"
+    },
+    {
+      "id": "f282395eadfcfb4e",
+      "title": "Massive winter storm slams Southern California after bringing blizzards to mountains",
+      "link": "https://abcnews.com/US/wireStory/massive-winter-storm-slams-southern-california-after-bringing-139276351",
+      "summary": "A massive winter storm is slamming Southern California after bringing flash flooding to the San Francisco Bay Area and the state&rsquo;s central coast",
+      "source": "ABC News",
+      "published": "2026-12-31T08:18:42+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_b3f3794cac154266e826daae489be130_4x3_384.jpg"
+    },
+    {
+      "id": "9168f7651039ba2e",
+      "title": "Trump formally informs Congress of attack on Cuba",
+      "link": "https://www.upi.com/Top_News/US/2026/12/31/Trump-informs-Congress-Cuba-attack/1721798691206/",
+      "summary": "President Donald Trump has formally informed Congress of the U.S. military's Monday strike on Cuba, as required by the War Powers Resolution of 1973.",
+      "source": "UPI",
+      "published": "2026-12-31T05:05:16+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/1721798691206/2026/upi/e99672e996bab65b2d22f250dc840b0f/v1.2/Trump-formally-informs-Congress-of-attack-on-Cuba.jpg"
+    },
+    {
+      "id": "d7567cdcd0f34412",
+      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+      "link": "https://abcnews.com/US/wireStory/trump-formally-notified-congress-cuba-strikes-calls-attack-139270358",
+      "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana &ldquo;consistent with my responsibility to protect Americans and the United States&rsquo; interests both at home and abroad and ...",
+      "source": "ABC News",
+      "published": "2026-12-31T04:58:14+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_b782ff947a267a61e2a59167f03ff15a_4x3_384.jpg"
+    },
+    {
+      "id": "3e604b5eb8724e9d",
+      "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+      "link": "https://abcnews.com/US/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271361",
+      "summary": "Organizers have postponed the New Year&rsquo;s Day Rose Parade due to a storm expected to bring heavy rain and dangerous winds to Southern California",
+      "source": "ABC News",
+      "published": "2026-12-31T04:10:20+00:00",
+      "image": "https://s.abcnews.com/images/US/wirestory_a74049a406aa3464f0a234ccc2b1fb34_4x3_384.jpg"
+    },
+    {
+      "id": "d558e0069d1efad5",
+      "title": "Rose Parade postponed for first time due to weather",
+      "link": "https://www.upi.com/Top_News/US/2026/12/30/Rose-Parade-postponed/3321798682229/",
+      "summary": "Organizers on Wednesday announced that the Rose Parade has been postponed for the first time in its 137-year history due to weather.",
+      "source": "UPI",
+      "published": "2026-12-31T02:29:09+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/3321798682229/2026/upi/01974a164a971a8401499ce0aa112eae/v1.2/Rose-Parade-postponed-for-first-time-due-to-weather.jpg"
+    },
+    {
+      "id": "9473648bf4b118cb",
+      "title": "Historic rain, treacherous snow hammers the West",
+      "link": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/",
+      "summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record. Carter Evans reports and Rob Marciano has the forecast.",
+      "source": "CBS News",
+      "published": "2026-12-31T01:46:58+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/ec4d1ccf-c548-4067-ad04-929faf97ef45/thumbnail/1200x630/3cadd497b1ca69533089ccc765829d15/cbsn-fusion-historic-rain-treacherous-snow-hammers-west-thumbnail.jpg"
+    },
+    {
+      "id": "d63decf0f0921dc8",
+      "title": "New Mexico commission releases report on Epstein’s ranch",
+      "link": "https://www.upi.com/Top_News/US/2026/12/30/new-mexico-commission-releases-report-on-epstein-ranch/8211798678282/",
+      "summary": "A New Mexico commission released a report Wednesday on Jeffrey Epstein's ranch, saying Epstein used his connections to get away with his crimes.",
+      "source": "UPI",
+      "published": "2026-12-31T01:01:30+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/8211798678282/2026/upi/f34d20c210a3b721e3d956755abe4fa0/v1.2/New-Mexico-commission-releases-report-on-Epsteins-ranch.jpg"
+    },
+    {
+      "id": "e84b230b2cc1f6da",
+      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+      "link": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+      "summary": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T00:47:30+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T021206Z_208604445_RC21IPAOSIEF_RTRMADP_3_CUBA-CRISIS-TRUMP-SECURITY-1024x722.jpg"
+    },
+    {
+      "id": "5d3b809f4266129c",
+      "title": "New Mexico report finds state authorities failed to investigate Epstein",
+      "link": "https://www.cbsnews.com/news/jeffrey-epstein-new-mexico-ranch-state-report/",
+      "summary": "Workers at Jeffrey Epstein's sprawling ranch in New Mexico saw young women coming and going, but in depositions, they said they did not see anyone who appeared underage or in trouble.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:44:46+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/a26baee2-3780-41a9-9d08-f9c2ada41be4/thumbnail/1200x630/2852c5198a29f622626d7be225a7b6ad/gettyimages-2265020662.jpg"
+    },
+    {
+      "id": "eed5802c3449c985",
+      "title": "Moments from 2026 that brought us closer to the sun, moon and stars",
+      "link": "https://www.cbsnews.com/video/moments-2026-brought-us-closer-sun-moon-stars/",
+      "summary": "Mark Strassmann takes a look back at a groundbreaking year in space news.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:43:30+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/91d5f117-6444-458d-87f8-3b170c1c0c81/thumbnail/1200x630/925222d0963509222b354ff8671dcadc/cbsn-fusion-moments-2026-brought-us-closer-sun-moon-stars-thumbnail.jpg"
+    },
+    {
+      "id": "340906e04267a354",
+      "title": "Portable charger causes fire on United Airlines flight, police say",
+      "link": "https://www.cbsnews.com/video/portable-charger-causes-fire-united-airlines-flight-police-say/",
+      "summary": "A fire on a United Airlines flight on Tuesday night stopped the plane before takeoff. Police said a passenger's portable charger caused the incident. Lana Zak reports on the risk battery packs pose on board and new safety rules that could be coming next year.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:40:00+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/50121f6e-b3de-4b48-aa72-490c9bb5a2f2/thumbnail/1200x630/17c43d93cd14f554d21d691fa4a15f2d/cbsn-fusion-portable-charger-causes-fire-united-airlines-flight-police-say-thumbnail.jpg"
+    },
+    {
+      "id": "47a6f281256ed88b",
+      "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+      "link": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+      "summary": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:36:15+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/51eeae9a-89fb-4bea-93e1-ac80286c8142/thumbnail/1200x630/3464ad2e2674de13b205ebdd697cc1e2/cbsn-fusion-ukrainian-russian-prisoners-of-war-freed-us-brokered-swap-thumbnail.jpg"
+    },
+    {
+      "id": "2c8c326395337147",
+      "title": "NYC officials on high alert before New Year's Eve in Times Square",
+      "link": "https://www.cbsnews.com/video/nyc-officials-high-alert-before-new-years-eve-times-square/",
+      "summary": "One of the world's largest and most complex security operations is underway, underground, ahead of New Year's Eve in Times Square. Matt Gutman has the details on subway safety efforts.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:33:00+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/2a62d2dc-bc04-439c-aba1-46a5c30575f6/thumbnail/1200x630/e6758010f8ac4d8210f37ff18023b7ba/cbsn-fusion-nyc-officials-high-alert-before-new-years-eve-times-square-thumbnail.jpg"
+    },
+    {
+      "id": "c0a95f42f5749451",
+      "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+      "link": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+      "summary": "The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T00:31:26+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1024x731.jpg"
+    },
+    {
+      "id": "302a4a334e9a2cdd",
+      "title": "Lindsay Clancy lawyers score several key victories in court ahead of her retrial",
+      "link": "https://www.cbsnews.com/video/lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial/",
+      "summary": "Lindsay Clancy was back in court on Wednesday, ahead of her retrial over the killings of her three children. Her lawyers achieved several key victories at the hearing. Meg Oliver has more details.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:31:24+00:00",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/c241dc5f-69eb-4c49-9aa0-8f476728599d/thumbnail/1200x630/87d42cbdbf50a440344624e8b11092f6/cbsn-fusion-lindsay-clancy-lawyers-score-several-key-victories-court-ahead-retrial-thumbnail.jpg"
+    },
+    {
+      "id": "a89f2bbf0a0882a2",
+      "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+      "link": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
+      "summary": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:23:53+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/2524bb49-2c36-4490-8048-8f8025c5d2e1/thumbnail/1200x630/cf932eec41721fd113b0ecebe1945ff5/cbsn-fusion-trump-meets-advisers-war-irans-future-days-after-attacking-cuba-thumbnail.jpg"
+    },
+    {
+      "id": "4632bec180ae0e6a",
+      "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+      "link": "https://www.foxnews.com/us/taiwan-confirms-f16s-caught-fire-arizona-ground-crash-belong-air-force",
+      "summary": "Taiwan&apos;s Air Force confirmed two of its F-16s collided and caught fire while taxiing at Tucson International Airport, and all personnel were reported to be safe.",
+      "source": "Fox News",
+      "published": "2026-12-31T00:17:20+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/f16s-taiwan-arizona-crash-fire.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "a756697456207d30",
+      "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
+      "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+      "summary": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released Wednesday.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-31T00:13:01+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg"
+    },
+    {
+      "id": "1e77edddee0f00d7",
+      "title": "Pope calls for talks between Cuba and U.S.",
+      "link": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+      "summary": "\"The welfare of the Cuban people must be at the center of all considerations and must guide every decision,\" Pope Leo XIV said.",
+      "source": "CBS News",
+      "published": "2026-12-31T00:01:35+00:00",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/a9d49129-f2b0-49f0-9033-bc1763312421/thumbnail/1200x630/2eb920f9880fa315383fe14b98a834fd/gettyimages-2311406547.jpg"
+    },
+    {
+      "id": "0e36e7d0a601b858",
+      "title": "What makes this week's storms in California so powerful and dangerous",
+      "link": "https://www.pbs.org/newshour/show/what-makes-this-weeks-storms-in-california-so-powerful-and-dangerous",
+      "summary": "A massive series of storms is starting to pummel California, bringing heavy rain, snow and widespread flooding. The powerful atmospheric river snapped trees and swamped cities north of San Francisco. In Southern California, some communities could see 16 inches of rain by...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:55:54+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T205954Z_1276548486_RC2KIPAIRVKS_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
+    },
+    {
+      "id": "743eb3a1fa8fa44f",
+      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "link": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision",
+      "summary": "A tense calm prevailed in Havana on Wednesday as Cubans prepared for the new year following the American airstrikes on Monday. Global criticism continued, most notably from Pope Leo, but President Trump further defended his decision to attack military facilities and again...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:50:45+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cubapackage-1024x683.jpg"
+    },
+    {
+      "id": "a46e9640c0193997",
+      "title": "Route 66 is now a U.S. National Historic Trail",
+      "link": "https://www.upi.com/Top_News/US/2026/12/30/route-66-is-now-a-national-historic-trail/5941798673505/",
+      "summary": "Route 66, the highway called \"the Mother Road,\" is now a U.S. National Historic Trail, an honor bestowed not long after its 100th anniversary.",
+      "source": "UPI",
+      "published": "2026-12-30T23:49:20+00:00",
+      "image": "https://cdnph.upi.com/ph/st/th/5941798673505/2026/i/17986741282231/v1.2/Route-66-is-designated-a-US-National-Historic-Trail.jpg"
+    },
+    {
+      "id": "e40526e7a03e1f70",
+      "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+      "link": "https://www.pbs.org/newshour/show/inside-cuba-reporter-describes-reaction-to-u-s-strikes",
+      "summary": "For a closer look at what's happening in Cuba in the days after the American airstrikes, William Brangham spoke with Cristiana Mesquita in Havana. She's The Associated Press's regional editor for Cuba and the Caribbean.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:45:54+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/cuba2dec30-1024x683.jpg"
+    },
+    {
+      "id": "e9a7f0b53b88f9ef",
+      "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+      "link": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+      "summary": "In our news wrap Wednesday, Ukraine and Russia swapped an additional 350 prisoners each ahead of a second holiday ceasefire, a federal judge says President Trump likely violated the Constitution by selling a subscription service giving early access to his social media posts...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:40:09+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrapukrainedec30-1024x706.jpg"
+    },
+    {
+      "id": "2b8cecd170e8994b",
+      "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+      "link": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+      "summary": "The Brazos County Sheriff&apos;s Office ordered residents within a half-mile to flee a fire with hazardous materials after an explosion at the GulfMex plant.",
+      "source": "Fox News",
+      "published": "2026-12-30T23:37:45+00:00",
+      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/texas-fire.jpg?ve=1&tl=1"
+    },
+    {
+      "id": "b73131d43143cce3",
+      "title": "Ant&oacute;nio Guterres reflects on decade leading UN and global challenges that remain",
+      "link": "https://www.pbs.org/newshour/show/antonio-guterres-reflects-on-decade-leading-un-and-global-challenges-that-remain",
+      "summary": "United Nations Secretary-General António Guterres leaves office on Thursday. Over the decade, Guterres has often dealt with a world that seems on fire. For his last interview while in office, the Secretary-General spoke with William Brangham.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:35:57+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/unsecgeneral-1024x683.jpg"
+    },
+    {
+      "id": "d0e4d3d3de42ef03",
+      "title": "Parents help create a new kind of home for adults with profound autism",
+      "link": "https://www.pbs.org/newshour/show/parents-help-create-a-new-kind-of-home-for-adults-with-profound-autism",
+      "summary": "About one-third of people with autism are considered profoundly autistic and require the highest levels of support. Parents of these adults are working to create real homes for when their families are no longer there to care for them. Special correspondent John Donvan visited...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:30:17+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/FS-autism-home-high-five-1024x576.jpg"
+    },
+    {
+      "id": "7359503866f13e21",
+      "title": "12/30: CBS Evening News",
+      "link": "https://www.cbsnews.com/video/123026-cbs-evening-news/",
+      "summary": "Historic rain, treacherous snow hammers West; Informal talks between U.S., Cuba.",
+      "source": "CBS News",
+      "published": "2026-12-30T23:30:00+00:00",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/3710f9c5-b1b2-4954-98cb-cbd6317bfbb9/thumbnail/1200x630/ed63230a8c38bc933acffacdba3c380f/1230-en-thumb.jpg"
+    },
+    {
+      "id": "c634d8232d773957",
+      "title": "Why the Constitution is so difficult to amend and how that shapes America",
+      "link": "https://www.pbs.org/newshour/show/why-the-constitution-is-so-difficult-to-amend-and-how-that-shapes-america",
+      "summary": "This year, as the nation marked 250 years since the Declaration of Independence, Judy Woodruff explored the many ways our founding history continues to shape the country today. She turns now to another founding document, the Constitution, to ask whether it's fulfilling its...",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:25:11+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/6pm-Broadcast-CR1-6_54_17-pm-2026-12-30-1024x576.jpg"
+    },
+    {
+      "id": "29af1f425d5351fa",
+      "title": "Squinting into 2027 through the frames of those New Year's Eve glasses",
+      "link": "https://www.pbs.org/newshour/nation/squinting-into-2027-through-the-frames-of-those-new-years-eve-glasses",
+      "summary": "A little over 200 years after Benjamin Franklin invented bifocals, America leveled up its optical contributions to the world. In the hub of technological innovation that is Seattle, two friends dreamed up something game-changing: New Year's Eve glasses.",
+      "source": "PBS NewsHour",
+      "published": "2026-12-30T23:01:11+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T184343Z_100704953_RC2R9PAB58X8_RTRMADP_3_NEW-YEAR-NEW-YORK-NUMERALS-1024x683.jpg"
+    },
     {
       "id": "a7b2af561c1a2d1a",
       "title": "U.S. measles cases near 10,000 for 2026, CDC says",
@@ -27,6 +675,15 @@
       "source": "PBS NewsHour",
       "published": "2026-12-30T22:31:49+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T082531Z_1167087669_RC2QCIAL3QIU_RTRMADP_3_GLOBAL-SOCIALMEDIA-CHILDREN-FRANCE-1024x683.jpg"
+    },
+    {
+      "id": "231c9af4cfa556e6",
+      "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+      "summary": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters.",
+      "source": "NPR",
+      "published": "2026-12-30T22:24:17+00:00",
+      "image": null
     },
     {
       "id": "bfaa38071770682d",
@@ -3735,600 +4392,6 @@
       "source": "CBS News",
       "published": "2026-12-24T18:32:00+00:00",
       "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/2c14d2a7-20e9-45b1-a345-4fb49d9fb420/thumbnail/1200x630g8/3051445885da70705093b06dd41f7028/1797255451797.png"
-    },
-    {
-      "id": "cd6f004cbc8e297b",
-      "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-      "link": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
-      "summary": "Catherine Pollard, a Guyanese diplomat, will be the first woman to lead the U.N. in its 81-year history, however briefly.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-24T18:23:43+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1024x683.jpg"
-    },
-    {
-      "id": "0e523af24288e55d",
-      "title": "2 astronauts on ISS do spacewalk to replace cooling equipment",
-      "link": "https://www.upi.com/Top_News/US/2026/12/24/nasa-spacewalk-repair-cooling-loop/9291798131786/",
-      "summary": "Two astronauts began a spacewalk Thursday morning outside the International Space Station to replace a failed pump module on an external cooling loop.",
-      "source": "UPI",
-      "published": "2026-12-24T17:38:14+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/9291798131786/2026/upi/824aaf7f9271e17dd9f11b8dbf83b377/v1.2/2-astronauts-on-ISS-do-spacewalk-to-replace-cooling-equipment.jpg"
-    },
-    {
-      "id": "b1d8eef9fb9d13b2",
-      "title": "Thousands gather for Christmas in Bethlehem",
-      "link": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem",
-      "summary": "Under a soaring Christmas tree decorated in red and gold, many Palestinians say they feel a renewed sense of hope that the worst fighting in Gaza is over.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-24T17:14:05+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T140906Z_158935296_RC2CEPAK1U6D_RTRMADP_3_CHRISTMAS-SEASON-PATRIARCH-1024x683.jpg"
-    },
-    {
-      "id": "46ade1f12034e11e",
-      "title": "U.S. diesel prices below $5 per gallon for first time since July",
-      "link": "https://www.upi.com/Top_News/US/2026/12/24/diesel-prices-below-5-dollars/2521798131013/",
-      "summary": "The average price of a gallon of diesel fuel fell below $5 in the United States for the first time since July on Thursday, after its September peak.",
-      "source": "UPI",
-      "published": "2026-12-24T17:10:16+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/2521798131013/2026/upi/e53d25fb1409638957f130b37d3faaa5/v1.2/US-diesel-prices-below-5-per-gallon-for-first-time-since-July.jpg"
-    },
-    {
-      "id": "b52dc5e7fc009627",
-      "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-      "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-      "summary": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-24T16:45:08+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-24T151500Z_1107498336_RC2AEPAJTV35_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1024x667.jpg"
-    },
-    {
-      "id": "058ae7538bd2b8a2",
-      "title": "Investors feel holiday cheer, but how long will the good times last?",
-      "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
-      "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
-      "source": "CBS News",
-      "published": "2026-12-24T16:44:02+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/26450f97-bd5f-442b-9176-5dbcaf7c6144/thumbnail/1200x630/53ce12bd1454e320c27c8633db133a94/gettyimages-2310393738.jpg"
-    },
-    {
-      "id": "bed9cce9576ca066",
-      "title": "Urgent Christmas Eve spacewalk begins space station repair",
-      "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-      "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-      "source": "CBS News",
-      "published": "2026-12-24T16:23:55+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/8923ec0f-6cf9-4b79-bd3a-ad5b304783f4/thumbnail/1200x630/8c5893bcd9f01cbd4f98cf7bd0751069/122426-menon-arm1.jpg"
-    },
-    {
-      "id": "d22f61cc1a6b827c",
-      "title": "Winter weather hinders U.S. air travel with thousands of cancellations",
-      "link": "https://www.upi.com/Top_News/US/2026/12/24/christmas-eve-winter-storm-flight-delays-cancellations/7961798127464/",
-      "summary": "Thousands of flights have been canceled as of Thursday morning as millions of travelers brave winter weather across the United States.",
-      "source": "UPI",
-      "published": "2026-12-24T16:19:25+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/7961798127464/2026/upi/6c974d5cb780e61adb4cc32fa49bf999/v1.2/Winter-weather-hinders-US-air-travel-with-thousands-of-cancellations.jpg"
-    },
-    {
-      "id": "8a35d851d8ed15f8",
-      "title": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
-      "link": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
-      "summary": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-24T15:51:20+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T174428Z_1777652184_RC2ODPAY729W_RTRMADP_3_CHRISTMAS-SEASON-USA-TRAVEL-1024x683.jpg"
-    },
-    {
-      "id": "ad37d0b333adcc36",
-      "title": "Brooklyn man's death after single subway punch marks 11th transit homicide of 2026 with killer at large",
-      "link": "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large",
-      "summary": "Arnulso Felipe Suchite&apos;s subway death was ruled a homicide, becoming New York City&apos;s 11th transit homicide this year as the NYPD investigation continues.",
-      "source": "Fox News",
-      "published": "2026-12-24T15:22:10+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/1200/675/01-ai-to-monitor-nyc-subway-safety-as-crime-concerns-rise-subway.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "319263160f178b3e",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-      "source": "NPR",
-      "published": "2026-12-24T14:40:34+00:00",
-      "image": null
-    },
-    {
-      "id": "78bdf300ece4a705",
-      "title": "Amish bishop charged with pressuring woman to drop protective order",
-      "link": "https://abcnews.com/US/wireStory/amish-bishop-charged-pressuring-woman-drop-protective-order-139164140",
-      "summary": "An Amish woman in Indiana has obtained a court order of protection against her husband after fleeing from him",
-      "source": "ABC News",
-      "published": "2026-12-24T14:34:27+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_62740ba4824430842b7b4bdd54fc937e_4x3_384.jpg"
-    },
-    {
-      "id": "96e8606a828efc2a",
-      "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-      "link": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780",
-      "summary": "The United Nations has given final approval for senior U.N. official Catherine Pollard to run the global organization as a caretaker secretary-general starting Jan. 1",
-      "source": "ABC News",
-      "published": "2026-12-24T14:34:20+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_0f15911af66bf8e17f5c923582916725_4x3_384.jpg"
-    },
-    {
-      "id": "b6862053d94ca4c1",
-      "title": "Secret Santa joins the Kindness Mob to deliver $100 gifts to strangers",
-      "link": "https://www.cbsnews.com/video/secret-santa-joins-the-kindness-mob-to-deliver-100-gifts-to-strangers/",
-      "summary": "A Secret Santa in Kansas City wanted to help Kindness Mob founder Tyler Brickley assist those in need. Together, they gave around $10,000 to random strangers. Steve Hartman goes on the road for this story.",
-      "source": "CBS News",
-      "published": "2026-12-24T14:11:24+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/6337c9e5-4f25-4b00-8345-dc81cbfdb632/thumbnail/1200x630/1da6b2b1fba232f76c9121db9f4e1f4b/cbsn-fusion-secret-santa-joins-the-kindness-mob-to-deliver-100-gifts-to-strangers-thumbnail.jpg"
-    },
-    {
-      "id": "4938f11c123f37e1",
-      "title": "Hazardous winter storm system disrupts holiday travel",
-      "link": "https://www.cbsnews.com/video/hazardous-winter-storm-system-disrupts-holiday-travel/",
-      "summary": "A huge storm system is bringing snow, rain and flooding to parts of the U.S., disrupting holiday travel and plans for many. Lilia Luciano reports, and meteorologist Tony Sadiku has the forecast.",
-      "source": "CBS News",
-      "published": "2026-12-24T14:02:23+00:00",
-      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/d483e91d-7194-4792-baa2-8441387a343e/thumbnail/1200x630/7472fa12fb8c2c7dd2e7be269589ceaf/cbsn-fusion-hazardous-winter-storm-system-disrupts-holiday-travel-thumbnail.jpg"
-    },
-    {
-      "id": "3fff9855bf47cc82",
-      "title": "NORAD tracks Santa on his trip around the globe",
-      "link": "https://www.cbsnews.com/news/santa-tracker-2026/",
-      "summary": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-      "source": "CBS News",
-      "published": "2026-12-24T13:58:45+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0b814f1f-5453-481f-8e71-d0fcdf6b36b8/thumbnail/1200x630/f07947a1c8b70dd36d35238b5bbd9883/ap26353815175839.jpg"
-    },
-    {
-      "id": "b1b37b03603b9f89",
-      "title": "Megaspeed to face criminal charges in Singapore",
-      "link": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
-      "summary": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
-      "source": "CBS News",
-      "published": "2026-12-24T13:55:01+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/12/2252f997-a9c7-4904-ad27-15041705577a/thumbnail/1200x630/7924ef802d73daa8aac0819c6ab56450/cbsn-fusion-inside-nvidias-ties-to-megaspeed-thumbnail.jpg"
-    },
-    {
-      "id": "6f3fcab78fdad422",
-      "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Bully for Mamdani",
-      "link": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-bully-mamdani",
-      "summary": "Fox News&apos; &quot;Antisemitism Exposed&quot; newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
-      "source": "Fox News",
-      "published": "2026-12-24T12:55:37+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/931/523/nypd-antisemitic-graffiti-suspects-fox-news-001.jpeg?ve=1&tl=1"
-    },
-    {
-      "id": "88098a13990d621c",
-      "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
-      "link": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines",
-      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-      "source": "Fox News",
-      "published": "2026-12-24T12:54:53+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/trump-raises-fist-peterbilt-motors-denton.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "88eaf5c8e5731b65",
-      "title": "ASRA NOMANI: Prominent Muslim scholar arrested for attempted murder after years as secret online provocateur",
-      "link": "https://www.foxnews.com/us/asra-nomani-prominent-muslim-scholar-arrested-attempted-murder-years-secret-online-provocateur",
-      "summary": "Muslim scholar Javad Tauseef Hashmi, exposed as troll &quot;Danios&quot; of LoonWatch, faces attempted murder charges after a domestic violence arrest, records show.",
-      "source": "Fox News",
-      "published": "2026-12-24T12:43:12+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/javad-hashmi-harvard-split.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "fed325dee8db2006",
-      "title": "MICHAEL RUIZ: 30 years after JonBenét Ramsey's murder, her father is still fighting at 83",
-      "link": "https://www.foxnews.com/us/michael-ruiz-30-years-after-jonbenet-ramsey-murder-her-father-still-fighting-83",
-      "summary": "The Ramsey family breaks their silence 30 years after JonBenét&apos;s death, saying they were falsely accused as Boulder police pursue new forensic DNA testing.",
-      "source": "Fox News",
-      "published": "2026-12-24T12:00:21+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/jonbenet-and-john-ramsey-split.png?ve=1&tl=1"
-    },
-    {
-      "id": "4e74d0d30419adba",
-      "title": "Trump signs sweeping 5-year farm bill",
-      "link": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-      "summary": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018.",
-      "source": "CBS News",
-      "published": "2026-12-24T11:42:57+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/f8b9a11f-5309-4037-bf03-680d3ec20549/thumbnail/1200x630/15d1ca3becf0777b58f07cee3e050bd9/ap26357744158964.jpg"
-    },
-    {
-      "id": "eace6f0901db8411",
-      "title": "Death toll from suicide bombing at funeral in northwestern Pakistan rises to 27, official says",
-      "link": "https://abcnews.com/US/wireStory/death-toll-suicide-bombing-funeral-northwestern-pakistan-rises-139164049",
-      "summary": "Death toll from suicide bombing at funeral in northwestern Pakistan rises to 27, official says",
-      "source": "ABC News",
-      "published": "2026-12-24T11:36:49+00:00",
-      "image": "https://s.abcnews.com/images/International/wirestory_85b9b651ac246fdf24edbb4fc076f188_4x3_384.jpg"
-    },
-    {
-      "id": "c236d288fe96209a",
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-      "source": "NPR",
-      "published": "2026-12-24T11:30:18+00:00",
-      "image": null
-    },
-    {
-      "id": "ab9451a121e3b12e",
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-      "source": "NPR",
-      "published": "2026-12-24T11:13:06+00:00",
-      "image": null
-    },
-    {
-      "id": "3b808b8f3f5422ce",
-      "title": "Luigi Mangione made bizarre stop at private airport after CEO assassination, former NYPD official reveals",
-      "link": "https://www.foxnews.com/us/luigi-mangione-bizarre-stop-private-airport-ceo-assassination-former-nypd-official-reveals",
-      "summary": "Former NYPD Chief John Chell says Luigi Mangione took a cab to a private airport with no plane ticket while fleeing after killing Brian Thompson.",
-      "source": "Fox News",
-      "published": "2026-12-24T11:00:29+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Mangione-Travel.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "deb423e4d26a427b",
-      "title": "US and China agree to extend their trade truce for 6 months",
-      "link": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
-      "summary": "China and the U.S. have extended their trade truce by six months, following a meeting between President Trump and Chinese leader Xi Jinping",
-      "source": "ABC News",
-      "published": "2026-12-24T10:58:14+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_35c0c1d24eaae230333cc930de3d7061_4x3_384.jpg"
-    },
-    {
-      "id": "8d2ddd3e86f5b16a",
-      "title": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-      "link": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547",
-      "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve",
-      "source": "ABC News",
-      "published": "2026-12-24T10:10:20+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_b48c71ef0edba911f00fdfa9872fbc1f_4x3_384.jpg"
-    },
-    {
-      "id": "1b78428c69923011",
-      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
-      "source": "NPR",
-      "published": "2026-12-24T10:01:00+00:00",
-      "image": null
-    },
-    {
-      "id": "137a02031708a6fb",
-      "title": "Listen to NPR's favorite student podcasts from fourth graders",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-      "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-      "source": "NPR",
-      "published": "2026-12-24T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "72dc14b8450cf07a",
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-      "source": "NPR",
-      "published": "2026-12-24T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "ff078c6973e85772",
-      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-      "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-      "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-      "source": "NPR",
-      "published": "2026-12-24T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "3934492b9d685f5b",
-      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-      "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit  Jersey Boys. Originally broadcast in 2007.",
-      "source": "NPR",
-      "published": "2026-12-24T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "id": "a8f5f58435c4cee4",
-      "title": "What's open and closed on Christmas Eve?",
-      "link": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
-      "summary": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know.",
-      "source": "CBS News",
-      "published": "2026-12-24T10:00:00+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg"
-    },
-    {
-      "id": "917a2146b2043ca3",
-      "title": "‘Surfing Santa’ catches waves in Southern California",
-      "link": "https://abcnews.com/US/wireStory/surfing-santa-catches-waves-southern-california-139160112",
-      "summary": "A surfer known as &ldquo;Surfing Santa&rdquo; wears a red wet suit and rides a longboard in the Pacific Ocean in Southern California just before Christmas Eve",
-      "source": "ABC News",
-      "published": "2026-12-24T09:53:14+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_2950b6130a1d624900d3e41ae1608dd5_4x3_384.jpg"
-    },
-    {
-      "id": "57c4cff961bede91",
-      "title": "Morning news brief",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
-      "summary": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
-      "source": "NPR",
-      "published": "2026-12-24T09:48:13+00:00",
-      "image": null
-    },
-    {
-      "id": "76567d90356010bb",
-      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
-      "summary": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
-      "source": "NPR",
-      "published": "2026-12-24T09:47:59+00:00",
-      "image": null
-    },
-    {
-      "id": "3715b72161225592",
-      "title": "Judge dismisses legal challenge to Trump's Miami presidential library",
-      "link": "https://www.upi.com/Top_News/US/2026/12/24/judge-dismisses-lawsuit-Trump-library-Miami/5041798100705/",
-      "summary": "A federal judge has rejected a legal challenge to President Donald Trump's planned presidential library in downtown Miami.",
-      "source": "UPI",
-      "published": "2026-12-24T09:30:26+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/5041798100705/2026/i/17981045462114/v1.2/Judge-dismisses-legal-challenge-to-Trumps-Miami-presidential-library.jpg"
-    },
-    {
-      "id": "3028df9f02701d85",
-      "title": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-      "link": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888",
-      "summary": "Authorities say a warehouse under construction in Texas has collapsed, killing three people and injuring three others",
-      "source": "ABC News",
-      "published": "2026-12-24T06:58:14+00:00",
-      "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_4x3t_384.jpg"
-    },
-    {
-      "id": "5c184e1ef40b386f",
-      "title": "U.S. confirms death of American detained by Taliban in 2022",
-      "link": "https://www.upi.com/Top_News/US/2026/12/24/confirms-Mahmood-Habibi-is-dead/7941798087766/",
-      "summary": "The United States has confirmed the death of Mahmood Shah Habibi, an Afghan-American businessman who was abducted by the Taliban in 2022.",
-      "source": "UPI",
-      "published": "2026-12-24T06:34:48+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/7941798087766/2026/i/17980933444435/v1.2/US-confirms-death-of-American-detained-by-Taliban-in-2022.jpg"
-    },
-    {
-      "id": "0803094a75545d8a",
-      "title": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
-      "link": "https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot",
-      "summary": "Phillip Loper allegedly tried to hire a hitman from jail to kill his wife, prosecutors say, and now faces solicitation of murder charges after his life sentence.",
-      "source": "Fox News",
-      "published": "2026-12-24T05:52:59+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/mobile-police-car-alabama-inmate.png?ve=1&tl=1"
-    },
-    {
-      "id": "e082fc2c13ae9571",
-      "title": "NYC hospital criminally probed over pregnancy drug consent allegations",
-      "link": "https://www.foxnews.com/us/nyc-hospital-criminally-probed-over-pregnancy-drug-consent-allegations",
-      "summary": "Letitia James launched a criminal probe of a New York City hospital after allegations 46 pregnant women, including minors, got medications without consent.",
-      "source": "Fox News",
-      "published": "2026-12-24T03:05:12+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/1200/675/woman-pregnant-with-suitcase.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "23ba6e5a404ff7f0",
-      "title": "New York Liberty general manager arrested on charge of taking Amazon driver's phone",
-      "link": "https://abcnews.com/US/wireStory/new-york-liberty-general-manager-arrested-charge-taking-139157915",
-      "summary": "Police say New York Liberty General Manager Jonathan Kolb has been arrested on charges that he snatched an Amazon driver&rsquo;s phone after an argument over the delivery worker blocking his driveway in Brooklyn",
-      "source": "ABC News",
-      "published": "2026-12-24T02:50:13+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_566d5ffdb18d2ad9ae411e80ca80184e_4x3_384.jpg"
-    },
-    {
-      "id": "debf4ef103132b3d",
-      "title": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
-      "link": "https://abcnews.com/US/wireStory/officer-shocked-70-year-woman-taser-training-fully-139158052",
-      "summary": "An officer who used a Taser a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency",
-      "source": "ABC News",
-      "published": "2026-12-24T02:26:18+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_b1387c7b606839c3a9c46e37e05a3961_4x3_384.jpg"
-    },
-    {
-      "id": "3eb137dac6a4d6ac",
-      "title": "Huge storm system complicates holiday travel throughout U.S.",
-      "link": "https://www.upi.com/Top_News/US/2026/12/23/winter-storms-complicate-travel/4781798073573/",
-      "summary": "A massive storm system stretching across the United States grew stronger Wednesday, with heavy snow, thunderstorms, pouring rain and high winds.",
-      "source": "UPI",
-      "published": "2026-12-24T01:59:06+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/4781798073573/2026/upi/b7efcc12d2e51c97879bb1d0a8625b03/v1.2/Huge-storm-system-complicates-holiday-travel-throughout-US.jpg"
-    },
-    {
-      "id": "aa668d7946c6a6f8",
-      "title": "US to deploy more than 50 million sterile flies weekly from new facility to fight flesh-eating parasite",
-      "link": "https://www.foxnews.com/us/us-deploy-50-million-sterile-flies-weekly-new-facility-fight-flesh-eating-parasite",
-      "summary": "A new Arizona dispersal center will release more than 50 million sterile flies weekly to fight the New World screwworm threatening livestock, wildlife and pets.",
-      "source": "Fox News",
-      "published": "2026-12-24T01:53:32+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/new-world-screwworm.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "bba103bac6334db9",
-      "title": "Three dead in South Texas warehouse collapse, at least three injured",
-      "link": "https://www.upi.com/Top_News/US/2026/12/23/three-dead-in-texas-warehouse-collapse/6871798066910/",
-      "summary": "Three people have died and at least three people were injured Wednesday when a warehouse in South Texas collapsed with workers inside, officials said.",
-      "source": "UPI",
-      "published": "2026-12-24T01:10:10+00:00",
-      "image": "https://cdnph.upi.com/ph/st/th/6871798066910/2026/upi/1e57242eb701479fb5d1c21896c917bf/v1.2/Three-dead-in-South-Texas-warehouse-collapse-at-least-three-injured.jpg"
-    },
-    {
-      "id": "209e136cb3c908a4",
-      "title": "Boy organizes toy donations for other children at his former adoption agency",
-      "link": "https://www.cbsnews.com/video/boy-organizes-toy-donations-other-children-former-adoption-agency/",
-      "summary": "Twelve-year-old Jayden Wagaman was adopted about 10 years ago, and now he's helping kids from the very same adoption agency that once helped him. Tony Dokoupil has more on his toy donation efforts.",
-      "source": "CBS News",
-      "published": "2026-12-24T00:43:23+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/9264d135-f97b-4eb2-91b3-7d23462c099c/thumbnail/1200x630/2757d46e1bc84fd1b18ab9632dc2d3ac/cbsn-fusion-boy-organizes-toy-donations-other-children-former-adoption-agency-thumbnail.jpg"
-    },
-    {
-      "id": "65f30522e48a4a72",
-      "title": "New York launches criminal probe into Queens hospital’s treatment of pregnant patients",
-      "link": "https://abcnews.com/US/wireStory/new-york-launches-criminal-probe-queens-hospitals-treatment-139155871",
-      "summary": "New York Gov. Kathy Hochul has announced a criminal investigation into a Queens hospital after inspectors found dozens of pregnant patients were prescribed medications without being told of the risks",
-      "source": "ABC News",
-      "published": "2026-12-24T00:34:21+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_5ad9ab40558e4a83e571981b14a0dc1f_4x3_384.jpg"
-    },
-    {
-      "id": "d24378cc7bc11c9e",
-      "title": "How police are using drones to catch porch pirates this holiday season",
-      "link": "https://www.cbsnews.com/video/how-police-using-drones-catch-porch-pirates-this-holiday-season/",
-      "summary": "Peak season for home deliveries also means peak season for porch pirates, who steal billions of dollars' worth of packages each year. But police are using a new tool to try to catch them. Jason Allen has more details.",
-      "source": "CBS News",
-      "published": "2026-12-24T00:30:28+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/7ccb45ea-8f59-4992-9893-baff3f05ed7e/thumbnail/1200x630/02e1bd81bb8071920528b792c36aa8b1/cbsn-fusion-how-police-using-drones-catch-porch-pirates-this-holiday-season-thumbnail.jpg"
-    },
-    {
-      "id": "2410ec01d72f0f93",
-      "title": "Hollywood legends remember Clint Eastwood",
-      "link": "https://www.cbsnews.com/video/hollywood-legends-remember-clint-eastwood/",
-      "summary": "Clint Eastwood died on Tuesday at the age of 96. Described by Sylvester Stallone as a \"cinematic giant,\" Eastwood's influence on Hollywood as an actor and director was unparalleled. Jonathan Vigliotti looks back at his life and work.",
-      "source": "CBS News",
-      "published": "2026-12-24T00:28:00+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/777b448d-f840-49ef-a9bc-cefaf199ac35/thumbnail/1200x630/6d9bff7c92ef016e2b8b11e93634bbb8/cbsn-fusion-hollywood-legends-remember-clint-eastwood-thumbnail.jpg"
-    },
-    {
-      "id": "844ce8b8ad81efb4",
-      "title": "Trump signs farm bill, thanking Democrats and Republicans for its passage",
-      "link": "https://www.cbsnews.com/video/trump-signs-farm-bill-thanking-democrats-republicans-passage/",
-      "summary": "Flanked by tractors on the Mar-a-Lago lawn, President Trump signed the farm bill into law, thanking both Republicans and Democrats for its passage. Jonah Kaplan reports.",
-      "source": "CBS News",
-      "published": "2026-12-24T00:25:29+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/dd4ec1f6-eb9c-4196-ac29-704c5da16469/thumbnail/1200x630/adc1553dbbe35373d5372a903ba15a57/cbsn-fusion-trump-signs-farm-bill-thanking-democrats-republicans-passage-thumbnail.jpg"
-    },
-    {
-      "id": "e35b56842fb361af",
-      "title": "Texas warehouse collapses with construction team still inside, killing at least 3",
-      "link": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/",
-      "summary": "A Texas warehouse collapsed in just seconds with a team of construction workers still inside, killing at least three people and injuring others. Lilia Luciano has the details.",
-      "source": "CBS News",
-      "published": "2026-12-24T00:23:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/8548ded4-95c1-4a72-823c-5978f5d33a3e/thumbnail/1200x630/45650876c262e233ba02520dce119196/cbsn-fusion-texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3-thumbnail.jpg"
-    },
-    {
-      "id": "421491c4ca0e567f",
-      "title": "Winter storm barrels across U.S. ahead of the holidays: Damage, travel impact and forecast",
-      "link": "https://www.cbsnews.com/video/winter-storm-barrels-across-us-ahead-holidays-damage-travel-impact-forecast/",
-      "summary": "The holiday journey's proven a tough one for millions of Americans with blizzard conditions in the Midwest, heavy rain further south and a damaging tornado in Texas. Ash-har Quraishi reports on the damage, Skyler Henry has the travel impact and Rob Marciano has the forecast.",
-      "source": "CBS News",
-      "published": "2026-12-24T00:22:59+00:00",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/24/f4a51238-4172-477e-89e8-8374651a1aff/thumbnail/1200x630/93edb362efe63da573e4aed12e0a5596/cbsn-fusion-winter-storm-barrels-across-us-ahead-holidays-damage-travel-impact-forecast-thumbnail.jpg"
-    },
-    {
-      "id": "fb7e2b9fd7849aad",
-      "title": "Head Start providers launch legal challenge to halt Trump overhaul of early education program",
-      "link": "https://abcnews.com/US/wireStory/head-start-providers-launch-legal-challenge-halt-trump-139157207",
-      "summary": "A national coalition of parent advocacy groups and Head Start providers has launched a legal challenge against the Trump administration's planned overhaul of the federally funded preschool program",
-      "source": "ABC News",
-      "published": "2026-12-24T00:18:22+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_3100f5f4ab7a0db47e3cff17da96de66_4x3_384.jpg"
-    },
-    {
-      "id": "2e929948a91cf398",
-      "title": "Ohio gov urges reforms after review finds 13 reports alleging abuse of 16 siblings",
-      "link": "https://abcnews.com/US/wireStory/ohio-governor-urges-reforms-after-review-finds-13-139154978",
-      "summary": "Republican Gov. Mike DeWine is recommending sweeping changes to Ohio&rsquo;s child protective system after a review found that three counties fielded 13 child welfare complaints involving 16 siblings held for an extended period in squalid conditions",
-      "source": "ABC News",
-      "published": "2026-12-24T00:02:21+00:00",
-      "image": "https://s.abcnews.com/images/US/wirestory_453ac7b1fdbdb8a9bea333996f0db598_4x3_384.jpg"
-    },
-    {
-      "id": "eb19d556d8d92163",
-      "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-      "link": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-      "summary": "Russia and Ukraine appear to have begun a brief Christmas ceasefire. But not before Moscow launched waves of deadly strikes hours earlier, including in the capital. Drones and ballistic missiles thundered across the city overnight and into Wednesday. Several other cities were...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:50:00+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ukraine-1024x683.jpg"
-    },
-    {
-      "id": "8259ede30d471ab9",
-      "title": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
-      "link": "https://www.pbs.org/newshour/show/news-wrap-pakistan-launches-deadly-airstrikes-on-afghanistan",
-      "summary": "In our news wrap Wednesday, Pakistan launched airstrikes into neighboring Afghanistan, killing at least a dozen people, according to the Taliban government; a powerful storm system is disrupting travel across much of the country during what's expected to be the busiest travel...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:45:46+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-7-1024x683.jpg"
-    },
-    {
-      "id": "92db391f9d78355f",
-      "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
-      "link": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
-      "summary": "President Trump is in the middle of a planned 23-day stay at his Mar-a-Lago resort in Florida, where he opened the doors to world leaders, including the new prime minister of Israel. As White House correspondent Liz Landers explains, the president's extended travels can...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:40:03+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/trump-1024x683.jpg"
-    },
-    {
-      "id": "90746ea8e433e5d3",
-      "title": "Rep.-elect calls on Trump administration to unfreeze Minnesota disaster aid",
-      "link": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
-      "summary": "Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It came after the White House budget director alleged \"fraud runs rampant and citizens are unsafe.\" To discuss the impact and what comes next,...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:35:19+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/funding-1024x683.jpg"
-    },
-    {
-      "id": "180e23ac0eb13564",
-      "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
-      "link": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
-      "summary": "As Americans scramble to wrap up their last-minute holiday shopping, some consumers are worried that retailers are collecting data about them to charge higher prices. Economics correspondent Paul Solman went to Walmart for a firsthand look.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:30:32+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/price-1024x683.jpg"
-    },
-    {
-      "id": "0ad37e2c14be5029",
-      "title": "12/23: CBS Evening News",
-      "link": "https://www.cbsnews.com/video/122326-cbs-evening-news/",
-      "summary": "A deadly tornado rips through Texas and destroys homes; three people were killed in a South Texas warehouse collapse.",
-      "source": "CBS News",
-      "published": "2026-12-23T23:30:00+00:00",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/cc9ac33b-6fe8-4702-8396-d92148340fb7/thumbnail/1200x630/5ce588149b01b70467f4860c11b52720/1223-en-full-140-964554.png"
-    },
-    {
-      "id": "53cf482aef61f411",
-      "title": "How elections around the globe in 2026 brought shifts in power",
-      "link": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
-      "summary": "This year brought sudden shifts in power and unexpected results from the ballot box in elections around the world. Stephanie Sy looks at what voters decided and takes us through some of the biggest elections of 2026.",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:25:45+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/elections-1024x576.jpg"
-    },
-    {
-      "id": "fe444361ca3a9268",
-      "title": "Man bursts into flames after federal wildlife officer deploys stun gun at gas pump",
-      "link": "https://www.foxnews.com/us/man-bursts-flames-after-federal-wildlife-officer-deploys-stun-gun-gas-pump",
-      "summary": "Body camera video shows a wildlife officer deploy an electronic control device at a Mohave Valley gas station, sparking a fire that burned Clarence Coyl.",
-      "source": "Fox News",
-      "published": "2026-12-23T23:25:11+00:00",
-      "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/arizona-taser-fire-arrest-display.jpg?ve=1&tl=1"
-    },
-    {
-      "id": "b29f3e5c3a6652fe",
-      "title": "Remembering Clint Eastwood and his legacy in American cinema",
-      "link": "https://www.pbs.org/newshour/show/remembering-clint-eastwood-and-his-legacy-in-american-cinema",
-      "summary": "A day after his death, tributes are pouring in for Clint Eastwood. He was cinema's toughest and most enduring icon, a man of few words, sharp looks and a rugged personality that connected with generations of audiences. Senior arts correspondent Jeffrey Brown looks back at...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:20:33+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/eastwood-1024x684.jpg"
-    },
-    {
-      "id": "8744d0983bfab767",
-      "title": "Russ Levenson and Sam Waterston join Amna Nawaz on 'Settle In'",
-      "link": "https://www.pbs.org/newshour/show/russ-levenson-and-sam-waterston-join-amna-nawaz-on-settle-in",
-      "summary": "Retired Episcopal priest Russ Levenson and actor Sam Waterston have spent much of their lives thinking about faith and what it means to live it. On \"Settle In,\" Amna Nawaz spoke with the two about their own spiritual journeys, the role of doubt and where they see evidence of...",
-      "source": "PBS NewsHour",
-      "published": "2026-12-23T23:15:36+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/settlein-1-1024x588.jpg"
     }
   ]
 }
